@@ -1,0 +1,1175 @@
+candidate_disease,matches_existing_class
+abdominal aortic aneurysm,False
+acanthosis nigricans,False
+accident cerebrovascular,False
+achalasia,False
+achilles tendinitis,False
+achilles tendon rupture,False
+acl injury,False
+acne,True
+acoustic neuroma,False
+acquired immuno deficiency hiv infections,False
+acromegaly,False
+actinic keratosis,True
+acute coronary syndrome,False
+acute flaccid myelitis,False
+acute liver failure,False
+acute lymphocytic leukemia,False
+acute myelogenous leukemia,False
+acute sinusitis,True
+addisons disease,False
+adenocarcinoma,False
+adenomyosis,False
+adhd,False
+adhesion,False
+adjustment disorders,False
+adrenal cancer,False
+adult adhd,False
+adult congenital heart disease,False
+adult stills disease,False
+affect labile,False
+age spots,False
+agoraphobia,False
+aids,False
+airplane ear,False
+albinism,False
+alcohol intolerance,False
+alcohol poisoning,False
+alcohol use disorder,False
+alcoholic hepatitis,False
+allergies,False
+allergy,True
+alpha gal syndrome,False
+alzheimer s disease,False
+alzheimers disease,False
+ambiguous genitalia,False
+ameloblastoma,False
+amenorrhea,False
+amnesia,False
+ampullary cancer,False
+amyloidosis,False
+amyotrophic lateral sclerosis,False
+anal cancer,False
+anal fissure,False
+anal fistula,False
+anal itching,False
+anaphylaxis,False
+anemia,False
+angelman syndrome,False
+angina,True
+angiosarcoma,False
+ankylosing spondylitis,True
+anorexia nervosa,False
+anorgasmia,False
+anthrax,False
+antibiotic associated diarrhea,False
+antiphospholipid syndrome,False
+antisocial personality disorder,False
+anxiety,True
+anxiety state,False
+aortic dissection,False
+aortic stenosis,False
+aortic valve disease,True
+aortic valve regurgitation,False
+aphasia,False
+aplastic anemia,False
+appendicitis,True
+arteriosclerosis atherosclerosis,False
+arteriovenous fistula,False
+arteriovenous malformation,False
+arthritis,True
+asbestosis,False
+ascariasis,False
+aspergillosis,False
+asthma,True
+asthma attack,False
+astigmatism,False
+ataxia,False
+atelectasis,False
+athletes foot,False
+atopic dermatitis eczema,False
+atrial fibrillation,False
+atrial septal defect,False
+atrioventricular canal defect,False
+atypical hyperplasia,False
+autism spectrum disorder,False
+autoimmune hepatitis,False
+autoimmune pancreatitis,False
+autonomic neuropathy,False
+avascular necrosis,False
+baby acne,False
+back pain,False
+bacteremia,False
+bacterial vaginosis,False
+bad breath,False
+bags under eyes,False
+bakers cyst,False
+balance problems,False
+barretts esophagus,False
+bartholin cyst,False
+basal cell carcinoma,False
+bed sores,False
+bed wetting,False
+bedbugs,False
+bee stings,False
+behcets disease,False
+bells palsy,False
+benign prostatic hyperplasia,False
+benign prostatic hypertrophy,False
+bile reflux,False
+biliary calculus,False
+binge eating disorder,False
+bipolar disorder,True
+black hairy tongue,False
+bladder cancer,False
+bladder exstrophy,False
+bladder stones,False
+blastocystis hominis infection,False
+blepharitis,True
+blocked tear duct,False
+blood in urine,False
+body dysmorphic disorder,False
+body lice,False
+boils and carbuncles,False
+bone and joint infections,False
+bone cancer,False
+bone metastasis,False
+bone spurs,False
+borderline personality disorder,False
+botulism,False
+brachial plexus injury,False
+bradycardia,False
+brain aneurysm,False
+brain avm,False
+brain metastases,False
+brain tumor,False
+breast cancer,False
+breast cysts,False
+breast pain,False
+broken ankle,False
+broken arm,False
+broken collarbone,False
+broken foot,False
+broken hand,False
+broken heart syndrome,False
+broken leg,False
+broken nose,False
+broken ribs,False
+broken toe,False
+broken wrist,False
+bronchial asthma,True
+bronchiolitis,False
+bronchitis,False
+brucellosis,False
+brugada syndrome,False
+bruxism,False
+buergers disease,False
+bulimia,False
+bullous pemphigoid,False
+bundle branch block,False
+bunions,False
+burning mouth syndrome,False
+burns,False
+bursitis,True
+c difficile,False
+calciphylaxis,False
+cancer,False
+canker sore,False
+carbon monoxide,False
+carcinoid syndrome,False
+carcinoid tumors,False
+carcinoma,False
+carcinoma unknown primary,False
+cardiogenic shock,False
+cardiomyopathy,False
+carotid artery disease,False
+carpal tunnel syndrome,True
+castleman disease,False
+cataracts,False
+cavernous malformations,False
+cavities,False
+celiac disease,False
+cellulite,False
+cellulitis,False
+central sleep apnea,False
+cerebral palsy,False
+cervical cancer,False
+cervical dystonia,False
+cervical spondylosis,True
+cervicitis,False
+chagas disease,False
+charcot marie tooth disease,False
+chemo brain,False
+chest pain,False
+chiari malformation,False
+chicken pox,True
+chickenpox,False
+chilblains,False
+child abuse,False
+childhood apraxia of speech,False
+childhood asthma,False
+childhood obesity,False
+childhood schizophrenia,False
+chlamydia,False
+cholangiocarcinoma,False
+cholecystitis,True
+cholera,False
+cholestasis of pregnancy,False
+chondrosarcoma,False
+chronic alcoholic intoxication,False
+chronic cholestasis,False
+chronic cough,False
+chronic daily headaches,False
+chronic exertional compartment syndrome,False
+chronic fatigue syndrome,False
+chronic granulomatous disease,False
+chronic hives,False
+chronic kidney disease,False
+chronic kidney failure,False
+chronic lymphocytic leukemia,False
+chronic myelogenous leukemia,False
+chronic obstructive airway disease,False
+chronic pelvic pain,False
+chronic sinusitis,True
+chronic traumatic encephalopathy,False
+churg strauss syndrome,False
+cirrhosis,False
+claudication,False
+cleft palate,False
+clubfoot,False
+cluster headache,False
+cmv,False
+coarctation of the aorta,False
+cold sore,False
+cold urticaria,False
+colic,False
+colitis,False
+colon cancer,False
+colon polyps,False
+coma,False
+common cold,True
+common cold in babies,False
+common variable immunodeficiency,False
+common warts,False
+complicated grief,False
+concussion,True
+confusion,False
+congenital adrenal hyperplasia,False
+congenital diaphragmatic hernia,False
+congenital heart defects children,False
+conjoined twins,False
+constipation,False
+constipation in children,False
+contact dermatitis,True
+conversion disorder,False
+copd,False
+coronary artery disease,False
+coronary coronary heart disease,False
+corticobasal degeneration,False
+costochondritis,False
+cradle cap,False
+craniosynostosis,False
+creutzfeldt jakob disease,False
+crohns disease,False
+croup,True
+crps complex regional pain syndrome,False
+cryoglobulinemia,False
+csf leak,False
+cushing syndrome,False
+cutaneous t cell lymphoma,False
+cyclic vomiting syndrome,False
+cyclothymia,False
+cystic fibrosis,False
+cystitis,True
+cystocele,False
+dandruff,False
+dcis,False
+de quervain tenosynovitis,False
+decubitus ulcer,False
+deep vein thrombosis,False
+degenerative polyarthritis,False
+deglutition disorder,False
+dehydration,False
+delayed ejaculation,False
+delirium,True
+delusion,False
+dementia,False
+dengue,True
+dengue fever,False
+dependence,False
+depersonalization derealization disorder,False
+depression,True
+depression depressive disorder,False
+dermatitis eczema,False
+dermatographia,False
+dermatomyositis,False
+desmoid tumors,False
+deviated septum,False
+diabetes,True
+diabetes insipidus,False
+diabetic coma,False
+diabetic hypoglycemia,False
+diabetic ketoacidosis,True
+diabetic nephropathy,False
+diabetic neuropathy,False
+diabetic retinopathy,True
+diaper rash,True
+diarrhea,False
+digeorge syndrome,False
+dilated cardiomyopathy,False
+dimorphic hemmorhoids piles,False
+diphtheria,False
+dislocated shoulder,False
+dissociative disorders,False
+diverticulitis,True
+diverticulosis,True
+dizziness,False
+double uterus,False
+down syndrome,False
+dresslers syndrome,False
+drug addiction,False
+drug allergy,False
+drug reaction,True
+dry eyes,False
+dry macular degeneration,False
+dry mouth,False
+dry skin,False
+dry socket,False
+dsrct,False
+dumping syndrome,False
+dupuytrens contracture,False
+dural arteriovenous fistulas,False
+dust mites,False
+dwarfism,False
+dysarthria,False
+dyshidrosis,False
+dyslexia,False
+dysphagia,False
+dystonia,False
+e coli,False
+ear infections,False
+eating disorders,False
+ebsteins anomaly,False
+ectopic pregnancy,False
+ectropion,False
+edema,False
+edema pulmonary,False
+effusion pericardial effusion body substance,False
+egg allergy,False
+ehlers danlos syndrome,False
+ehrlichiosis,False
+eisenmenger syndrome,False
+embolism pulmonary,False
+emphysema,False
+emphysema pulmonary,False
+encephalitis,False
+encephalopathy,False
+encopresis,False
+end stage renal disease,False
+endocarditis,False
+endometriosis,False
+enlarged liver,False
+enlarged spleen,False
+enterocele,False
+entropion,False
+eosinophilic esophagitis,False
+epidermoid cysts,False
+epidermolysis bullosa,False
+epididymitis,True
+epilepsy,False
+erectile dysfunction,True
+esophageal cancer,False
+esophageal spasms,False
+esophageal varices,False
+esophagitis,True
+essential tremor,False
+esthesioneuroblastoma,False
+ewing sarcoma,False
+exanthema,False
+exercise headaches,False
+exercise induced asthma,False
+eye floaters,False
+eye melanoma,False
+eyestrain,False
+factitious disorder,False
+factor v leiden,False
+failure heart,False
+failure heart congestive,False
+failure kidney,False
+familial adenomatous polyposis,False
+familial hypercholesterolemia,False
+familial mediterranean fever,False
+farsightedness,False
+febrile seizure,False
+fecal incontinence,False
+female infertility,False
+female sexual dysfunction,False
+fetal alcohol syndrome,False
+fetal macrosomia,False
+fever,False
+fibroadenoma,False
+fibrocystic breasts,False
+fibroid tumor,False
+fibromuscular dysplasia,False
+fibromyalgia,True
+flatfeet,False
+floor mouth cancer,False
+flu,True
+folliculitis,False
+food allergy,True
+food poisoning,False
+foot drop,False
+frontal lobe seizures,False
+frontotemporal dementia,False
+frostbite,False
+frozen shoulder,False
+fuchs dystrophy,False
+functional dyspepsia,False
+fungal infection,True
+galactorrhea,False
+gallbladder cancer,False
+gallstones,False
+ganglion cyst,True
+gangrene,False
+gas and gas pains,False
+gastritis,True
+gastroenteritis,False
+gastroesophageal reflux disease,True
+gastrointestinal bleeding,False
+gastroparesis,False
+gauchers disease,False
+gender dysphoria,False
+generalized anxiety disorder,False
+genital herpes,False
+genital warts,False
+geographic tongue,False
+gerd,False
+gestational diabetes,False
+giant cell arteritis,False
+giardia infection,False
+gilberts syndrome,False
+gingivitis,False
+glaucoma,True
+glioma,False
+glomerulonephritis,False
+goiter,False
+golfers elbow,False
+gonorrhea,False
+gout,True
+grand mal seizure,False
+granuloma annulare,False
+granulomatosis with polyangiitis,False
+graves disease,False
+greenstick fractures,False
+group b strep,False
+growth plate fractures,False
+guillain barre syndrome,False
+gynecomastia,False
+h pylori,False
+hair loss,False
+hairy cell leukemia,False
+hammertoe and mallet toe,False
+hamstring injury,False
+hand foot and mouth disease,False
+hangovers,False
+hantavirus pulmonary syndrome,False
+hay fever,False
+head lice,False
+headaches in children,False
+hearing loss,False
+heart arrhythmia,False
+heart attack,True
+heart disease,False
+heart failure,True
+heart murmurs,False
+heart palpitations,False
+heart valve disease,False
+heartburn,False
+heat exhaustion,False
+heat rash,False
+heat stroke,False
+hemangioma,True
+hemifacial spasm,False
+hemiparesis,False
+hemochromatosis,False
+hemolytic uremic syndrome,False
+hemophilia,False
+hemorrhoids,True
+henoch schonlein purpura,False
+hepatitis,False
+hepatitis a,False
+hepatitis b,False
+hepatitis c,False
+hepatitis d,False
+hepatitis e,False
+hepatopulmonary syndrome,False
+hernia,False
+hernia hiatal,False
+herniated disk,True
+hht,False
+hiatal hernia,True
+hiccups,False
+hidradenitis suppurativa,False
+high blood cholesterol,False
+high blood pressure,False
+high blood pressure in children,False
+hip dysplasia,False
+hip fracture,False
+hip labral tear,False
+hirschsprungs disease,False
+histoplasmosis,False
+hiv aids,False
+hives and angioedema,False
+hoarding disorder,False
+hodgkins lymphoma,False
+horner syndrome,False
+hot flashes,False
+hpv infection,False
+huntingtons disease,False
+hurthle cell cancer,False
+hydrocele,False
+hydrocephalus,False
+hyperbilirubinemia,False
+hypercalcemia,False
+hypercholesterolemia,False
+hypereosinophilic syndrome,False
+hyperglycemia,False
+hyperhidrosis,False
+hyperlipidemia,False
+hyperoxaluria,False
+hyperparathyroidism,False
+hypertension,True
+hypertension pulmonary,False
+hypertensive disease,False
+hyperthyroidism,False
+hypertrophic cardiomyopathy,False
+hypoglycemia,True
+hyponatremia,True
+hypoparathyroidism,False
+hypopituitarism,False
+hypoplastic left heart syndrome,False
+hypospadias,False
+hypothermia,False
+hypothyroidism,False
+idiopathic thrombocytopenic purpura,False
+iga nephropathy,False
+ileus,True
+illness anxiety disorder,False
+impetigo,True
+incompetent cervix,False
+incontinence,False
+indigestion,True
+infant acid reflux,False
+infant jaundice,False
+infection,False
+infection urinary tract,False
+infectious diseases,False
+infertility,False
+inflammatory bowel disease,False
+inflammatory breast cancer,False
+influenza,False
+ingrown hair,False
+ingrown toenails,False
+inguinal hernia,True
+insomnia,False
+insufficiency renal,False
+intermittent explosive disorder,False
+interstitial cystitis,False
+interstitial lung disease,True
+intestinal ischemia,False
+intestinal obstruction,True
+intracranial hematoma,False
+intussusception,False
+invasive lobular carcinoma,False
+iritis,False
+iron deficiency anemia,True
+irritable bowel syndrome,True
+ischemia,False
+ischemic colitis,False
+itchy skin,False
+jaundice,True
+jaw tumors cysts,False
+jellyfish stings,False
+jet lag,False
+jock itch,False
+juvenile idiopathic arthritis,False
+kawasaki disease,False
+keloid scar,False
+keratitis,False
+keratoconus,False
+keratosis pilaris,False
+ketoacidosis diabetic,False
+kidney cancer,False
+kidney cysts,False
+kidney disease,False
+kidney failure,False
+kidney failure acute,False
+kidney infection,False
+kidney stones,False
+kleptomania,False
+klinefelter syndrome,False
+klippel trenaunay,False
+knee bursitis,False
+knee pain,False
+kyphosis,False
+lactose intolerance,False
+laryngitis,True
+latex allergy,False
+lazy eye,False
+lead poisoning,False
+left ventricular hypertrophy,False
+legg calve perthes disease,False
+legionnaires disease,False
+leukemia,False
+leukoplakia,False
+lewy body dementia,False
+lice,False
+lichen planus,False
+lichen sclerosus,False
+lip cancer,False
+lipoma,True
+liposarcoma,False
+listeria infection,False
+liver cancer,False
+liver hemangioma,False
+liver problems,False
+lobular carcinoma in situ,False
+long qt syndrome,False
+low blood pressure,False
+low sex drive in women,False
+low sperm count,False
+lung cancer,False
+lupus,False
+lupus nephritis,False
+lyme disease,False
+lymphatic diseases,False
+lymphedema,True
+lymphoma,False
+lynch syndrome,False
+malaria,True
+male breast cancer,False
+male hypogonadism,False
+male infertility,False
+malignant carcinoma breast,False
+malignant carcinoma colon,False
+malignant carcinoma of lung,False
+malignant carcinoma prostate,False
+malignant hyperthermia,False
+malignant neoplasms,False
+malignant peripheral nerve sheath tumors,False
+malignant primary malignant neoplasm,False
+mammary duct ectasia,False
+manic disorder,False
+marfan syndrome,False
+mastitis,False
+mcad deficiency,False
+measles,False
+median arcuate ligament syndrome mals,False
+medication overuse headache,False
+melanoma,False
+men 1,False
+men 2,False
+menieres disease,False
+meningioma,False
+meningitis,False
+menopause,False
+menorrhagia,False
+menstrual cramps,False
+mental illness,False
+meralgia paresthetica,False
+merkel cell carcinoma,False
+mesenteric ischemia,False
+mesenteric lymphadenitis,False
+mesothelioma,False
+metabolic syndrome,False
+metachromatic leukodystrophy,False
+metatarsalgia,False
+mgus,False
+microcephaly,False
+microscopic colitis,False
+migraine,True
+migraine disorders,False
+migraine headache,False
+migraine with aura,False
+mild cognitive impairment,False
+milk allergy,False
+mitral valve disease,True
+mitral valve insufficiency,False
+mitral valve prolapse,False
+mitral valve regurgitation,False
+mitral valve stenosis,False
+mittelschmerz,False
+mixed connective tissue disease,False
+molar pregnancy,False
+mold allergy,False
+moles,False
+molluscum contagiosum,True
+mononucleosis,False
+morning sickness,False
+morphea,False
+mortons neuroma,False
+mosquito bites,False
+mouth cancer,False
+mrsa,False
+multiple myeloma,False
+multiple sclerosis,True
+multiple system atrophy,False
+mumps,False
+muscle cramp,False
+muscle strains,False
+muscular dystrophy,False
+myasthenia gravis,False
+myelodysplastic syndrome,False
+myelofibrosis,False
+myocardial infarction,False
+myocardial ischemia,False
+myocarditis,False
+myoclonus,False
+myofascial pain syndrome,False
+nail fungus,False
+narcissistic personality disorder,False
+narcolepsy,False
+nasal paranasal tumors,False
+nasal polyps,False
+nasopharyngeal carcinoma,False
+nearsightedness,False
+neck pain,False
+neoplasm,False
+neoplasm metastasis,False
+nephrogenic systemic fibrosis,False
+nephrotic syndrome,False
+neuroblastoma,False
+neurodermatitis,False
+neuroendocrine tumors,False
+neurofibromatosis,False
+neuropathy,False
+neutropenia,False
+nickel allergy,False
+nicotine dependence,False
+niemann pick,False
+nightmare disorder,False
+non hodgkins lymphoma,False
+nonalcoholic fatty liver disease,False
+nonallergic rhinitis,False
+noonan syndrome,False
+norovirus,False
+obesity,False
+obesity morbid,False
+obsessive compulsive disorder,False
+obstructive sleep apnea,False
+occupational asthma,False
+ocular rosacea,False
+oppositional defiant disorder,False
+optic neuritis,False
+oral candidiasis,False
+oral lichen planus,False
+oral thrush,False
+orchitis,False
+orthostatic hypotension,False
+osteoarthristis,False
+osteoarthritis,True
+osteochondritis dissecans,False
+osteomyelitis,False
+osteoporosis,False
+osteosarcoma,False
+ovarian cancer,False
+ovarian cysts,False
+ovarian hyperstimulation syndrome ohss,False
+overactive bladder,False
+overload fluid,False
+pagets disease of bone,False
+pagets disease of the breast,False
+painful intercourse,False
+pancreatic cancer,False
+pancreatic cysts,False
+pancreatic neuroendocrine tumors,False
+pancreatitis,False
+pancytopenia,False
+panic attacks,False
+paralysis brain hemorrhage,False
+paraneoplastic syndromes,False
+paranoia,False
+parkinson disease,True
+parkinsons disease,False
+paroxysmal dyspnea,False
+parvovirus infection,False
+patellar tendinitis,False
+patellofemoral pain syndrome,False
+patent ductus arteriosus,False
+patent foramen ovale,False
+pcos,False
+peanut allergy,False
+pectus excavatum,False
+pediatric brain tumor,False
+pediatric sleep apnea,False
+pelvic inflammatory disease,True
+pemphigus,False
+penicillin allergy,False
+peptic ulcer,False
+peptic ulcer diseae,False
+peptic ulcer disease,True
+pericardial effusion,False
+pericarditis,False
+perimenopause,False
+periodontitis,False
+peripheral artery disease,False
+peripheral nerve injuries,False
+peripheral nerve tumors,False
+peripheral nerve tumors benign,False
+peripheral neuropathy,False
+peripheral vascular disease,False
+peritonitis,False
+persistent depressive disorder,False
+personality disorder,True
+personality disorders,False
+pet allergy,False
+petit mal seizure,False
+peyronies disease,False
+phenylketonuria,False
+pheochromocytoma,False
+pilonidal cyst,False
+pinched nerve,False
+pink eye,False
+pinworm,False
+pituitary tumors,False
+pityriasis rosea,False
+placenta accreta,False
+placenta previa,False
+placental abruption,False
+plague,False
+plantar fasciitis,False
+plantar warts,False
+pneumocystis carinii pneumonia,False
+pneumonia,True
+pneumonia aspiration,False
+pneumonitis,False
+pneumothorax,False
+poison ivy,False
+polio,False
+polycystic kidney disease,False
+polycythemia vera,False
+polyhydramnios,False
+polymorphous light eruption,False
+polymyalgia rheumatica,False
+polymyositis,False
+poor color vision,False
+popliteal artery aneurysm,False
+popliteal artery entrapment,False
+porphyria,False
+post concussion syndrome,False
+post polio syndrome,False
+post traumatic stress disorder,False
+post vasectomy pain syndrome,False
+posterior cortical atrophy,False
+postherpetic neuralgia,False
+postpartum depression,True
+postpartum preeclampsia,False
+pouchitis,False
+prader willi syndrome,False
+precocious puberty,False
+prediabetes,False
+preeclampsia,False
+pregnancy loss miscarriage,False
+prehypertension,False
+premature birth,False
+premature ejaculation,False
+premature ovarian failure,False
+premature ventricular contractions,False
+premenstrual syndrome,False
+presbyopia,False
+prescription drug abuse,False
+preterm labor,False
+priapism,False
+primary biliary cholangitis,False
+primary carcinoma of the liver cells,False
+primary cough headaches,False
+primary immunodeficiency,False
+primary lateral sclerosis,False
+primary progressive aphasia,False
+primary sclerosing cholangitis,False
+proctitis,False
+progeria,False
+progressive supranuclear palsy,False
+prolactinoma,False
+prostate cancer,False
+prostatitis,True
+pseudobulbar affect,False
+pseudocholinesterase deficiency,False
+pseudogout,False
+pseudomembranous colitis,False
+pseudotumor cerebri,False
+psoriasis,True
+psoriatic arthritis,False
+psychotic disorder,True
+pubic lice crabs,False
+pulmonary atresia,False
+pulmonary edema,False
+pulmonary embolism,True
+pulmonary fibrosis,False
+pulmonary hypertension,True
+pulmonary valve stenosis,False
+pyelonephritis,True
+pyloric stenosis,False
+pyoderma gangrenosum,False
+rabies,False
+radiation enteritis,False
+radiation sickness,False
+ramsay hunt syndrome,False
+raynauds disease,False
+reactive arthritis,False
+reactive attachment disorder,False
+rectal cancer,False
+rectal prolapse,False
+rectal ulcer,False
+rectocele,False
+rectovaginal fistula,False
+recurrent breast cancer,False
+rem sleep behavior disorder,False
+renal artery stenosis,False
+respiratory failure,False
+respiratory syncytial virus,False
+restless legs syndrome,False
+retinal detachment,False
+retinal diseases,False
+retinoblastoma,False
+retractile testicle,False
+retrograde ejaculation,False
+rett syndrome,False
+reyes syndrome,False
+rhabdomyosarcoma,False
+rheumatic fever,False
+rheumatoid arthritis,True
+rickets,False
+ringworm body,False
+ringworm scalp,False
+rosacea,True
+roseola,False
+rotator cuff injury,False
+rotavirus,False
+rubella,False
+rumination syndrome,False
+ruptured eardrum,False
+ruptured spleen,False
+sacral dimple,False
+sacroiliitis,False
+salivary gland cancer,False
+salmonella,False
+sarcoidosis,False
+sarcoma,False
+sars,False
+scabies,False
+scarlet fever,False
+schizoaffective disorder,False
+schizoid personality disorder,False
+schizophrenia,True
+schizotypal personality disorder,False
+sciatica,True
+scleroderma,False
+sclerosing mesenteritis,False
+scoliosis,False
+scorpion stings,False
+scrotal masses,False
+seasonal affective disorder,False
+seborrheic dermatitis,True
+seborrheic keratosis,True
+secondary hypertension,False
+seizure,False
+separation anxiety disorder,False
+sepsis,True
+serotonin syndrome,False
+sex headaches,False
+sexually transmitted diseases stds,False
+shaken baby syndrome,False
+shellfish allergy,False
+shigella,False
+shin splints,False
+shingles,False
+short bowel syndrome,False
+sick sinus syndrome,False
+sickle cell anemia,False
+sinus headaches,False
+sjogrens syndrome,False
+skin cancer,True
+sleep apnea,False
+sleep disorders,False
+sleep terrors,False
+sleepwalking,False
+small bowel cancer,False
+small intestinal bacterial overgrowth,False
+small vessel disease,False
+smallpox,False
+snoring,False
+social anxiety disorder,False
+soft palate cancer,False
+soft tissue sarcoma,False
+somatic symptom disorder,False
+sore throat,False
+spasm bronchial,False
+specific phobias,False
+spermatocele,False
+spider bites,False
+spina bifida,False
+spinal arteriovenous malformation,False
+spinal cord injury,False
+spinal cord tumor,False
+spinal headaches,False
+spinal stenosis,True
+spontaneous coronary artery dissection,False
+sprained ankle,False
+sprains,False
+squamous cell carcinoma,False
+stage 4 prostate cancer,False
+staph infections,False
+stenosis aortic valve,False
+stevens johnson syndrome,False
+stickler syndrome,False
+stomach cancer,False
+stomach polyps,False
+strep throat,True
+stress fractures,False
+stress incontinence,False
+stretch marks,False
+stroke,True
+stuttering,False
+sty,False
+subconjunctival hemorrhage,False
+sudden cardiac arrest,False
+suicide,False
+suicide attempt,False
+sun allergy,False
+sunburn,False
+supraventricular tachycardia,False
+suspicious breast lumps,False
+sweating and body odor,False
+swimmers ear,False
+swimmers itch,False
+swine flu,False
+swollen knee,False
+swollen lymph nodes,False
+syphilis,False
+systemic mastocytosis,False
+systemic sepsis invertebrate,False
+tachycardia,False
+tachycardia sinus,False
+takayasus arteritis,False
+tapeworm,False
+tay sachs disease,False
+teen depression,False
+temporal lobe seizure,False
+tendinitis,True
+tennis elbow,False
+tension headache,False
+testicular cancer care,False
+testicular torsion,False
+tetanus,False
+tetralogy of fallot,False
+thalassemia,False
+thoracic aortic aneurysm,False
+thoracic outlet syndrome,False
+throat cancer,False
+thrombocytopaenia,False
+thrombocytopenia,False
+thrombocytosis,False
+thrombus,False
+thumb arthritis,False
+thunderclap headaches,False
+thyroid cancer,False
+thyroid nodules,False
+tinea versicolor,False
+tinnitus,False
+tmj,False
+toe walking,False
+tongue tie,False
+tonic clonic tonic clonic seizures,False
+tonsil cancer,False
+tonsillitis,True
+tooth abscess,True
+torn meniscus,False
+tourette syndrome,False
+toxic epidermal necrolysis,False
+toxic hepatitis,False
+toxic shock syndrome,False
+toxoplasmosis,False
+trachoma,False
+transient global amnesia,False
+transient ischemic attack,True
+transposition of the great arteries,False
+transverse myelitis,False
+traumatic brain injury,False
+travelers diarrhea,False
+trichinosis,False
+trichomoniasis,False
+trichotillomania,False
+tricuspid atresia,False
+tricuspid valve insufficiency,False
+tricuspid valve regurgitation,False
+trigeminal neuralgia,False
+trigger finger,False
+triple x syndrome,False
+truncus arteriosus,False
+tuberculosis,False
+tuberous sclerosis,False
+turner syndrome,False
+type 1 diabetes,False
+type 1 diabetes in children,False
+type 2 diabetes,False
+type 2 diabetes in children,False
+typhoid,True
+typhoid fever,False
+ulcer peptic,False
+ulcerative colitis,False
+umbilical hernia,False
+undescended testicle,False
+undifferentiated pleomorphic sarcoma,False
+upper respiratory infection,False
+ureteral cancer,False
+ureteral obstruction,False
+urethral stricture,False
+urinary tract infection,True
+urine color,False
+uterine fibroids,True
+uterine polyps,False
+uterine prolapse,False
+uveitis,False
+vaginal agenesis,False
+vaginal atrophy,False
+vaginal cancer,False
+vaginitis,True
+valley fever,False
+varicocele,False
+varicose veins,True
+vascular dementia,False
+vasculitis,False
+vasovagal syncope,False
+ventricular fibrillation,False
+ventricular septal defect,False
+ventricular tachycardia,False
+vertebral tumor,False
+vertigo,False
+vertigo paroymsal positional vertigo,False
+vesicoureteral reflux,False
+viral gastroenteritis,False
+viral hemorrhagic fevers,False
+vitamin deficiency anemia,False
+vitiligo,False
+vocal cord paralysis,False
+von willebrand disease,False
+vulvar cancer,False
+vulvodynia,True
+waldenstrom macroglobulinemia,False
+wet macular degeneration,False
+wheat allergy,False
+whiplash,False
+whipples disease,False
+whooping cough,False
+wilms tumor,False
+wilsons disease,False
+wisdom teeth,False
+wolff parkinson white syndrome,False
+wrinkles,False
+wrist pain,False
+x linked agammaglobulinemia,False
+yeast infection,True
+yips,False
+zika virus,False
+zollinger ellison syndrome,False

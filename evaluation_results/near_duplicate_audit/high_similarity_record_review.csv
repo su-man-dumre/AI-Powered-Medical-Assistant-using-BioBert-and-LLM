@@ -1,0 +1,305 @@
+record_id,disease,symptoms,candidate_pairs,max_similarity,other_diseases
+2745,Pyelonephritis,nausea painful urination frequent urination lower abdominal pain back pain,2,1.0000000000000002,Urinary Tract Infection
+84520,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain lower abdominal pain back pain,2,1.0000000000000002,Cystitis | Kidney Stone
+100218,Cystitis,retention of urine suprapubic pain sharp abdominal pain lower abdominal pain side pain,2,1.0000000000000002,Kidney Stone | Temporary Or Benign Blood In Urine
+3157,Pyelonephritis,suprapubic pain vomiting painful urination lower abdominal pain side pain,2,1.0,Kidney Stone | Pelvic Inflammatory Disease
+84516,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain involuntary urination frequent urination lower abdominal pain blood in urine back pain symptoms of bladder,2,1.0,Cystitis
+84745,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine back pain symptoms of bladder,2,1.0,Cystitis
+96660,Cholecystitis,sharp abdominal pain back pain burning abdominal pain lower body pain upper abdominal pain regurgitation 1,2,1.0,Gallstone
+102673,Pelvic Inflammatory Disease,suprapubic pain vomiting painful urination lower abdominal pain back pain,2,1.0,Kidney Stone | Pyelonephritis
+102727,Pelvic Inflammatory Disease,suprapubic pain sharp abdominal pain vomiting nausea lower abdominal pain back pain,2,1.0,Pyelonephritis
+120689,Gallstone,sharp chest pain sharp abdominal pain burning abdominal pain side pain upper abdominal pain,2,1.0,Acute Pancreatitis
+84623,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain blood in urine back pain,2,0.9999999999999998,Cystitis
+84582,Temporary Or Benign Blood In Urine,retention of urine sharp abdominal pain involuntary urination frequent urination lower abdominal pain blood in urine back pain symptoms of bladder,2,0.9999999999999996,Cystitis
+96971,Cholecystitis,sharp chest pain sharp abdominal pain back pain burning abdominal pain lower body pain upper abdominal pain regurgitation 1,2,0.9999999999999996,Gallstone
+4084,Problem During Pregnancy,sharp abdominal pain nausea lower abdominal pain back pain pain during pregnancy pelvic pain cramps and spasms,2,0.997849094640468,Vulvodynia
+52069,Kidney Stone,sharp abdominal pain vomiting frequent urination lower abdominal pain back pain low back pain side pain,2,0.9921717802577305,Pyelonephritis
+52103,Kidney Stone,retention of urine sharp abdominal pain frequent urination lower abdominal pain back pain side pain,2,0.9920568905460448,Cystitis
+51995,Kidney Stone,retention of urine suprapubic pain sharp abdominal pain lower abdominal pain back pain side pain,2,0.9911402992571744,Cystitis | Temporary Or Benign Blood In Urine
+52172,Kidney Stone,suprapubic pain vomiting painful urination lower abdominal pain back pain side pain,2,0.99023792513967,Pelvic Inflammatory Disease | Pyelonephritis
+51965,Kidney Stone,retention of urine suprapubic pain painful urination lower abdominal pain blood in urine back pain,1,1.0000000000000004,Urinary Tract Infection
+84916,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain painful urination back pain symptoms of bladder,1,1.0000000000000004,Cystitis
+84978,Temporary Or Benign Blood In Urine,retention of urine sharp abdominal pain painful urination involuntary urination blood in urine back pain symptoms of bladder,1,1.0000000000000004,Cystitis
+99779,Cystitis,retention of urine suprapubic pain painful urination side pain symptoms of bladder,1,1.0000000000000004,Temporary Or Benign Blood In Urine
+100005,Cystitis,retention of urine sharp abdominal pain painful urination involuntary urination blood in urine side pain symptoms of bladder,1,1.0000000000000004,Temporary Or Benign Blood In Urine
+115451,Urinary Tract Infection,retention of urine suprapubic pain painful urination lower abdominal pain blood in urine side pain,1,1.0000000000000004,Kidney Stone
+2878,Pyelonephritis,suprapubic pain vomiting nausea painful urination frequent urination back pain,1,1.0000000000000002,Urinary Tract Infection
+2969,Pyelonephritis,suprapubic pain painful urination frequent urination lower abdominal pain back pain low back pain,1,1.0000000000000002,Kidney Stone
+3139,Pyelonephritis,nausea frequent urination lower abdominal pain side pain,1,1.0000000000000002,Urinary Tract Infection
+5509,Acute Pancreatitis,sharp chest pain sharp abdominal pain nausea back pain lower body pain upper abdominal pain,1,1.0000000000000002,Gallstone
+6290,Acute Pancreatitis,sharp chest pain sharp abdominal pain side pain,1,1.0000000000000002,Cholecystitis
+24901,Vulvodynia,nausea painful urination lower abdominal pain pelvic pain burning abdominal pain side pain,1,1.0000000000000002,Pelvic Inflammatory Disease
+52059,Kidney Stone,retention of urine sharp abdominal pain painful urination frequent urination side pain,1,1.0000000000000002,Prostatitis
+52189,Kidney Stone,suprapubic pain painful urination frequent urination lower abdominal pain low back pain side pain,1,1.0000000000000002,Pyelonephritis
+72712,Prostatitis,retention of urine sharp abdominal pain painful urination frequent urination back pain,1,1.0000000000000002,Kidney Stone
+84495,Temporary Or Benign Blood In Urine,retention of urine sharp abdominal pain painful urination lower abdominal pain back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+84590,Temporary Or Benign Blood In Urine,sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine back pain,1,1.0000000000000002,Cystitis
+84682,Temporary Or Benign Blood In Urine,involuntary urination frequent urination blood in urine back pain,1,1.0000000000000002,Cystitis
+84700,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+84728,Temporary Or Benign Blood In Urine,painful urination involuntary urination frequent urination lower abdominal pain blood in urine back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+84838,Temporary Or Benign Blood In Urine,retention of urine painful urination involuntary urination frequent urination lower abdominal pain back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+84851,Temporary Or Benign Blood In Urine,suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+84881,Temporary Or Benign Blood In Urine,sharp abdominal pain painful urination lower abdominal pain blood in urine back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+84948,Temporary Or Benign Blood In Urine,retention of urine sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain back pain,1,1.0000000000000002,Cystitis
+85010,Temporary Or Benign Blood In Urine,frequent urination blood in urine back pain symptoms of bladder,1,1.0000000000000002,Cystitis
+88431,Urinary Tract Obstruction,retention of urine painful urination back pain,1,1.0000000000000002,Cystitis
+96516,Cholecystitis,vomiting nausea side pain lower body pain regurgitation 1,1,1.0000000000000002,Gallstone
+97249,Cholecystitis,sharp chest pain sharp abdominal pain back pain,1,1.0000000000000002,Acute Pancreatitis
+97254,Cholecystitis,sharp chest pain sharp abdominal pain vomiting back pain lower body pain regurgitation 1,1,1.0000000000000002,Gallstone
+99327,Cystitis,retention of urine painful urination side pain,1,1.0000000000000002,Urinary Tract Obstruction
+99353,Cystitis,retention of urine sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain side pain,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99483,Cystitis,retention of urine painful urination involuntary urination frequent urination lower abdominal pain side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99507,Cystitis,retention of urine suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99542,Cystitis,sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine side pain,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99626,Cystitis,painful urination involuntary urination frequent urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99672,Cystitis,sharp abdominal pain painful urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99835,Cystitis,frequent urination blood in urine side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99957,Cystitis,involuntary urination frequent urination blood in urine side pain,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+99965,Cystitis,retention of urine sharp abdominal pain painful urination lower abdominal pain side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+100174,Cystitis,suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain side pain symptoms of bladder,1,1.0000000000000002,Temporary Or Benign Blood In Urine
+102523,Pelvic Inflammatory Disease,nausea painful urination lower abdominal pain back pain pelvic pain burning abdominal pain,1,1.0000000000000002,Vulvodynia
+102840,Pelvic Inflammatory Disease,suprapubic pain nausea painful urination lower abdominal pain back pain,1,1.0000000000000002,Urinary Tract Infection
+115095,Urinary Tract Infection,suprapubic pain nausea painful urination lower abdominal pain side pain,1,1.0000000000000002,Pelvic Inflammatory Disease
+115193,Urinary Tract Infection,nausea painful urination frequent urination lower abdominal pain side pain,1,1.0000000000000002,Pyelonephritis
+115471,Urinary Tract Infection,nausea frequent urination lower abdominal pain back pain,1,1.0000000000000002,Pyelonephritis
+115483,Urinary Tract Infection,suprapubic pain vomiting nausea painful urination frequent urination side pain,1,1.0000000000000002,Pyelonephritis
+120316,Gallstone,vomiting nausea back pain lower body pain regurgitation 1,1,1.0000000000000002,Cholecystitis
+120495,Gallstone,sharp chest pain sharp abdominal pain vomiting side pain lower body pain regurgitation 1,1,1.0000000000000002,Cholecystitis
+120542,Gallstone,sharp chest pain sharp abdominal pain nausea side pain lower body pain upper abdominal pain,1,1.0000000000000002,Acute Pancreatitis
+2841,Pyelonephritis,sharp abdominal pain nausea lower abdominal pain back pain low back pain,1,1.0,Pain After An Operation
+2866,Pyelonephritis,painful urination frequent urination side pain,1,1.0,Kidney Stone
+2945,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting nausea lower abdominal pain side pain,1,1.0,Pelvic Inflammatory Disease
+2972,Pyelonephritis,suprapubic pain nausea painful urination frequent urination lower abdominal pain back pain,1,1.0,Urinary Tract Infection
+2992,Pyelonephritis,nausea lower abdominal pain blood in urine side pain,1,1.0,Urinary Tract Infection
+3094,Pyelonephritis,sharp abdominal pain painful urination blood in urine side pain,1,1.0,Urinary Tract Obstruction
+3118,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting painful urination frequent urination blood in urine side pain,1,1.0,Kidney Stone
+3123,Pyelonephritis,suprapubic pain vomiting painful urination frequent urination blood in urine side pain,1,1.0,Kidney Stone
+3151,Pyelonephritis,suprapubic pain sharp abdominal pain frequent urination lower abdominal pain blood in urine back pain,1,1.0,Kidney Stone
+3233,Pyelonephritis,sharp abdominal pain vomiting painful urination lower abdominal pain blood in urine side pain,1,1.0,Kidney Stone
+3278,Pyelonephritis,suprapubic pain lower abdominal pain low back pain side pain,1,1.0,Kidney Stone
+3994,Problem During Pregnancy,sharp abdominal pain lower abdominal pain back pain pelvic pain cramps and spasms,1,1.0,Vulvodynia
+5351,Acute Pancreatitis,sharp abdominal pain vomiting side pain lower body pain,1,1.0,Cholecystitis
+5805,Acute Pancreatitis,sharp abdominal pain vomiting diarrhea back pain,1,1.0,Diverticulitis
+5834,Acute Pancreatitis,vomiting nausea back pain lower body pain upper abdominal pain,1,1.0,Gallstone
+6028,Acute Pancreatitis,sharp chest pain vomiting nausea side pain upper abdominal pain,1,1.0,Gallstone
+6153,Acute Pancreatitis,sharp abdominal pain vomiting diarrhea back pain upper abdominal pain,1,1.0,Appendicitis
+6197,Acute Pancreatitis,sharp chest pain sharp abdominal pain back pain burning abdominal pain upper abdominal pain,1,1.0,Gallstone
+6258,Acute Pancreatitis,nausea back pain lower body pain,1,1.0,Gallstone
+9597,Spondylitis,leg pain side pain lower body pain stiffness all over,1,1.0,Ankylosing Spondylitis
+24320,Vulvodynia,nausea painful urination vaginal discharge side pain,1,1.0,Pelvic Inflammatory Disease
+24493,Vulvodynia,sharp abdominal pain lower abdominal pain pelvic pain side pain cramps and spasms,1,1.0,Problem During Pregnancy
+24747,Vulvodynia,sharp abdominal pain nausea lower abdominal pain pelvic pain burning abdominal pain side pain,1,1.0,Pelvic Inflammatory Disease
+25260,Vulvodynia,nausea painful urination side pain,1,1.0,Pelvic Inflammatory Disease
+33802,Pain After An Operation,sharp abdominal pain nausea lower abdominal pain low back pain side pain,1,1.0,Pyelonephritis
+49448,Fracture Of The Rib,sharp chest pain hip pain side pain ache all over,1,1.0,Sickle Cell Crisis
+49662,Fracture Of The Rib,side pain rib pain hurts to breath,1,1.0,Pleural Effusion
+51930,Kidney Stone,suprapubic pain sharp abdominal pain frequent urination lower abdominal pain blood in urine side pain,1,1.0,Pyelonephritis
+51974,Kidney Stone,sharp abdominal pain vomiting painful urination lower abdominal pain blood in urine back pain,1,1.0,Pyelonephritis
+51978,Kidney Stone,suprapubic pain lower abdominal pain back pain low back pain,1,1.0,Pyelonephritis
+52038,Kidney Stone,retention of urine vomiting painful urination lower abdominal pain blood in urine back pain,1,1.0,Urinary Tract Infection
+52181,Kidney Stone,retention of urine suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain side pain,1,1.0,Temporary Or Benign Blood In Urine
+52188,Kidney Stone,suprapubic pain vomiting painful urination frequent urination blood in urine back pain,1,1.0,Pyelonephritis
+52252,Kidney Stone,retention of urine suprapubic pain vomiting frequent urination blood in urine back pain,1,1.0,Urinary Tract Infection
+52353,Kidney Stone,suprapubic pain sharp abdominal pain vomiting painful urination frequent urination blood in urine back pain,1,1.0,Pyelonephritis
+52356,Kidney Stone,retention of urine suprapubic pain painful urination blood in urine back pain,1,1.0,Urinary Tract Obstruction
+52378,Kidney Stone,sharp abdominal pain vomiting painful urination lower abdominal pain side pain,1,1.0,Pelvic Inflammatory Disease
+52421,Kidney Stone,painful urination frequent urination back pain,1,1.0,Pyelonephritis
+71291,Sickle Cell Crisis,sharp chest pain hip pain back pain ache all over,1,1.0,Fracture Of The Rib
+72319,Prostatitis,retention of urine painful urination lower abdominal pain back pain,1,1.0,Urinary Tract Infection
+72437,Prostatitis,retention of urine sharp abdominal pain painful urination blood in urine back pain,1,1.0,Urinary Tract Obstruction
+72568,Prostatitis,lower abdominal pain back pain chills,1,1.0,Diverticulitis
+72684,Prostatitis,retention of urine painful urination back pain fever,1,1.0,Urinary Tract Infection
+72727,Prostatitis,retention of urine back pain,1,1.0,Epididymitis
+84523,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain lower abdominal pain back pain symptoms of bladder,1,1.0,Cystitis
+84560,Temporary Or Benign Blood In Urine,sharp abdominal pain involuntary urination lower abdominal pain back pain symptoms of bladder,1,1.0,Cystitis
+84565,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain involuntary urination frequent urination back pain symptoms of bladder,1,1.0,Cystitis
+84568,Temporary Or Benign Blood In Urine,painful urination involuntary urination lower abdominal pain back pain,1,1.0,Cystitis
+84571,Temporary Or Benign Blood In Urine,retention of urine sharp abdominal pain involuntary urination frequent urination blood in urine back pain symptoms of bladder,1,1.0,Cystitis
+84580,Temporary Or Benign Blood In Urine,sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain back pain symptoms of bladder,1,1.0,Cystitis
+84619,Temporary Or Benign Blood In Urine,retention of urine frequent urination back pain symptoms of bladder,1,1.0,Cystitis
+84744,Temporary Or Benign Blood In Urine,retention of urine painful urination back pain symptoms of bladder,1,1.0,Cystitis
+84776,Temporary Or Benign Blood In Urine,suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine back pain symptoms of bladder,1,1.0,Cystitis
+84778,Temporary Or Benign Blood In Urine,suprapubic pain sharp abdominal pain painful urination lower abdominal pain blood in urine back pain symptoms of bladder,1,1.0,Cystitis
+84787,Temporary Or Benign Blood In Urine,retention of urine sharp abdominal pain painful urination involuntary urination frequent urination back pain symptoms of bladder,1,1.0,Cystitis
+84802,Temporary Or Benign Blood In Urine,suprapubic pain painful urination involuntary urination lower abdominal pain back pain,1,1.0,Cystitis
+84819,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain back pain,1,1.0,Kidney Stone
+84831,Temporary Or Benign Blood In Urine,retention of urine painful urination involuntary urination blood in urine back pain,1,1.0,Cystitis
+84892,Temporary Or Benign Blood In Urine,sharp abdominal pain involuntary urination back pain symptoms of bladder,1,1.0,Cystitis
+84926,Temporary Or Benign Blood In Urine,retention of urine involuntary urination frequent urination lower abdominal pain blood in urine back pain,1,1.0,Cystitis
+84933,Temporary Or Benign Blood In Urine,suprapubic pain involuntary urination back pain,1,1.0,Cystitis
+84975,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain painful urination involuntary urination frequent urination back pain symptoms of bladder,1,1.0,Cystitis
+88391,Urinary Tract Obstruction,sharp abdominal pain painful urination blood in urine back pain,1,1.0,Pyelonephritis
+88392,Urinary Tract Obstruction,retention of urine sharp abdominal pain painful urination blood in urine side pain,1,1.0,Prostatitis
+88781,Urinary Tract Obstruction,retention of urine suprapubic pain painful urination blood in urine side pain,1,1.0,Kidney Stone
+96325,Cholecystitis,vomiting nausea side pain regurgitation 1,1,1.0,Gallstone
+96521,Cholecystitis,sharp abdominal pain vomiting nausea back pain lower body pain upper abdominal pain regurgitation 1,1,1.0,Gallstone
+96687,Cholecystitis,sharp abdominal pain vomiting back pain lower body pain,1,1.0,Acute Pancreatitis
+96913,Cholecystitis,sharp abdominal pain side pain lower body pain upper abdominal pain,1,1.0,Gallstone
+97158,Cholecystitis,sharp chest pain vomiting nausea back pain lower body pain regurgitation 1,1,1.0,Gallstone
+97176,Cholecystitis,sharp chest pain vomiting side pain lower body pain,1,1.0,Gallstone
+97245,Cholecystitis,nausea back pain upper abdominal pain stomach bloating,1,1.0,Appendicitis
+99359,Cystitis,retention of urine frequent urination side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99398,Cystitis,retention of urine suprapubic pain sharp abdominal pain lower abdominal pain side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99465,Cystitis,retention of urine sharp abdominal pain involuntary urination frequent urination blood in urine side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99482,Cystitis,sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99536,Cystitis,suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99540,Cystitis,suprapubic pain involuntary urination side pain,1,1.0,Temporary Or Benign Blood In Urine
+99567,Cystitis,suprapubic pain painful urination involuntary urination lower abdominal pain side pain,1,1.0,Temporary Or Benign Blood In Urine
+99813,Cystitis,retention of urine involuntary urination frequent urination lower abdominal pain blood in urine side pain,1,1.0,Temporary Or Benign Blood In Urine
+99822,Cystitis,retention of urine suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99838,Cystitis,sharp abdominal pain involuntary urination lower abdominal pain side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99857,Cystitis,painful urination involuntary urination lower abdominal pain side pain,1,1.0,Temporary Or Benign Blood In Urine
+99877,Cystitis,sharp abdominal pain involuntary urination side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99888,Cystitis,retention of urine suprapubic pain sharp abdominal pain involuntary urination frequent urination side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99925,Cystitis,retention of urine suprapubic pain sharp abdominal pain involuntary urination frequent urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+99997,Cystitis,suprapubic pain sharp abdominal pain painful urination lower abdominal pain blood in urine side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+100029,Cystitis,retention of urine painful urination side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+100034,Cystitis,retention of urine suprapubic pain painful urination involuntary urination frequent urination side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+100183,Cystitis,retention of urine painful urination involuntary urination blood in urine side pain,1,1.0,Temporary Or Benign Blood In Urine
+100236,Cystitis,retention of urine sharp abdominal pain painful urination involuntary urination frequent urination side pain symptoms of bladder,1,1.0,Temporary Or Benign Blood In Urine
+102385,Pelvic Inflammatory Disease,vomiting lower abdominal pain back pain burning abdominal pain,1,1.0,Appendicitis
+102505,Pelvic Inflammatory Disease,sharp abdominal pain vomiting painful urination lower abdominal pain back pain,1,1.0,Kidney Stone
+102786,Pelvic Inflammatory Disease,nausea painful urination vaginal discharge back pain,1,1.0,Vulvodynia
+102852,Pelvic Inflammatory Disease,nausea painful urination back pain,1,1.0,Vulvodynia
+102856,Pelvic Inflammatory Disease,sharp abdominal pain nausea lower abdominal pain back pain pelvic pain burning abdominal pain,1,1.0,Vulvodynia
+108172,Diverticulitis,sharp abdominal pain vomiting diarrhea side pain,1,1.0,Acute Pancreatitis
+108190,Diverticulitis,lower abdominal pain side pain chills,1,1.0,Prostatitis
+112764,Appendicitis,nausea lower abdominal pain side pain fever,1,1.0,Urinary Tract Infection
+112827,Appendicitis,sharp abdominal pain vomiting diarrhea side pain upper abdominal pain,1,1.0,Acute Pancreatitis
+113068,Appendicitis,nausea side pain upper abdominal pain stomach bloating,1,1.0,Cholecystitis
+113147,Appendicitis,vomiting lower abdominal pain burning abdominal pain side pain,1,1.0,Pelvic Inflammatory Disease
+114380,Pleural Effusion,shortness of breath side pain,1,1.0,Hyponatremia
+114495,Pleural Effusion,back pain rib pain hurts to breath,1,1.0,Fracture Of The Rib
+114502,Pleural Effusion,shortness of breath sharp chest pain cough back pain difficulty breathing,1,1.0,Pulmonary Embolism
+114919,Urinary Tract Infection,retention of urine vomiting painful urination lower abdominal pain blood in urine side pain,1,1.0,Kidney Stone
+115043,Urinary Tract Infection,nausea lower abdominal pain back pain fever,1,1.0,Appendicitis
+115132,Urinary Tract Infection,retention of urine suprapubic pain vomiting frequent urination blood in urine side pain,1,1.0,Kidney Stone
+115147,Urinary Tract Infection,nausea lower abdominal pain blood in urine back pain,1,1.0,Pyelonephritis
+115199,Urinary Tract Infection,suprapubic pain nausea painful urination frequent urination lower abdominal pain side pain,1,1.0,Pyelonephritis
+115362,Urinary Tract Infection,retention of urine painful urination side pain fever,1,1.0,Prostatitis
+115503,Urinary Tract Infection,retention of urine painful urination lower abdominal pain side pain,1,1.0,Prostatitis
+115588,Ankylosing Spondylitis,leg pain back pain lower body pain stiffness all over,1,1.0,Spondylitis
+120147,Gallstone,sharp abdominal pain back pain lower body pain upper abdominal pain,1,1.0,Cholecystitis
+120388,Gallstone,vomiting nausea side pain lower body pain upper abdominal pain,1,1.0,Acute Pancreatitis
+120407,Gallstone,sharp chest pain vomiting nausea side pain lower body pain regurgitation 1,1,1.0,Cholecystitis
+120442,Gallstone,sharp abdominal pain vomiting nausea side pain lower body pain upper abdominal pain regurgitation 1,1,1.0,Cholecystitis
+120581,Gallstone,vomiting nausea back pain regurgitation 1,1,1.0,Cholecystitis
+120600,Gallstone,sharp chest pain vomiting back pain lower body pain,1,1.0,Cholecystitis
+120620,Gallstone,nausea side pain lower body pain,1,1.0,Acute Pancreatitis
+120719,Gallstone,sharp chest pain vomiting nausea back pain upper abdominal pain,1,1.0,Acute Pancreatitis
+120759,Gallstone,sharp abdominal pain burning abdominal pain side pain lower body pain upper abdominal pain regurgitation 1,1,1.0,Cholecystitis
+123509,Hyponatremia,shortness of breath back pain,1,1.0,Pleural Effusion
+133144,Pulmonary Embolism,shortness of breath sharp chest pain cough side pain difficulty breathing,1,1.0,Pleural Effusion
+133879,Epididymitis,retention of urine side pain,1,1.0,Prostatitis
+3283,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting painful urination back pain,1,0.9999999999999998,Kidney Stone
+4344,Problem During Pregnancy,vomiting headache nausea lower abdominal pain back pain,1,0.9999999999999998,Pain After An Operation
+4497,Choledocholithiasis,sharp chest pain sharp abdominal pain vomiting nausea side pain upper abdominal pain,1,0.9999999999999998,Cholecystitis
+4593,Choledocholithiasis,sharp abdominal pain vomiting side pain upper abdominal pain,1,0.9999999999999998,Acute Pancreatitis
+5632,Acute Pancreatitis,sharp chest pain nausea side pain upper abdominal pain,1,0.9999999999999998,Cholecystitis
+5786,Acute Pancreatitis,sharp chest pain vomiting side pain lower body pain upper abdominal pain,1,0.9999999999999998,Gallstone
+6239,Acute Pancreatitis,sharp abdominal pain vomiting back pain upper abdominal pain,1,0.9999999999999998,Choledocholithiasis
+33631,Pain After An Operation,vomiting headache nausea lower abdominal pain side pain,1,0.9999999999999998,Problem During Pregnancy
+52258,Kidney Stone,suprapubic pain sharp abdominal pain vomiting painful urination side pain,1,0.9999999999999998,Pyelonephritis
+52313,Kidney Stone,retention of urine vomiting painful urination side pain,1,0.9999999999999998,Urinary Tract Infection
+72366,Prostatitis,painful urination frequent urination back pain fever,1,0.9999999999999998,Urinary Tract Infection
+72369,Prostatitis,sharp abdominal pain back pain fever chills,1,0.9999999999999998,Diverticulitis
+72577,Prostatitis,retention of urine painful urination frequent urination back pain,1,0.9999999999999998,Urinary Tract Infection
+72646,Prostatitis,sharp abdominal pain lower abdominal pain back pain fever chills,1,0.9999999999999998,Diverticulitis
+72689,Prostatitis,retention of urine sharp abdominal pain lower abdominal pain back pain,1,0.9999999999999998,Cystitis
+84526,Temporary Or Benign Blood In Urine,suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination back pain symptoms of bladder,1,0.9999999999999998,Cystitis
+84549,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain back pain,1,0.9999999999999998,Cystitis
+84781,Temporary Or Benign Blood In Urine,painful urination involuntary urination frequent urination lower abdominal pain back pain symptoms of bladder,1,0.9999999999999998,Cystitis
+84982,Temporary Or Benign Blood In Urine,suprapubic pain painful urination involuntary urination frequent urination back pain,1,0.9999999999999998,Cystitis
+96749,Cholecystitis,sharp abdominal pain vomiting nausea back pain lower body pain,1,0.9999999999999998,Gallstone
+96837,Cholecystitis,sharp chest pain sharp abdominal pain vomiting nausea back pain upper abdominal pain,1,0.9999999999999998,Choledocholithiasis
+96899,Cholecystitis,sharp chest pain vomiting side pain lower body pain upper abdominal pain regurgitation 1,1,0.9999999999999998,Gallstone
+97020,Cholecystitis,sharp chest pain nausea back pain upper abdominal pain,1,0.9999999999999998,Acute Pancreatitis
+99328,Cystitis,suprapubic pain painful urination involuntary urination frequent urination side pain,1,0.9999999999999998,Temporary Or Benign Blood In Urine
+99365,Cystitis,suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination side pain symptoms of bladder,1,0.9999999999999998,Temporary Or Benign Blood In Urine
+99432,Cystitis,retention of urine suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain side pain,1,0.9999999999999998,Temporary Or Benign Blood In Urine
+99503,Cystitis,retention of urine suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain blood in urine side pain,1,0.9999999999999998,Temporary Or Benign Blood In Urine
+99912,Cystitis,painful urination involuntary urination frequent urination lower abdominal pain side pain symptoms of bladder,1,0.9999999999999998,Temporary Or Benign Blood In Urine
+100000,Cystitis,retention of urine sharp abdominal pain lower abdominal pain side pain,1,0.9999999999999998,Prostatitis
+108250,Diverticulitis,sharp abdominal pain lower abdominal pain side pain fever chills,1,0.9999999999999998,Prostatitis
+108285,Diverticulitis,sharp abdominal pain side pain fever chills,1,0.9999999999999998,Prostatitis
+114904,Urinary Tract Infection,retention of urine painful urination frequent urination side pain,1,0.9999999999999998,Prostatitis
+115031,Urinary Tract Infection,retention of urine vomiting painful urination back pain,1,0.9999999999999998,Kidney Stone
+115092,Urinary Tract Infection,painful urination frequent urination side pain fever,1,0.9999999999999998,Prostatitis
+120426,Gallstone,sharp chest pain vomiting back pain lower body pain upper abdominal pain,1,0.9999999999999998,Acute Pancreatitis
+120434,Gallstone,sharp abdominal pain vomiting nausea side pain lower body pain,1,0.9999999999999998,Cholecystitis
+120624,Gallstone,sharp chest pain vomiting back pain lower body pain upper abdominal pain regurgitation 1,1,0.9999999999999998,Cholecystitis
+2807,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting frequent urination side pain,1,0.9999999999999996,Kidney Stone
+52084,Kidney Stone,suprapubic pain sharp abdominal pain vomiting frequent urination back pain,1,0.9999999999999996,Pyelonephritis
+96434,Cholecystitis,sharp abdominal pain vomiting nausea back pain upper abdominal pain stomach bloating,1,0.9999999999999996,Appendicitis
+99443,Cystitis,retention of urine sharp abdominal pain involuntary urination frequent urination lower abdominal pain blood in urine side pain symptoms of bladder,1,0.9999999999999996,Temporary Or Benign Blood In Urine
+113358,Appendicitis,sharp abdominal pain vomiting nausea side pain upper abdominal pain stomach bloating,1,0.9999999999999996,Cholecystitis
+120441,Gallstone,sharp chest pain sharp abdominal pain burning abdominal pain side pain lower body pain upper abdominal pain regurgitation 1,1,0.9999999999999996,Cholecystitis
+24436,Vulvodynia,sharp abdominal pain nausea lower abdominal pain back pain pain during pregnancy pelvic pain side pain cramps and spasms,1,0.997849094640468,Problem During Pregnancy
+84907,Temporary Or Benign Blood In Urine,retention of urine suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain back pain,1,0.9953236216868914,Cystitis
+99868,Cystitis,retention of urine suprapubic pain sharp abdominal pain painful urination involuntary urination frequent urination lower abdominal pain back pain side pain,1,0.9953236216868914,Temporary Or Benign Blood In Urine
+120606,Gallstone,sharp chest pain sharp abdominal pain back pain burning abdominal pain side pain lower body pain upper abdominal pain regurgitation 1,1,0.994054288429286,Cholecystitis
+25097,Vulvodynia,sharp abdominal pain lower abdominal pain back pain pain during pregnancy pelvic pain vaginal pain cramps and spasms,1,0.9934451324515772,Vaginal Cyst
+50526,Vaginal Cyst,sharp abdominal pain lower abdominal pain pain during pregnancy pelvic pain vaginal pain cramps and spasms,1,0.9934451324515772,Vulvodynia
+99565,Cystitis,retention of urine suprapubic pain painful urination frequent urination lower abdominal pain side pain,1,0.9933732273098798,Urinary Tract Infection
+114909,Urinary Tract Infection,retention of urine suprapubic pain painful urination frequent urination lower abdominal pain back pain side pain,1,0.9933732273098798,Cystitis
+39120,Threatened Pregnancy,sharp abdominal pain lower abdominal pain back pain pelvic pain problems during pregnancy spotting or bleeding during pregnancy cramps and spasms blood clots during menstrual periods uterine contractions,1,0.9933553927074772,Spontaneous Abortion
+119314,Spontaneous Abortion,sharp abdominal pain lower abdominal pain pelvic pain problems during pregnancy spotting or bleeding during pregnancy cramps and spasms blood clots during menstrual periods uterine contractions,1,0.9933553927074772,Threatened Pregnancy
+52220,Kidney Stone,retention of urine suprapubic pain sharp abdominal pain frequent urination lower abdominal pain back pain side pain,1,0.9933549773943448,Cystitis
+99591,Cystitis,retention of urine suprapubic pain sharp abdominal pain frequent urination lower abdominal pain back pain,1,0.9933549773943448,Kidney Stone
+2867,Pyelonephritis,suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain back pain,1,0.9930793139651174,Kidney Stone
+52283,Kidney Stone,suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain back pain side pain,1,0.9930793139651174,Pyelonephritis
+24279,Vulvodynia,sharp abdominal pain nausea lower abdominal pain pain during pregnancy pelvic pain cramps and spasms,1,0.9930336189699084,Problem During Pregnancy
+120547,Gallstone,sharp abdominal pain back pain burning abdominal pain side pain lower body pain upper abdominal pain regurgitation 1,1,0.993021452421154,Cholecystitis
+72621,Prostatitis,retention of urine painful urination frequent urination lower abdominal pain back pain fever,1,0.9928999416373906,Urinary Tract Infection
+115211,Urinary Tract Infection,retention of urine painful urination frequent urination lower abdominal pain back pain side pain fever,1,0.9928999416373906,Prostatitis
+25175,Vulvodynia,sharp abdominal pain lower abdominal pain back pain pain during pregnancy burning abdominal pain cramps and spasms,1,0.99269351305797,Spontaneous Abortion
+118864,Spontaneous Abortion,sharp abdominal pain lower abdominal pain pain during pregnancy burning abdominal pain cramps and spasms,1,0.99269351305797,Vulvodynia
+4125,Problem During Pregnancy,lower abdominal pain back pain pain during pregnancy spotting or bleeding during pregnancy cramps and spasms,1,0.9926896356910953,Spontaneous Abortion
+119624,Spontaneous Abortion,lower abdominal pain pain during pregnancy spotting or bleeding during pregnancy cramps and spasms,1,0.9926896356910953,Problem During Pregnancy
+3187,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting frequent urination lower abdominal pain back pain,1,0.9925159366083792,Kidney Stone
+52267,Kidney Stone,suprapubic pain sharp abdominal pain vomiting frequent urination lower abdominal pain back pain side pain,1,0.9925159366083792,Pyelonephritis
+52151,Kidney Stone,retention of urine suprapubic pain vomiting painful urination lower abdominal pain back pain side pain,1,0.9925119799984652,Urinary Tract Infection
+114959,Urinary Tract Infection,retention of urine suprapubic pain vomiting painful urination lower abdominal pain back pain,1,0.9925119799984652,Kidney Stone
+51961,Kidney Stone,retention of urine painful urination frequent urination lower abdominal pain back pain side pain,1,0.992225074644931,Cystitis
+99486,Cystitis,retention of urine painful urination frequent urination lower abdominal pain side pain,1,0.992225074644931,Kidney Stone
+3102,Pyelonephritis,sharp abdominal pain vomiting frequent urination lower abdominal pain low back pain side pain,1,0.9921717802577305,Kidney Stone
+3141,Pyelonephritis,sharp abdominal pain vomiting frequent urination lower abdominal pain back pain low back pain,1,0.9921717802577305,Kidney Stone
+1694,Vaginitis,sharp abdominal pain painful urination lower abdominal pain pain during pregnancy pelvic pain,1,0.9921110101401868,Vulvodynia
+24643,Vulvodynia,sharp abdominal pain painful urination lower abdominal pain back pain pain during pregnancy pelvic pain,1,0.9921110101401868,Vaginitis
+100010,Cystitis,retention of urine sharp abdominal pain frequent urination lower abdominal pain side pain,1,0.9920568905460448,Kidney Stone
+100080,Cystitis,retention of urine sharp abdominal pain frequent urination lower abdominal pain back pain,1,0.9920568905460448,Kidney Stone
+99950,Cystitis,retention of urine suprapubic pain painful urination involuntary urination frequent urination lower abdominal pain blood in urine back pain side pain symptoms of bladder,1,0.9919967685282436,Temporary Or Benign Blood In Urine
+39078,Threatened Pregnancy,sharp abdominal pain lower abdominal pain back pain pelvic pain problems during pregnancy spotting or bleeding during pregnancy cramps and spasms blood clots during menstrual periods,1,0.9918873033952708,Vaginal Cyst
+50706,Vaginal Cyst,sharp abdominal pain lower abdominal pain pelvic pain problems during pregnancy spotting or bleeding during pregnancy cramps and spasms blood clots during menstrual periods,1,0.9918873033952708,Threatened Pregnancy
+99761,Cystitis,retention of urine suprapubic pain sharp abdominal pain involuntary urination frequent urination lower abdominal pain blood in urine back pain side pain symptoms of bladder,1,0.9917968720599052,Temporary Or Benign Blood In Urine
+5487,Acute Pancreatitis,sharp chest pain sharp abdominal pain back pain burning abdominal pain side pain upper abdominal pain,1,0.9914229703713082,Gallstone
+96992,Cholecystitis,sharp chest pain back pain side pain lower body pain upper abdominal pain regurgitation 1,1,0.9912997435285532,Gallstone
+120396,Gallstone,sharp chest pain side pain lower body pain upper abdominal pain regurgitation 1,1,0.9912997435285532,Cholecystitis
+4382,Problem During Pregnancy,sharp abdominal pain nausea lower abdominal pain pain during pregnancy pelvic pain,1,0.9912157792622904,Vulvodynia
+24360,Vulvodynia,sharp abdominal pain nausea lower abdominal pain back pain pain during pregnancy pelvic pain,1,0.9912157792622904,Problem During Pregnancy
+2917,Pyelonephritis,sharp abdominal pain frequent urination lower abdominal pain back pain low back pain side pain,1,0.9911531915240772,Kidney Stone
+52053,Kidney Stone,sharp abdominal pain frequent urination lower abdominal pain low back pain side pain,1,0.9911531915240772,Pyelonephritis
+96983,Cholecystitis,sharp abdominal pain back pain burning abdominal pain side pain upper abdominal pain regurgitation 1,1,0.991087076366226,Gallstone
+120380,Gallstone,sharp abdominal pain back pain burning abdominal pain upper abdominal pain regurgitation 1,1,0.991087076366226,Cholecystitis
+96260,Cholecystitis,sharp chest pain back pain burning abdominal pain side pain lower body pain regurgitation 1,1,0.9909132999473592,Gallstone
+120635,Gallstone,sharp chest pain back pain burning abdominal pain lower body pain regurgitation 1,1,0.9909132999473592,Cholecystitis
+99406,Cystitis,retention of urine sharp abdominal pain involuntary urination frequent urination lower abdominal pain blood in urine back pain side pain symptoms of bladder,1,0.9909045563240052,Temporary Or Benign Blood In Urine
+3263,Pyelonephritis,suprapubic pain nausea frequent urination lower abdominal pain side pain,1,0.9908992144408778,Urinary Tract Infection
+114881,Urinary Tract Infection,suprapubic pain nausea frequent urination lower abdominal pain back pain side pain,1,0.9908992144408778,Pyelonephritis
+39313,Threatened Pregnancy,sharp abdominal pain lower abdominal pain back pain spotting or bleeding during pregnancy blood clots during menstrual periods uterine contractions,1,0.9908626716726188,Spontaneous Abortion
+119756,Spontaneous Abortion,sharp abdominal pain lower abdominal pain spotting or bleeding during pregnancy blood clots during menstrual periods uterine contractions,1,0.9908626716726188,Threatened Pregnancy
+114990,Urinary Tract Infection,nausea painful urination frequent urination lower abdominal pain back pain side pain,1,0.990738993606731,Pyelonephritis
+2962,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting nausea lower abdominal pain back pain side pain,1,0.9905539957129296,Pelvic Inflammatory Disease
+3213,Pyelonephritis,vomiting frequent urination lower abdominal pain back pain low back pain,1,0.9904783229309574,Kidney Stone
+51981,Kidney Stone,vomiting frequent urination lower abdominal pain back pain low back pain side pain,1,0.9904783229309574,Pyelonephritis
+84514,Temporary Or Benign Blood In Urine,suprapubic pain sharp abdominal pain painful urination involuntary urination lower abdominal pain blood in urine back pain symptoms of bladder,1,0.9903447626934604,Cystitis
+100196,Cystitis,suprapubic pain sharp abdominal pain painful urination involuntary urination lower abdominal pain blood in urine back pain side pain symptoms of bladder,1,0.9903447626934604,Temporary Or Benign Blood In Urine
+39394,Threatened Pregnancy,sharp abdominal pain lower abdominal pain back pain pelvic pain problems during pregnancy spotting or bleeding during pregnancy uterine contractions,1,0.9903337121155228,Spontaneous Abortion
+118987,Spontaneous Abortion,sharp abdominal pain lower abdominal pain pelvic pain problems during pregnancy spotting or bleeding during pregnancy uterine contractions,1,0.9903337121155228,Threatened Pregnancy
+4161,Problem During Pregnancy,sharp abdominal pain lower abdominal pain pain during pregnancy cramps and spasms,1,0.9902749231139352,Vulvodynia
+24425,Vulvodynia,sharp abdominal pain lower abdominal pain back pain pain during pregnancy cramps and spasms,1,0.9902749231139352,Problem During Pregnancy
+2830,Pyelonephritis,sharp abdominal pain nausea painful urination lower abdominal pain side pain,1,0.990153066585638,Vulvodynia
+24226,Vulvodynia,sharp abdominal pain nausea painful urination lower abdominal pain back pain side pain,1,0.990153066585638,Pyelonephritis
+100117,Cystitis,retention of urine suprapubic pain sharp abdominal pain painful urination frequent urination lower abdominal pain blood in urine back pain side pain,1,0.990092588493413,Temporary Or Benign Blood In Urine
+3147,Pyelonephritis,sharp abdominal pain vomiting nausea lower abdominal pain low back pain side pain,1,0.9900017764759368,Pain After An Operation
+33728,Pain After An Operation,sharp abdominal pain vomiting nausea lower abdominal pain back pain low back pain side pain,1,0.9900017764759368,Pyelonephritis

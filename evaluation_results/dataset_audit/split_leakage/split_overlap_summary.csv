@@ -1,0 +1,3 @@
+split,total_rows,overlapping_rows,overlap_percentage,conflicting_label_rows
+validation,24732,2880,11.64,2880
+test,24732,2916,11.79,2916

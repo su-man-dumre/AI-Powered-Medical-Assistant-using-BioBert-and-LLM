@@ -1,0 +1,7 @@
+variant_1,variant_2,agreement_percent
+A_original,B_period,97.0
+A_original,C_patient_reports,94.0
+A_original,D_sentence_case,97.0
+B_period,C_patient_reports,94.0
+B_period,D_sentence_case,96.0
+C_patient_reports,D_sentence_case,93.0

@@ -1,0 +1,271 @@
+disease,examples,unique_words,unique_combinations,avg_words
+Abdominal Hernia,252,23,252,16.55
+Acne,237,154,237,18.3
+Actinic Keratosis,574,21,574,17.67
+Acute Bronchiolitis,1116,21,1116,11.43
+Acute Bronchitis,956,21,956,12.29
+Acute Bronchospasm,547,18,547,10.5
+Acute Kidney Injury,780,20,780,12.65
+Acute Otitis Media,385,16,385,11.6
+Acute Pancreatitis,1100,16,1100,12.89
+Acute Respiratory Distress Syndrome (Ards),242,17,242,10.18
+Acute Sinusitis,691,18,691,11.0
+Acute Stress Reaction,745,23,745,12.89
+Adjustment Reaction,224,16,224,9.65
+Alcohol Abuse,259,21,259,11.57
+Alcohol Withdrawal,507,20,507,11.34
+Allergy,797,257,797,13.62
+Angina,783,20,783,12.12
+Ankylosing Spondylitis,415,14,415,12.19
+Anxiety,1145,27,1145,14.44
+Aortic Valve Disease,263,17,263,9.54
+Appendicitis,691,15,691,11.98
+Arthritis,46,141,46,34.85
+Arthritis Of The Hip,1163,20,1163,15.36
+Asthma,642,20,642,11.66
+Atrophic Skin Condition,184,14,184,12.6
+Attention Deficit Hyperactivity Disorder (Adhd),252,19,252,11.34
+Autism,284,19,284,10.96
+Balanitis,291,14,291,9.96
+Bell Palsy,514,19,514,12.3
+Benign Paroxysmal Positional Vertical (Bppv),272,12,272,7.4
+Benign Prostatic Hyperplasia (Bph),1158,22,1158,15.84
+Benign Vaginal Discharge (Leukorrhea),469,15,469,13.17
+Bipolar Disorder,299,21,299,13.85
+Bladder Disorder,91,16,91,12.51
+Blepharitis,590,21,590,17.38
+Brachial Neuritis,741,16,741,13.96
+Breast Infection (Mastitis),307,22,307,15.37
+Bronchial Asthma,49,222,49,39.37
+Bursitis,1182,11,1182,14.21
+Callus,261,15,261,14.34
+Carpal Tunnel Syndrome,786,16,786,15.82
+Cataract,321,18,321,13.69
+Cervical Spondylosis,49,132,49,28.86
+Chalazion,458,19,458,13.74
+Chicken Pox,49,208,49,30.06
+Cholecystitis,1039,20,1039,15.2
+Choledocholithiasis,260,12,260,9.3
+Chronic Back Pain,766,18,766,15.6
+Chronic Constipation,741,20,741,15.27
+Chronic Glaucoma,357,23,357,18.89
+Chronic Obstructive Pulmonary Disease (Copd),554,19,554,12.6
+Chronic Otitis Media,459,18,459,12.35
+Chronic Pain Disorder,449,14,449,12.18
+Chronic Sinusitis,417,15,417,9.99
+Common Cold,752,264,752,10.84
+Complex Regional Pain Syndrome,1093,24,1093,16.79
+Concussion,1186,17,1186,10.17
+Conduct Disorder,478,19,478,10.94
+Conductive Hearing Loss,446,18,446,13.58
+Conjunctivitis,750,18,750,11.71
+Conjunctivitis Due To Allergy,1115,20,1115,13.43
+Conjunctivitis Due To Virus,388,17,388,11.43
+Contact Dermatitis,651,21,651,15.67
+Cornea Infection,646,21,646,17.43
+Corneal Abrasion,116,18,116,15.66
+Corneal Disorder,201,20,201,16.85
+Croup,682,20,682,11.1
+Cystitis,961,19,961,15.08
+Degenerative Disc Disease,544,15,544,13.1
+Delirium,434,24,434,13.23
+Dengue,50,239,50,31.58
+Dental Caries,1078,16,1078,11.88
+Depression,549,24,549,14.01
+Dermatitis Due To Sun Exposure,206,19,206,14.78
+Developmental Disability,784,23,784,13.49
+Deviated Nasal Septum,462,17,462,9.56
+Diabetes,50,281,50,25.68
+Diabetic Ketoacidosis,489,18,489,10.9
+Diabetic Peripheral Neuropathy,282,18,282,13.91
+Diabetic Retinopathy,62,19,62,15.76
+Diaper Rash,790,19,790,10.62
+Dimorphic Hemorrhoids,41,135,41,39.71
+Diverticulitis,1069,16,1069,11.83
+Diverticulosis,424,15,424,10.61
+Drug Abuse,404,20,404,11.87
+Drug Abuse (Opioids),326,20,326,11.16
+Drug Reaction,844,317,844,11.75
+Dry Eye Of Unknown Cause,403,23,403,20.26
+Dysthymic Disorder,262,21,262,12.58
+Ear Drum Damage,743,20,743,16.24
+Ear Wax Impaction,427,17,427,12.8
+Eating Disorder,292,19,292,11.03
+Eczema,966,22,966,15.76
+Envenomation From Spider Or Animal Bite,288,17,288,12.41
+Epididymitis,316,17,316,12.93
+Erectile Dysfunction,434,21,434,14.99
+Esophagitis,1140,19,1140,13.39
+Eustachian Tube Dysfunction (Ear Disorder),764,23,764,14.78
+Eye Alignment Disorder,282,18,282,12.64
+Fibromyalgia,381,14,381,12.48
+Flu,462,13,462,7.16
+Food Allergy,256,17,256,10.93
+Fracture Of The Arm,360,9,360,14.1
+Fracture Of The Facial Bones,287,18,287,11.49
+Fracture Of The Leg,503,13,503,12.44
+Fracture Of The Rib,777,22,777,15.45
+Fungal Infection,50,238,50,41.66
+Fungal Infection Of The Hair,928,22,928,16.68
+Fungal Infection Of The Skin,337,21,337,16.02
+Gallstone,636,15,636,12.97
+Ganglion Cyst,522,14,522,17.12
+Gastritis,423,13,423,9.91
+Gastroduodenal Ulcer,460,14,460,13.41
+Gastroesophageal Reflux Disease,48,214,48,29.15
+Gastroesophageal Reflux Disease (Gerd),271,15,271,11.45
+Gastrointestinal Hemorrhage,1132,17,1132,10.8
+Glaucoma,184,18,184,15.0
+Gout,1164,12,1164,16.47
+Gum Disease,667,16,667,11.28
+Heart Attack,781,18,781,11.32
+Heart Block,404,17,404,9.55
+Heart Failure,754,20,754,11.56
+Hemangioma,399,17,399,14.33
+Hemiplegia,290,20,290,10.96
+Hemorrhoids,756,23,756,16.86
+Herniated Disk,609,13,609,12.6
+Herpangina,291,15,291,8.32
+Hiatal Hernia,766,17,766,13.47
+Hyperemesis Gravidarum,757,14,757,10.82
+Hyperkalemia,480,22,480,12.42
+Hypertension,50,187,50,25.48
+Hypertensive Heart Disease,776,18,776,9.96
+Hypoglycemia,1197,21,1197,10.54
+Hypokalemia,347,15,347,10.91
+Hyponatremia,270,13,270,9.31
+Hypovolemia,269,13,269,7.24
+Idiopathic Absence Of Menstruation,281,18,281,12.96
+Idiopathic Excessive Menstruation,722,24,722,15.78
+Idiopathic Irregular Menstrual Cycle,703,20,703,13.9
+Idiopathic Painful Menstruation,712,22,712,15.93
+Ileus,222,13,222,10.36
+Impetigo,524,270,524,13.26
+Indigestion,233,13,233,9.46
+Infectious Gastroenteritis,894,20,894,11.59
+Ingrown Toe Nail,454,24,454,20.8
+Inguinal Hernia,361,20,361,16.73
+Injury To The Arm,1169,17,1169,16.23
+Injury To The Face,273,14,273,10.51
+Injury To The Leg,1166,19,1166,16.95
+Injury To The Shoulder,300,16,300,14.64
+Injury To The Trunk,779,21,779,15.77
+Insect Bite,462,17,462,13.33
+Interstitial Lung Disease,249,15,249,8.61
+Intestinal Obstruction,255,16,255,10.97
+Intracerebral Hemorrhage,449,14,449,8.08
+Iridocyclitis,255,17,255,12.78
+Iron Deficiency Anemia,527,17,527,9.87
+Irritable Bowel Syndrome,301,13,301,9.94
+Ischemic Heart Disease,766,19,766,11.17
+Itching Of Unknown Cause,297,21,297,13.45
+Jaundice,38,101,38,35.42
+Joint Effusion,277,12,277,11.84
+Kidney Stone,504,17,504,14.09
+Labyrinthitis,495,19,495,11.3
+Laryngitis,502,17,502,10.43
+Lipoma,498,17,498,14.75
+Liver Disease,1171,24,1171,13.85
+Lymphadenitis,278,12,278,9.09
+Lymphedema,297,16,297,11.01
+Macular Degeneration,578,22,578,17.36
+Malaria,44,95,44,32.66
+Marijuana Abuse,931,27,931,15.61
+Migraine,47,135,47,25.38
+Mitral Valve Disease,256,16,256,9.46
+Molluscum Contagiosum,202,19,202,15.53
+Mononeuritis,478,16,478,14.86
+Multiple Sclerosis,764,18,764,11.41
+Muscle Spasm,436,20,436,14.77
+Myopia,254,18,254,15.07
+Neuralgia,274,15,274,12.77
+Neurosis,697,22,697,12.73
+Noninfectious Gastroenteritis,873,19,873,11.09
+Nose Disorder,1080,17,1080,9.88
+Obsessive Compulsive Disorder (Ocd),260,22,260,12.63
+Obstructive Sleep Apnea (Osa),1191,20,1191,11.66
+Onychomycosis,260,23,260,18.35
+Oppositional Disorder,363,21,363,12.51
+Oral Mucosal Lesion,466,14,466,8.83
+Oral Thrush (Yeast Infection),515,16,515,9.06
+Osteoarthritis,768,14,768,12.66
+Otitis Externa (Swimmer'S Ear),733,17,733,14.1
+Otitis Media,647,19,647,11.99
+Ovarian Cyst,215,14,215,10.7
+Pain After An Operation,734,13,734,12.39
+Panic Disorder,762,23,762,12.37
+Parkinson Disease,297,20,297,12.1
+Paronychia,267,19,267,21.96
+Paroxysmal Ventricular Tachycardia,408,18,408,11.78
+Pelvic Inflammatory Disease,683,16,683,12.52
+Pelvic Organ Prolapse,267,16,267,11.59
+Peptic Ulcer Disease,50,297,50,28.04
+Peripheral Nerve Disorder,1145,21,1145,14.44
+Personality Disorder,400,24,400,14.78
+Pleural Effusion,446,16,446,11.92
+Pneumonia,997,207,997,11.38
+Post-Traumatic Stress Disorder (Ptsd),118,21,118,12.69
+Postpartum Depression,280,20,280,12.91
+Problem During Pregnancy,754,18,754,14.42
+Prostatitis,457,16,457,11.53
+Psoriasis,645,297,645,16.91
+Psychotic Disorder,401,22,401,13.89
+Pulmonary Congestion,252,17,252,10.36
+Pulmonary Embolism,758,16,758,10.67
+Pulmonary Hypertension,263,15,263,8.27
+Pyelonephritis,543,16,543,13.35
+Pyogenic Skin Infection,785,15,785,16.49
+Rectal Disorder,734,20,734,13.66
+Rheumatoid Arthritis,501,14,501,13.12
+Rosacea,410,19,410,14.96
+Schizophrenia,461,23,461,14.38
+Sciatica,474,22,474,17.33
+Seasonal Allergies (Hay Fever),781,17,781,9.38
+Sebaceous Cyst,758,19,758,17.52
+Seborrheic Dermatitis,675,25,675,19.11
+Seborrheic Keratosis,321,17,321,14.66
+Sensorineural Hearing Loss,476,19,476,13.4
+Sepsis,773,18,773,10.32
+Sialoadenitis,310,16,310,9.84
+Sickle Cell Crisis,737,15,737,13.64
+Sinus Bradycardia,693,19,693,11.91
+Skin Cancer,289,17,289,14.47
+Skin Disorder,118,19,118,17.75
+Skin Pigmentation Disorder,304,20,304,17.02
+Skin Polyp,256,20,256,16.84
+Smoking Or Tobacco Addiction,784,22,784,12.12
+Social Phobia,197,18,197,11.57
+Spinal Stenosis,887,18,887,14.03
+Spondylitis,253,15,253,12.84
+Spondylolisthesis,411,17,411,13.56
+Spondylosis,906,18,906,14.54
+Spontaneous Abortion,1060,24,1060,19.08
+Sprain Or Strain,1120,16,1120,14.54
+Strep Throat,1134,21,1134,10.91
+Stroke,430,22,430,12.13
+Stye,796,20,796,16.37
+Teething Syndrome,269,16,269,9.49
+Temporary Or Benign Blood In Urine,540,19,540,15.39
+Tendinitis,484,14,484,14.22
+Threatened Pregnancy,666,24,666,16.93
+Thrombophlebitis,288,15,288,13.39
+Tonsillitis,275,19,275,13.27
+Tooth Abscess,430,14,430,10.82
+Tooth Disorder,377,15,377,10.17
+Transient Ischemic Attack,485,18,485,12.18
+Typhoid,50,228,50,30.72
+Urethritis,261,17,261,11.46
+Urge Incontinence,255,17,255,12.67
+Urinary Tract Infection,678,314,678,13.37
+Urinary Tract Obstruction,436,19,436,14.64
+Uterine Fibroids,215,18,215,12.21
+Vaginal Cyst,1042,23,1042,18.59
+Vaginal Yeast Infection,432,15,432,12.23
+Vaginitis,738,15,738,14.22
+Varicocele Of The Testicles,524,20,524,15.35
+Varicose Veins,50,219,50,28.52
+Viral Exanthem,437,17,437,10.81
+Viral Warts,186,15,186,11.6
+Vulvodynia,1127,18,1127,14.31
+White Blood Cell Disease,268,11,268,6.12
+Yeast Infection,272,13,272,10.77

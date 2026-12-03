@@ -1,0 +1,181 @@
+source_id,disease,label,variant,input_text,rank,predicted_disease,score,is_correct
+VAL_0027,Acute Bronchospasm,5,A_original,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,1,Chronic Obstructive Pulmonary Disease (Copd),0.680031,False
+VAL_0027,Acute Bronchospasm,5,A_original,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,2,Acute Bronchospasm,0.254566,True
+VAL_0027,Acute Bronchospasm,5,A_original,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,3,Asthma,0.008075,False
+VAL_0027,Acute Bronchospasm,5,A_original,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,4,Acute Bronchitis,0.005525,False
+VAL_0027,Acute Bronchospasm,5,A_original,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,5,Hypertensive Heart Disease,0.00417,False
+VAL_0027,Acute Bronchospasm,5,B_period,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,1,Acute Bronchospasm,0.601297,True
+VAL_0027,Acute Bronchospasm,5,B_period,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,2,Chronic Obstructive Pulmonary Disease (Copd),0.326385,False
+VAL_0027,Acute Bronchospasm,5,B_period,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,3,Pneumonia,0.012221,False
+VAL_0027,Acute Bronchospasm,5,B_period,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,4,Asthma,0.011508,False
+VAL_0027,Acute Bronchospasm,5,B_period,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,5,Acute Bronchitis,0.006942,False
+VAL_0027,Acute Bronchospasm,5,C_patient_reports,the patient reports: shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,1,Chronic Obstructive Pulmonary Disease (Copd),0.598919,False
+VAL_0027,Acute Bronchospasm,5,C_patient_reports,the patient reports: shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,2,Acute Bronchospasm,0.247385,True
+VAL_0027,Acute Bronchospasm,5,C_patient_reports,the patient reports: shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,3,Acute Bronchitis,0.041637,False
+VAL_0027,Acute Bronchospasm,5,C_patient_reports,the patient reports: shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,4,Pneumonia,0.030232,False
+VAL_0027,Acute Bronchospasm,5,C_patient_reports,the patient reports: shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.,5,Asthma,0.02235,False
+VAL_0027,Acute Bronchospasm,5,D_sentence_case,Shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,1,Chronic Obstructive Pulmonary Disease (Copd),0.610603,False
+VAL_0027,Acute Bronchospasm,5,D_sentence_case,Shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,2,Acute Bronchospasm,0.322441,True
+VAL_0027,Acute Bronchospasm,5,D_sentence_case,Shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,3,Asthma,0.007612,False
+VAL_0027,Acute Bronchospasm,5,D_sentence_case,Shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,4,Acute Bronchitis,0.005553,False
+VAL_0027,Acute Bronchospasm,5,D_sentence_case,Shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,5,Hypertensive Heart Disease,0.004582,False
+VAL_0397,Diabetic Retinopathy,79,A_original,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,1,Dry Eye Of Unknown Cause,0.410227,False
+VAL_0397,Diabetic Retinopathy,79,A_original,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,2,Diabetic Retinopathy,0.17115,True
+VAL_0397,Diabetic Retinopathy,79,A_original,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,3,Macular Degeneration,0.12561,False
+VAL_0397,Diabetic Retinopathy,79,A_original,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,4,Cataract,0.053001,False
+VAL_0397,Diabetic Retinopathy,79,A_original,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,5,Glaucoma,0.039105,False
+VAL_0397,Diabetic Retinopathy,79,B_period,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,1,Dry Eye Of Unknown Cause,0.204584,False
+VAL_0397,Diabetic Retinopathy,79,B_period,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,2,Macular Degeneration,0.176494,False
+VAL_0397,Diabetic Retinopathy,79,B_period,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,3,Diabetic Retinopathy,0.173867,True
+VAL_0397,Diabetic Retinopathy,79,B_period,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,4,Cataract,0.118752,False
+VAL_0397,Diabetic Retinopathy,79,B_period,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,5,Glaucoma,0.053465,False
+VAL_0397,Diabetic Retinopathy,79,C_patient_reports,the patient reports: symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,1,Chronic Glaucoma,0.139521,False
+VAL_0397,Diabetic Retinopathy,79,C_patient_reports,the patient reports: symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,2,Macular Degeneration,0.132698,False
+VAL_0397,Diabetic Retinopathy,79,C_patient_reports,the patient reports: symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,3,Diabetic Retinopathy,0.132073,True
+VAL_0397,Diabetic Retinopathy,79,C_patient_reports,the patient reports: symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,4,Dry Eye Of Unknown Cause,0.123362,False
+VAL_0397,Diabetic Retinopathy,79,C_patient_reports,the patient reports: symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.,5,Cataract,0.083097,False
+VAL_0397,Diabetic Retinopathy,79,D_sentence_case,Symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,1,Dry Eye Of Unknown Cause,0.524073,False
+VAL_0397,Diabetic Retinopathy,79,D_sentence_case,Symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,2,Diabetic Retinopathy,0.137586,True
+VAL_0397,Diabetic Retinopathy,79,D_sentence_case,Symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,3,Macular Degeneration,0.091914,False
+VAL_0397,Diabetic Retinopathy,79,D_sentence_case,Symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,4,Cataract,0.036884,False
+VAL_0397,Diabetic Retinopathy,79,D_sentence_case,Symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,5,Glaucoma,0.029447,False
+VAL_0412,Diverticulitis,82,A_original,sharp abdominal pain side pain fever,1,Diverticulitis,0.720703,True
+VAL_0412,Diverticulitis,82,A_original,sharp abdominal pain side pain fever,2,Appendicitis,0.226334,False
+VAL_0412,Diverticulitis,82,A_original,sharp abdominal pain side pain fever,3,Choledocholithiasis,0.008157,False
+VAL_0412,Diverticulitis,82,A_original,sharp abdominal pain side pain fever,4,Ileus,0.004993,False
+VAL_0412,Diverticulitis,82,A_original,sharp abdominal pain side pain fever,5,Diabetic Ketoacidosis,0.004822,False
+VAL_0412,Diverticulitis,82,B_period,sharp abdominal pain side pain fever.,1,Diverticulitis,0.718222,True
+VAL_0412,Diverticulitis,82,B_period,sharp abdominal pain side pain fever.,2,Appendicitis,0.141164,False
+VAL_0412,Diverticulitis,82,B_period,sharp abdominal pain side pain fever.,3,Choledocholithiasis,0.016431,False
+VAL_0412,Diverticulitis,82,B_period,sharp abdominal pain side pain fever.,4,Diabetic Ketoacidosis,0.014297,False
+VAL_0412,Diverticulitis,82,B_period,sharp abdominal pain side pain fever.,5,Ileus,0.01214,False
+VAL_0412,Diverticulitis,82,C_patient_reports,the patient reports: sharp abdominal pain side pain fever.,1,Urinary Tract Infection,0.201267,False
+VAL_0412,Diverticulitis,82,C_patient_reports,the patient reports: sharp abdominal pain side pain fever.,2,Diverticulitis,0.102308,True
+VAL_0412,Diverticulitis,82,C_patient_reports,the patient reports: sharp abdominal pain side pain fever.,3,Vulvodynia,0.091101,False
+VAL_0412,Diverticulitis,82,C_patient_reports,the patient reports: sharp abdominal pain side pain fever.,4,Diabetic Ketoacidosis,0.083162,False
+VAL_0412,Diverticulitis,82,C_patient_reports,the patient reports: sharp abdominal pain side pain fever.,5,Pyelonephritis,0.065651,False
+VAL_0412,Diverticulitis,82,D_sentence_case,Sharp abdominal pain side pain fever,1,Diverticulitis,0.129993,True
+VAL_0412,Diverticulitis,82,D_sentence_case,Sharp abdominal pain side pain fever,2,Vulvodynia,0.079627,False
+VAL_0412,Diverticulitis,82,D_sentence_case,Sharp abdominal pain side pain fever,3,Acute Pancreatitis,0.076283,False
+VAL_0412,Diverticulitis,82,D_sentence_case,Sharp abdominal pain side pain fever,4,Pyelonephritis,0.066649,False
+VAL_0412,Diverticulitis,82,D_sentence_case,Sharp abdominal pain side pain fever,5,Urinary Tract Infection,0.061532,False
+VAL_0522,Fracture Of The Leg,104,A_original,hip pain knee swelling problems with movement ankle swelling,1,Fracture Of The Leg,0.990996,True
+VAL_0522,Fracture Of The Leg,104,A_original,hip pain knee swelling problems with movement ankle swelling,2,Joint Effusion,0.004536,False
+VAL_0522,Fracture Of The Leg,104,A_original,hip pain knee swelling problems with movement ankle swelling,3,Osteoarthritis,0.000573,False
+VAL_0522,Fracture Of The Leg,104,A_original,hip pain knee swelling problems with movement ankle swelling,4,Injury To The Leg,0.000458,False
+VAL_0522,Fracture Of The Leg,104,A_original,hip pain knee swelling problems with movement ankle swelling,5,Bursitis,0.000231,False
+VAL_0522,Fracture Of The Leg,104,B_period,hip pain knee swelling problems with movement ankle swelling.,1,Fracture Of The Leg,0.984657,True
+VAL_0522,Fracture Of The Leg,104,B_period,hip pain knee swelling problems with movement ankle swelling.,2,Joint Effusion,0.007599,False
+VAL_0522,Fracture Of The Leg,104,B_period,hip pain knee swelling problems with movement ankle swelling.,3,Injury To The Leg,0.002455,False
+VAL_0522,Fracture Of The Leg,104,B_period,hip pain knee swelling problems with movement ankle swelling.,4,Osteoarthritis,0.000756,False
+VAL_0522,Fracture Of The Leg,104,B_period,hip pain knee swelling problems with movement ankle swelling.,5,Bursitis,0.000414,False
+VAL_0522,Fracture Of The Leg,104,C_patient_reports,the patient reports: hip pain knee swelling problems with movement ankle swelling.,1,Injury To The Leg,0.639133,False
+VAL_0522,Fracture Of The Leg,104,C_patient_reports,the patient reports: hip pain knee swelling problems with movement ankle swelling.,2,Fracture Of The Leg,0.177562,True
+VAL_0522,Fracture Of The Leg,104,C_patient_reports,the patient reports: hip pain knee swelling problems with movement ankle swelling.,3,Joint Effusion,0.100562,False
+VAL_0522,Fracture Of The Leg,104,C_patient_reports,the patient reports: hip pain knee swelling problems with movement ankle swelling.,4,Arthritis Of The Hip,0.031692,False
+VAL_0522,Fracture Of The Leg,104,C_patient_reports,the patient reports: hip pain knee swelling problems with movement ankle swelling.,5,Gout,0.004557,False
+VAL_0522,Fracture Of The Leg,104,D_sentence_case,Hip pain knee swelling problems with movement ankle swelling,1,Fracture Of The Leg,0.981047,True
+VAL_0522,Fracture Of The Leg,104,D_sentence_case,Hip pain knee swelling problems with movement ankle swelling,2,Joint Effusion,0.012003,False
+VAL_0522,Fracture Of The Leg,104,D_sentence_case,Hip pain knee swelling problems with movement ankle swelling,3,Osteoarthritis,0.000895,False
+VAL_0522,Fracture Of The Leg,104,D_sentence_case,Hip pain knee swelling problems with movement ankle swelling,4,Injury To The Leg,0.000598,False
+VAL_0522,Fracture Of The Leg,104,D_sentence_case,Hip pain knee swelling problems with movement ankle swelling,5,Bursitis,0.000558,False
+VAL_0602,Heart Block,120,A_original,palpitations fainting,1,Aortic Valve Disease,0.462844,False
+VAL_0602,Heart Block,120,A_original,palpitations fainting,2,Heart Block,0.236573,True
+VAL_0602,Heart Block,120,A_original,palpitations fainting,3,Sinus Bradycardia,0.127281,False
+VAL_0602,Heart Block,120,A_original,palpitations fainting,4,Pulmonary Congestion,0.017975,False
+VAL_0602,Heart Block,120,A_original,palpitations fainting,5,Mitral Valve Disease,0.016117,False
+VAL_0602,Heart Block,120,B_period,palpitations fainting.,1,Sinus Bradycardia,0.551605,False
+VAL_0602,Heart Block,120,B_period,palpitations fainting.,2,Heart Block,0.279797,True
+VAL_0602,Heart Block,120,B_period,palpitations fainting.,3,Aortic Valve Disease,0.059502,False
+VAL_0602,Heart Block,120,B_period,palpitations fainting.,4,Mitral Valve Disease,0.019274,False
+VAL_0602,Heart Block,120,B_period,palpitations fainting.,5,Pulmonary Congestion,0.012063,False
+VAL_0602,Heart Block,120,C_patient_reports,the patient reports: palpitations fainting.,1,Benign Paroxysmal Positional Vertical (Bppv),0.162434,False
+VAL_0602,Heart Block,120,C_patient_reports,the patient reports: palpitations fainting.,2,Hyperkalemia,0.125768,False
+VAL_0602,Heart Block,120,C_patient_reports,the patient reports: palpitations fainting.,3,Sinus Bradycardia,0.121499,False
+VAL_0602,Heart Block,120,C_patient_reports,the patient reports: palpitations fainting.,4,Hyponatremia,0.111201,False
+VAL_0602,Heart Block,120,C_patient_reports,the patient reports: palpitations fainting.,5,Mitral Valve Disease,0.093499,False
+VAL_0602,Heart Block,120,D_sentence_case,Palpitations fainting,1,Aortic Valve Disease,0.470236,False
+VAL_0602,Heart Block,120,D_sentence_case,Palpitations fainting,2,Heart Block,0.214973,True
+VAL_0602,Heart Block,120,D_sentence_case,Palpitations fainting,3,Sinus Bradycardia,0.079174,False
+VAL_0602,Heart Block,120,D_sentence_case,Palpitations fainting,4,Benign Paroxysmal Positional Vertical (Bppv),0.036015,False
+VAL_0602,Heart Block,120,D_sentence_case,Palpitations fainting,5,Mitral Valve Disease,0.029085,False
+VAL_0967,Pain After An Operation,193,A_original,sharp chest pain leg pain back pain neck pain side pain,1,Pain After An Operation,0.943044,True
+VAL_0967,Pain After An Operation,193,A_original,sharp chest pain leg pain back pain neck pain side pain,2,Fibromyalgia,0.021509,False
+VAL_0967,Pain After An Operation,193,A_original,sharp chest pain leg pain back pain neck pain side pain,3,Chronic Back Pain,0.005734,False
+VAL_0967,Pain After An Operation,193,A_original,sharp chest pain leg pain back pain neck pain side pain,4,Spondylitis,0.003523,False
+VAL_0967,Pain After An Operation,193,A_original,sharp chest pain leg pain back pain neck pain side pain,5,Muscle Spasm,0.002947,False
+VAL_0967,Pain After An Operation,193,B_period,sharp chest pain leg pain back pain neck pain side pain.,1,Pain After An Operation,0.880883,True
+VAL_0967,Pain After An Operation,193,B_period,sharp chest pain leg pain back pain neck pain side pain.,2,Fibromyalgia,0.038145,False
+VAL_0967,Pain After An Operation,193,B_period,sharp chest pain leg pain back pain neck pain side pain.,3,Chronic Back Pain,0.016495,False
+VAL_0967,Pain After An Operation,193,B_period,sharp chest pain leg pain back pain neck pain side pain.,4,Fracture Of The Rib,0.010352,False
+VAL_0967,Pain After An Operation,193,B_period,sharp chest pain leg pain back pain neck pain side pain.,5,Spondylitis,0.007588,False
+VAL_0967,Pain After An Operation,193,C_patient_reports,the patient reports: sharp chest pain leg pain back pain neck pain side pain.,1,Fracture Of The Rib,0.303245,False
+VAL_0967,Pain After An Operation,193,C_patient_reports,the patient reports: sharp chest pain leg pain back pain neck pain side pain.,2,Pain After An Operation,0.259057,True
+VAL_0967,Pain After An Operation,193,C_patient_reports,the patient reports: sharp chest pain leg pain back pain neck pain side pain.,3,Pleural Effusion,0.083518,False
+VAL_0967,Pain After An Operation,193,C_patient_reports,the patient reports: sharp chest pain leg pain back pain neck pain side pain.,4,Muscle Spasm,0.037313,False
+VAL_0967,Pain After An Operation,193,C_patient_reports,the patient reports: sharp chest pain leg pain back pain neck pain side pain.,5,Chronic Back Pain,0.022257,False
+VAL_0967,Pain After An Operation,193,D_sentence_case,Sharp chest pain leg pain back pain neck pain side pain,1,Pain After An Operation,0.907882,True
+VAL_0967,Pain After An Operation,193,D_sentence_case,Sharp chest pain leg pain back pain neck pain side pain,2,Chronic Back Pain,0.018563,False
+VAL_0967,Pain After An Operation,193,D_sentence_case,Sharp chest pain leg pain back pain neck pain side pain,3,Fibromyalgia,0.017047,False
+VAL_0967,Pain After An Operation,193,D_sentence_case,Sharp chest pain leg pain back pain neck pain side pain,4,Fracture Of The Rib,0.009763,False
+VAL_0967,Pain After An Operation,193,D_sentence_case,Sharp chest pain leg pain back pain neck pain side pain,5,Muscle Spasm,0.006782,False
+VAL_1157,Skin Disorder,231,A_original,skin growth irregular appearing scalp skin moles skin irritation,1,Skin Cancer,0.287067,False
+VAL_1157,Skin Disorder,231,A_original,skin growth irregular appearing scalp skin moles skin irritation,2,Skin Disorder,0.285197,True
+VAL_1157,Skin Disorder,231,A_original,skin growth irregular appearing scalp skin moles skin irritation,3,Skin Polyp,0.19016,False
+VAL_1157,Skin Disorder,231,A_original,skin growth irregular appearing scalp skin moles skin irritation,4,Seborrheic Keratosis,0.053506,False
+VAL_1157,Skin Disorder,231,A_original,skin growth irregular appearing scalp skin moles skin irritation,5,Atrophic Skin Condition,0.024034,False
+VAL_1157,Skin Disorder,231,B_period,skin growth irregular appearing scalp skin moles skin irritation.,1,Skin Disorder,0.301795,True
+VAL_1157,Skin Disorder,231,B_period,skin growth irregular appearing scalp skin moles skin irritation.,2,Skin Cancer,0.283496,False
+VAL_1157,Skin Disorder,231,B_period,skin growth irregular appearing scalp skin moles skin irritation.,3,Skin Polyp,0.125239,False
+VAL_1157,Skin Disorder,231,B_period,skin growth irregular appearing scalp skin moles skin irritation.,4,Actinic Keratosis,0.058543,False
+VAL_1157,Skin Disorder,231,B_period,skin growth irregular appearing scalp skin moles skin irritation.,5,Seborrheic Keratosis,0.048991,False
+VAL_1157,Skin Disorder,231,C_patient_reports,the patient reports: skin growth irregular appearing scalp skin moles skin irritation.,1,Skin Disorder,0.342016,True
+VAL_1157,Skin Disorder,231,C_patient_reports,the patient reports: skin growth irregular appearing scalp skin moles skin irritation.,2,Skin Cancer,0.119441,False
+VAL_1157,Skin Disorder,231,C_patient_reports,the patient reports: skin growth irregular appearing scalp skin moles skin irritation.,3,Actinic Keratosis,0.112877,False
+VAL_1157,Skin Disorder,231,C_patient_reports,the patient reports: skin growth irregular appearing scalp skin moles skin irritation.,4,Skin Polyp,0.108404,False
+VAL_1157,Skin Disorder,231,C_patient_reports,the patient reports: skin growth irregular appearing scalp skin moles skin irritation.,5,Seborrheic Keratosis,0.039052,False
+VAL_1157,Skin Disorder,231,D_sentence_case,Skin growth irregular appearing scalp skin moles skin irritation,1,Skin Disorder,0.303116,True
+VAL_1157,Skin Disorder,231,D_sentence_case,Skin growth irregular appearing scalp skin moles skin irritation,2,Skin Cancer,0.278193,False
+VAL_1157,Skin Disorder,231,D_sentence_case,Skin growth irregular appearing scalp skin moles skin irritation,3,Skin Polyp,0.181033,False
+VAL_1157,Skin Disorder,231,D_sentence_case,Skin growth irregular appearing scalp skin moles skin irritation,4,Seborrheic Keratosis,0.04852,False
+VAL_1157,Skin Disorder,231,D_sentence_case,Skin growth irregular appearing scalp skin moles skin irritation,5,Actinic Keratosis,0.027041,False
+VAL_1257,Tooth Abscess,251,A_original,toothache facial pain jaw swelling,1,Dental Caries,0.772454,False
+VAL_1257,Tooth Abscess,251,A_original,toothache facial pain jaw swelling,2,Tooth Abscess,0.197584,True
+VAL_1257,Tooth Abscess,251,A_original,toothache facial pain jaw swelling,3,Tooth Disorder,0.012434,False
+VAL_1257,Tooth Abscess,251,A_original,toothache facial pain jaw swelling,4,Gum Disease,0.006199,False
+VAL_1257,Tooth Abscess,251,A_original,toothache facial pain jaw swelling,5,Injury To The Face,0.000815,False
+VAL_1257,Tooth Abscess,251,B_period,toothache facial pain jaw swelling.,1,Dental Caries,0.581179,False
+VAL_1257,Tooth Abscess,251,B_period,toothache facial pain jaw swelling.,2,Tooth Abscess,0.365222,True
+VAL_1257,Tooth Abscess,251,B_period,toothache facial pain jaw swelling.,3,Tooth Disorder,0.022845,False
+VAL_1257,Tooth Abscess,251,B_period,toothache facial pain jaw swelling.,4,Gum Disease,0.014364,False
+VAL_1257,Tooth Abscess,251,B_period,toothache facial pain jaw swelling.,5,Injury To The Face,0.001575,False
+VAL_1257,Tooth Abscess,251,C_patient_reports,the patient reports: toothache facial pain jaw swelling.,1,Dental Caries,0.559788,False
+VAL_1257,Tooth Abscess,251,C_patient_reports,the patient reports: toothache facial pain jaw swelling.,2,Tooth Abscess,0.331877,True
+VAL_1257,Tooth Abscess,251,C_patient_reports,the patient reports: toothache facial pain jaw swelling.,3,Tooth Disorder,0.050735,False
+VAL_1257,Tooth Abscess,251,C_patient_reports,the patient reports: toothache facial pain jaw swelling.,4,Gum Disease,0.029674,False
+VAL_1257,Tooth Abscess,251,C_patient_reports,the patient reports: toothache facial pain jaw swelling.,5,Injury To The Face,0.001386,False
+VAL_1257,Tooth Abscess,251,D_sentence_case,Toothache facial pain jaw swelling,1,Tooth Disorder,0.275456,False
+VAL_1257,Tooth Abscess,251,D_sentence_case,Toothache facial pain jaw swelling,2,Tooth Abscess,0.272231,True
+VAL_1257,Tooth Abscess,251,D_sentence_case,Toothache facial pain jaw swelling,3,Gum Disease,0.266278,False
+VAL_1257,Tooth Abscess,251,D_sentence_case,Toothache facial pain jaw swelling,4,Dental Caries,0.14816,False
+VAL_1257,Tooth Abscess,251,D_sentence_case,Toothache facial pain jaw swelling,5,Injury To The Face,0.003326,False
+VAL_1297,Uterine Fibroids,259,A_original,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,1,Threatened Pregnancy,0.41674,False
+VAL_1297,Uterine Fibroids,259,A_original,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,2,Spontaneous Abortion,0.3865,False
+VAL_1297,Uterine Fibroids,259,A_original,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,3,Vaginal Cyst,0.143781,False
+VAL_1297,Uterine Fibroids,259,A_original,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,4,Idiopathic Irregular Menstrual Cycle,0.010146,False
+VAL_1297,Uterine Fibroids,259,A_original,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,5,Uterine Fibroids,0.007145,True
+VAL_1297,Uterine Fibroids,259,B_period,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,1,Threatened Pregnancy,0.464838,False
+VAL_1297,Uterine Fibroids,259,B_period,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,2,Spontaneous Abortion,0.376298,False
+VAL_1297,Uterine Fibroids,259,B_period,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,3,Vaginal Cyst,0.117787,False
+VAL_1297,Uterine Fibroids,259,B_period,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,4,Idiopathic Irregular Menstrual Cycle,0.00828,False
+VAL_1297,Uterine Fibroids,259,B_period,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,5,Uterine Fibroids,0.004317,True
+VAL_1297,Uterine Fibroids,259,C_patient_reports,the patient reports: sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,1,Threatened Pregnancy,0.655398,False
+VAL_1297,Uterine Fibroids,259,C_patient_reports,the patient reports: sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,2,Spontaneous Abortion,0.17585,False
+VAL_1297,Uterine Fibroids,259,C_patient_reports,the patient reports: sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,3,Vaginal Cyst,0.130608,False
+VAL_1297,Uterine Fibroids,259,C_patient_reports,the patient reports: sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,4,Vulvodynia,0.005054,False
+VAL_1297,Uterine Fibroids,259,C_patient_reports,the patient reports: sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.,5,Idiopathic Painful Menstruation,0.002592,False
+VAL_1297,Uterine Fibroids,259,D_sentence_case,Sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,1,Spontaneous Abortion,0.467172,False
+VAL_1297,Uterine Fibroids,259,D_sentence_case,Sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,2,Threatened Pregnancy,0.263254,False
+VAL_1297,Uterine Fibroids,259,D_sentence_case,Sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,3,Vaginal Cyst,0.198635,False
+VAL_1297,Uterine Fibroids,259,D_sentence_case,Sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,4,Uterine Fibroids,0.015443,True
+VAL_1297,Uterine Fibroids,259,D_sentence_case,Sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,5,Idiopathic Irregular Menstrual Cycle,0.012487,False

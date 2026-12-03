@@ -1,0 +1,123 @@
+disease,symptoms,label,predicted_label,confidence,predicted_disease
+Skin Polyp,skin swelling abnormal appearing skin acne or pimples skin growth irregular appearing scalp itching of skin skin dryness peeling scaliness or roughness skin irritation,233,231,0.44466707,Skin Disorder
+Skin Polyp,abnormal appearing skin skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness skin irritation,233,231,0.3403953,Skin Disorder
+Skin Polyp,skin swelling skin lesion acne or pimples skin growth skin irritation,233,231,0.4915229,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness,233,231,0.15092574,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion skin growth itching of skin skin irritation,233,231,0.3572322,Skin Disorder
+Skin Polyp,skin swelling acne or pimples irregular appearing scalp skin moles itching of skin skin irritation,233,231,0.31762248,Skin Disorder
+Skin Polyp,abnormal appearing skin skin lesion acne or pimples skin moles skin dryness peeling scaliness or roughness skin irritation,233,231,0.38966244,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion acne or pimples skin dryness peeling scaliness or roughness skin irritation,233,231,0.36860105,Skin Disorder
+Skin Polyp,skin lesion acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation,233,231,0.33089027,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin growth skin moles skin dryness peeling scaliness or roughness skin irritation,233,231,0.35484654,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin acne or pimples skin growth skin dryness peeling scaliness or roughness skin irritation,233,231,0.53778934,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion acne or pimples skin growth skin dryness peeling scaliness or roughness,233,231,0.23672824,Skin Disorder
+Skin Polyp,skin swelling acne or pimples irregular appearing scalp itching of skin skin irritation,233,231,0.25528085,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion acne or pimples skin growth irregular appearing scalp itching of skin skin irritation,233,231,0.32497054,Skin Disorder
+Skin Polyp,skin swelling skin lesion skin growth skin dryness peeling scaliness or roughness skin irritation,233,231,0.34046924,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin dryness peeling scaliness or roughness skin irritation,233,231,0.29675052,Skin Disorder
+Skin Polyp,irregular appearing scalp skin moles skin irritation,233,231,0.24718629,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion acne or pimples irregular appearing scalp skin moles skin dryness peeling scaliness or roughness,233,231,0.25312793,Skin Disorder
+Skin Polyp,skin swelling skin growth irregular appearing scalp itching of skin skin dryness peeling scaliness or roughness skin irritation,233,231,0.30506453,Skin Disorder
+Skin Polyp,skin lesion acne or pimples skin growth skin moles skin irritation,233,231,0.43038124,Skin Disorder
+Skin Polyp,skin swelling irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation,233,231,0.23951146,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin moles itching of skin skin dryness peeling scaliness or roughness skin irritation,233,231,0.32821205,Skin Disorder
+Skin Polyp,skin swelling skin moles skin irritation,233,231,0.19424063,Skin Disorder
+Skin Polyp,skin swelling skin lesion skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness skin irritation,233,231,0.2963073,Skin Disorder
+Skin Polyp,skin swelling skin lesion acne or pimples skin moles skin irritation,233,231,0.34414187,Skin Disorder
+Skin Polyp,abnormal appearing skin skin growth skin moles skin dryness peeling scaliness or roughness,233,231,0.15750213,Skin Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion skin irritation,233,231,0.23773833,Skin Disorder
+Skin Polyp,skin swelling skin lesion acne or pimples skin dryness peeling scaliness or roughness skin irritation,233,231,0.38293543,Skin Disorder
+Skin Polyp,abnormal appearing skin acne or pimples skin growth irregular appearing scalp skin moles itching of skin skin irritation,233,231,0.33397418,Skin Disorder
+Skin Polyp,skin lesion skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness,233,232,0.18478647,Skin Pigmentation Disorder
+Skin Polyp,skin swelling abnormal appearing skin acne or pimples irregular appearing scalp skin moles itching of skin skin dryness peeling scaliness or roughness warts,233,232,0.45501918,Skin Pigmentation Disorder
+Skin Polyp,skin swelling acne or pimples skin growth irregular appearing scalp warts,233,232,0.46498308,Skin Pigmentation Disorder
+Skin Polyp,abnormal appearing skin skin lesion acne or pimples irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts,233,232,0.49403962,Skin Pigmentation Disorder
+Skin Polyp,skin lesion skin growth irregular appearing scalp skin moles itching of skin,233,232,0.20757695,Skin Pigmentation Disorder
+Skin Polyp,acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness warts,233,232,0.4921355,Skin Pigmentation Disorder
+Skin Polyp,abnormal appearing skin skin lesion acne or pimples skin growth irregular appearing scalp itching of skin warts,233,232,0.414477,Skin Pigmentation Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion irregular appearing scalp itching of skin warts,233,232,0.30562353,Skin Pigmentation Disorder
+Skin Polyp,skin swelling acne or pimples irregular appearing scalp itching of skin warts,233,232,0.37782753,Skin Pigmentation Disorder
+Skin Polyp,irregular appearing scalp skin moles itching of skin skin dryness peeling scaliness or roughness warts,233,232,0.5042303,Skin Pigmentation Disorder
+Skin Polyp,acne or pimples skin growth irregular appearing scalp skin dryness peeling scaliness or roughness,233,232,0.25781026,Skin Pigmentation Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion irregular appearing scalp skin moles itching of skin skin dryness peeling scaliness or roughness warts,233,232,0.42565942,Skin Pigmentation Disorder
+Skin Polyp,abnormal appearing skin skin lesion skin growth irregular appearing scalp,233,232,0.20701729,Skin Pigmentation Disorder
+Skin Polyp,skin swelling abnormal appearing skin skin lesion acne or pimples irregular appearing scalp itching of skin warts,233,232,0.33261764,Skin Pigmentation Disorder
+Skin Polyp,abnormal appearing skin skin lesion skin growth irregular appearing scalp skin moles itching of skin skin dryness peeling scaliness or roughness warts,233,232,0.54651374,Skin Pigmentation Disorder
+Skin Polyp,skin swelling skin growth irregular appearing scalp skin moles itching of skin skin dryness peeling scaliness or roughness,233,232,0.20131193,Skin Pigmentation Disorder
+Skin Polyp,skin swelling abnormal appearing skin acne or pimples skin growth irregular appearing scalp itching of skin warts,233,232,0.38349825,Skin Pigmentation Disorder
+Skin Polyp,skin growth irregular appearing scalp itching of skin warts,233,232,0.47416544,Skin Pigmentation Disorder
+Skin Polyp,acne or pimples irregular appearing scalp itching of skin skin dryness peeling scaliness or roughness warts,233,232,0.52799034,Skin Pigmentation Disorder
+Skin Polyp,skin swelling abnormal appearing skin acne or pimples skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts,233,232,0.45487475,Skin Pigmentation Disorder
+Skin Polyp,skin swelling irregular appearing scalp skin moles skin dryness peeling scaliness or roughness,233,232,0.14693938,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin lesion acne or pimples skin growth irregular appearing scalp warts skin rash,224,232,0.6315474,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin lesion irregular appearing scalp skin moles skin rash,224,232,0.3282917,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin acne or pimples irregular appearing scalp skin moles,224,232,0.20202546,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling abnormal appearing skin skin lesion acne or pimples irregular appearing scalp skin rash,224,232,0.19654268,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin acne or pimples irregular appearing scalp skin rash,224,232,0.17155424,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling skin lesion skin growth irregular appearing scalp warts skin rash,224,232,0.574415,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin lesion skin growth irregular appearing scalp skin moles itching of skin skin rash,224,232,0.30266097,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling abnormal appearing skin acne or pimples skin growth irregular appearing scalp warts,224,232,0.4127443,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin growth irregular appearing scalp warts skin rash,224,232,0.624917,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling abnormal appearing skin skin lesion acne or pimples irregular appearing scalp,224,232,0.25492775,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling abnormal appearing skin acne or pimples irregular appearing scalp itching of skin,224,232,0.2163051,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin irregular appearing scalp warts skin rash,224,232,0.56897205,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin acne or pimples skin growth irregular appearing scalp skin moles warts skin rash,224,232,0.5033088,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin skin lesion acne or pimples irregular appearing scalp,224,232,0.27202854,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling abnormal appearing skin skin growth irregular appearing scalp skin moles itching of skin skin rash,224,232,0.30783486,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin skin lesion acne or pimples irregular appearing scalp itching of skin warts,224,232,0.3928081,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling skin lesion skin growth irregular appearing scalp itching of skin,224,232,0.19085506,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin lesion acne or pimples skin growth irregular appearing scalp,224,232,0.43444297,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling abnormal appearing skin skin lesion irregular appearing scalp itching of skin warts,224,232,0.30561432,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin skin lesion irregular appearing scalp skin moles itching of skin skin rash,224,232,0.3231805,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling skin lesion acne or pimples warts skin rash,224,232,0.2978048,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin skin lesion acne or pimples irregular appearing scalp warts,224,232,0.47242922,Skin Pigmentation Disorder
+Seborrheic Keratosis,skin swelling acne or pimples skin growth irregular appearing scalp itching of skin skin rash,224,232,0.38539845,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin skin lesion acne or pimples irregular appearing scalp skin moles skin rash,224,232,0.36706948,Skin Pigmentation Disorder
+Seborrheic Keratosis,abnormal appearing skin acne or pimples irregular appearing scalp itching of skin warts,224,232,0.4142878,Skin Pigmentation Disorder
+Schizophrenia,insomnia hostile behavior excessive anger temper problems fears and phobias hysterical behavior,219,210,0.6291731,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms insomnia fears and phobias,219,210,0.26981315,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression insomnia excessive anger delusions or hallucinations hysterical behavior,219,210,0.526551,Psychotic Disorder
+Schizophrenia,insomnia temper problems fears and phobias hysterical behavior,219,210,0.60977054,Psychotic Disorder
+Schizophrenia,depression insomnia excessive anger delusions or hallucinations temper problems fears and phobias hysterical behavior,219,210,0.6285234,Psychotic Disorder
+Schizophrenia,anxiety and nervousness insomnia hostile behavior,219,210,0.22677378,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms insomnia hostile behavior excessive anger delusions or hallucinations temper problems fears and phobias hysterical behavior,219,210,0.56370074,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depressive or psychotic symptoms insomnia hostile behavior hysterical behavior,219,210,0.55046386,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression hostile behavior fears and phobias hysterical behavior,219,210,0.58432835,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms insomnia delusions or hallucinations temper problems fears and phobias,219,210,0.41286954,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms insomnia delusions or hallucinations fears and phobias hysterical behavior,219,210,0.63068074,Psychotic Disorder
+Schizophrenia,anxiety and nervousness insomnia hostile behavior delusions or hallucinations temper problems,219,210,0.24967614,Psychotic Disorder
+Schizophrenia,depressive or psychotic symptoms insomnia delusions or hallucinations temper problems,219,210,0.2907207,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms insomnia excessive anger delusions or hallucinations fears and phobias,219,210,0.25574264,Psychotic Disorder
+Schizophrenia,depression delusions or hallucinations temper problems fears and phobias hysterical behavior,219,210,0.54036826,Psychotic Disorder
+Schizophrenia,depression insomnia delusions or hallucinations temper problems fears and phobias hysterical behavior,219,210,0.6333064,Psychotic Disorder
+Schizophrenia,depression insomnia hostile behavior delusions or hallucinations hysterical behavior,219,210,0.6291903,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms hostile behavior excessive anger delusions or hallucinations fears and phobias hysterical behavior,219,210,0.59215295,Psychotic Disorder
+Schizophrenia,anxiety and nervousness insomnia,219,210,0.13707733,Psychotic Disorder
+Schizophrenia,depressive or psychotic symptoms insomnia temper problems fears and phobias hysterical behavior,219,210,0.6003917,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms insomnia hostile behavior excessive anger hysterical behavior,219,210,0.5269973,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression insomnia hostile behavior delusions or hallucinations temper problems,219,210,0.24968074,Psychotic Disorder
+Schizophrenia,depression insomnia hostile behavior excessive anger temper problems fears and phobias hysterical behavior,219,210,0.63415277,Psychotic Disorder
+Schizophrenia,anxiety and nervousness insomnia delusions or hallucinations temper problems fears and phobias,219,210,0.3800253,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depressive or psychotic symptoms insomnia delusions or hallucinations fears and phobias,219,210,0.26377404,Psychotic Disorder
+Schizophrenia,insomnia hostile behavior fears and phobias hysterical behavior,219,210,0.6448363,Psychotic Disorder
+Schizophrenia,depressive or psychotic symptoms insomnia hostile behavior delusions or hallucinations temper problems,219,210,0.27226585,Psychotic Disorder
+Schizophrenia,anxiety and nervousness insomnia excessive anger delusions or hallucinations hysterical behavior,219,210,0.5247601,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms delusions or hallucinations fears and phobias,219,210,0.24121703,Psychotic Disorder
+Schizophrenia,anxiety and nervousness hostile behavior fears and phobias hysterical behavior,219,210,0.56207275,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms insomnia excessive anger delusions or hallucinations,219,210,0.15926531,Psychotic Disorder
+Schizophrenia,insomnia hostile behavior excessive anger delusions or hallucinations temper problems hysterical behavior,219,210,0.6221218,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression insomnia hostile behavior excessive anger temper problems,219,210,0.22527932,Psychotic Disorder
+Schizophrenia,anxiety and nervousness insomnia excessive anger,219,210,0.14021732,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms hostile behavior excessive anger delusions or hallucinations temper problems fears and phobias hysterical behavior,219,210,0.5368687,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms insomnia excessive anger temper problems,219,210,0.19235761,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms insomnia delusions or hallucinations hysterical behavior,219,210,0.5341935,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms insomnia hostile behavior temper problems fears and phobias hysterical behavior,219,210,0.6388846,Psychotic Disorder
+Schizophrenia,depression delusions or hallucinations fears and phobias,219,210,0.17226902,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depressive or psychotic symptoms insomnia fears and phobias hysterical behavior,219,210,0.59130055,Psychotic Disorder
+Schizophrenia,insomnia hostile behavior excessive anger delusions or hallucinations fears and phobias hysterical behavior,219,210,0.6231315,Psychotic Disorder
+Schizophrenia,depression insomnia excessive anger temper problems hysterical behavior,219,210,0.5865205,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression depressive or psychotic symptoms hostile behavior temper problems hysterical behavior,219,210,0.5070122,Psychotic Disorder
+Schizophrenia,anxiety and nervousness depression insomnia hostile behavior excessive anger delusions or hallucinations fears and phobias hysterical behavior,219,210,0.59749097,Psychotic Disorder
+Schizophrenia,depression depressive or psychotic symptoms insomnia,219,210,0.11082289,Psychotic Disorder
+Dengue,the high fever i have been experiencing is accompanied by sweating and weakness my muscles pain as a result i cannot work all day,70,170,0.0897267,Malaria
+Dengue,i have been experiencing muscle pain that makes it difficult for me to move around i have lost my apetite and feel vomiting my legs and back pain a lot,70,170,0.08822128,Malaria

@@ -1,0 +1,21 @@
+{
+    "test_metrics": {
+        "test_samples": 21018,
+        "disease_classes": 270,
+        "test_loss": 0.17135393619537354,
+        "accuracy": 0.943810067561138,
+        "macro_precision": 0.9281189813507665,
+        "macro_recall": 0.9290827249331488,
+        "macro_f1": 0.9257880477638744,
+        "weighted_f1": 0.9440519711866664
+    },
+    "confidence_analysis": {
+        "mean_confidence_correct": 0.9748224261375208,
+        "mean_confidence_incorrect": 0.6816861810220153,
+        "correct_prediction_count": 19837,
+        "incorrect_prediction_count": 1181
+    },
+    "total_diseases": 270,
+    "total_test_predictions": 21018,
+    "total_confused_pairs": 472
+}

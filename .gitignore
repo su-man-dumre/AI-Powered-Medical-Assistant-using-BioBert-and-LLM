@@ -1,35 +1,47 @@
+
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.log
 
-# Virtual Environment
+# Virtual environments
 venv/
+.venv/
 
-# VS Code
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
 .vscode/
+.idea/
 
-# Dataset (optional if very large)
+# Frontend dependencies and build files
+node_modules/
+dist/
+.vite/
+
+# Datasets
 dataset/
 
-# Model files
+# Trained models and checkpoints
+saved_models/
+*.safetensors
 *.pth
 *.pt
 *.h5
 *.ckpt
 
-# Logs
-*.log
+# Generated embeddings
+embeddings/*.npy
 
 # Jupyter
 .ipynb_checkpoints/
 
+# Temporary testing files
 .test_gpu.py
-
-# Generated AI embeddings
-embeddings/*.npy
-
-# Python
-__pycache__/
-*.pyc
-venv/
-.env
+# Django
+backend/db.sqlite3
+**/__pycache__/
+*.py[cod]

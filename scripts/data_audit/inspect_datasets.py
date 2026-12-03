@@ -1,11 +1,15 @@
 import pandas as pd
 
-datasets = {
-    "Symptom2Disease": "dataset/raw/Symptom2Disease.csv",
-    "FinalSymptoms": "dataset/raw/final_symptoms_to_disease.csv",
-    #"BinaryData": "dataset/raw/data.csv",
-    "MedCorpus": "dataset/raw/medcorpus_disease.csv"
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+DATASETS = {
+    "Symptom2Disease": ROOT / "dataset" / "raw" / "Symptom2Disease.csv",
+    "FinalSymptoms": ROOT / "dataset" / "raw" / "final_symptoms_to_disease.csv",
+    "MedCorpus": ROOT / "dataset" / "raw" / "medcorpus_disease.csv",
 }
+
 
 for name, path in datasets.items():
     print("=" * 70)

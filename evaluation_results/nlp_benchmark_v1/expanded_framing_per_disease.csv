@@ -1,0 +1,254 @@
+actual_disease,records,period_top1_accuracy,patient_report_top1_accuracy,period_top5_accuracy,patient_report_top5_accuracy,top1_difference,top5_difference
+Appendicitis,5,100.0,40.0,100.0,100.0,-60.0,0.0
+Hypovolemia,2,100.0,50.0,100.0,100.0,-50.0,0.0
+Conjunctivitis Due To Virus,5,100.0,60.0,100.0,100.0,-40.0,0.0
+Acute Bronchospasm,5,100.0,60.0,100.0,100.0,-40.0,0.0
+Degenerative Disc Disease,5,100.0,60.0,100.0,100.0,-40.0,0.0
+Fracture Of The Leg,5,100.0,60.0,100.0,100.0,-40.0,0.0
+Paroxysmal Ventricular Tachycardia,5,80.0,40.0,100.0,80.0,-40.0,-20.0
+Post-Traumatic Stress Disorder (Ptsd),5,60.0,20.0,100.0,100.0,-40.0,0.0
+Diverticulitis,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Corneal Abrasion,5,60.0,40.0,100.0,100.0,-20.0,0.0
+Fibromyalgia,5,80.0,60.0,100.0,100.0,-20.0,0.0
+Drug Abuse,5,80.0,60.0,80.0,80.0,-20.0,0.0
+Injury To The Shoulder,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Interstitial Lung Disease,5,80.0,60.0,100.0,80.0,-20.0,-20.0
+Chronic Constipation,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Attention Deficit Hyperactivity Disorder (Adhd),5,80.0,60.0,100.0,100.0,-20.0,0.0
+Pain After An Operation,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Lymphadenitis,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Mononeuritis,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Ovarian Cyst,5,80.0,60.0,100.0,80.0,-20.0,-20.0
+Schizophrenia,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Vaginal Yeast Infection,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Varicocele Of The Testicles,5,100.0,80.0,100.0,100.0,-20.0,0.0
+Spontaneous Abortion,5,80.0,60.0,100.0,100.0,-20.0,0.0
+Atrophic Skin Condition,5,100.0,100.0,100.0,100.0,0.0,0.0
+Autism,5,80.0,80.0,100.0,80.0,0.0,-20.0
+Anxiety,5,100.0,100.0,100.0,100.0,0.0,0.0
+Angina,5,100.0,100.0,100.0,100.0,0.0,0.0
+Alcohol Withdrawal,5,100.0,100.0,100.0,100.0,0.0,0.0
+Acute Respiratory Distress Syndrome (Ards),5,100.0,100.0,100.0,100.0,0.0,0.0
+Acute Bronchiolitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Abdominal Hernia,4,100.0,100.0,100.0,100.0,0.0,0.0
+Conjunctivitis,5,80.0,80.0,100.0,100.0,0.0,0.0
+Conductive Hearing Loss,1,100.0,100.0,100.0,100.0,0.0,0.0
+Chronic Pain Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Bladder Disorder,5,80.0,80.0,100.0,100.0,0.0,0.0
+Carpal Tunnel Syndrome,5,100.0,100.0,100.0,100.0,0.0,0.0
+Callus,5,100.0,100.0,100.0,100.0,0.0,0.0
+Breast Infection (Mastitis),5,100.0,100.0,100.0,100.0,0.0,0.0
+Brachial Neuritis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Chronic Back Pain,5,100.0,100.0,100.0,100.0,0.0,0.0
+Chalazion,5,100.0,100.0,100.0,100.0,0.0,0.0
+Choledocholithiasis,5,80.0,80.0,100.0,100.0,0.0,0.0
+Cholecystitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Chronic Otitis Media,2,100.0,100.0,100.0,100.0,0.0,0.0
+Chronic Obstructive Pulmonary Disease (Copd),5,80.0,80.0,100.0,100.0,0.0,0.0
+Cataract,5,100.0,100.0,100.0,100.0,0.0,0.0
+Bursitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Cystitis,5,60.0,60.0,80.0,80.0,0.0,0.0
+Croup,5,100.0,100.0,100.0,100.0,0.0,0.0
+Cornea Infection,4,100.0,100.0,100.0,100.0,0.0,0.0
+Chronic Sinusitis,5,80.0,80.0,100.0,100.0,0.0,0.0
+Aortic Valve Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Arthritis Of The Hip,5,100.0,100.0,100.0,100.0,0.0,0.0
+Asthma,5,100.0,100.0,100.0,100.0,0.0,0.0
+Ankylosing Spondylitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Benign Paroxysmal Positional Vertical (Bppv),5,100.0,100.0,100.0,100.0,0.0,0.0
+Benign Prostatic Hyperplasia (Bph),5,100.0,100.0,100.0,100.0,0.0,0.0
+Acute Stress Reaction,5,100.0,100.0,100.0,100.0,0.0,0.0
+Adjustment Reaction,5,100.0,100.0,100.0,100.0,0.0,0.0
+Allergy,5,100.0,100.0,100.0,100.0,0.0,0.0
+Acute Kidney Injury,5,100.0,100.0,100.0,100.0,0.0,0.0
+Actinic Keratosis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Acne,4,100.0,100.0,100.0,100.0,0.0,0.0
+Fracture Of The Arm,5,100.0,100.0,100.0,100.0,0.0,0.0
+Food Allergy,5,100.0,100.0,100.0,100.0,0.0,0.0
+Fracture Of The Rib,4,100.0,100.0,100.0,100.0,0.0,0.0
+Fracture Of The Facial Bones,5,100.0,100.0,100.0,100.0,0.0,0.0
+Fungal Infection Of The Skin,5,100.0,100.0,100.0,100.0,0.0,0.0
+Ganglion Cyst,5,100.0,100.0,100.0,100.0,0.0,0.0
+Gastritis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Developmental Disability,5,100.0,100.0,100.0,100.0,0.0,0.0
+Diabetic Ketoacidosis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Deviated Nasal Septum,5,80.0,80.0,100.0,100.0,0.0,0.0
+Diabetic Retinopathy,5,0.0,0.0,100.0,100.0,0.0,0.0
+Diabetic Peripheral Neuropathy,5,100.0,100.0,100.0,100.0,0.0,0.0
+Diaper Rash,5,100.0,100.0,100.0,100.0,0.0,0.0
+Diverticulosis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Dental Caries,5,100.0,100.0,100.0,100.0,0.0,0.0
+Delirium,5,100.0,100.0,100.0,100.0,0.0,0.0
+Drug Reaction,4,100.0,100.0,100.0,100.0,0.0,0.0
+Dry Eye Of Unknown Cause,4,75.0,75.0,100.0,100.0,0.0,0.0
+Ear Drum Damage,2,100.0,100.0,100.0,100.0,0.0,0.0
+Dysthymic Disorder,5,80.0,80.0,100.0,100.0,0.0,0.0
+Eating Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Eczema,5,80.0,80.0,100.0,100.0,0.0,0.0
+Envenomation From Spider Or Animal Bite,5,100.0,100.0,100.0,100.0,0.0,0.0
+Ear Wax Impaction,3,100.0,100.0,100.0,100.0,0.0,0.0
+Epididymitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Erectile Dysfunction,5,100.0,100.0,100.0,100.0,0.0,0.0
+Eustachian Tube Dysfunction (Ear Disorder),4,100.0,100.0,100.0,100.0,0.0,0.0
+Esophagitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Eye Alignment Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Flu,5,100.0,100.0,100.0,100.0,0.0,0.0
+Drug Abuse (Opioids),5,80.0,80.0,100.0,100.0,0.0,0.0
+Depression,5,100.0,100.0,100.0,100.0,0.0,0.0
+Hyperemesis Gravidarum,5,100.0,100.0,100.0,100.0,0.0,0.0
+Heart Failure,5,60.0,60.0,100.0,100.0,0.0,0.0
+Hemiplegia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Hemangioma,5,80.0,80.0,100.0,100.0,0.0,0.0
+Herniated Disk,5,100.0,100.0,100.0,100.0,0.0,0.0
+Herpangina,5,100.0,100.0,100.0,100.0,0.0,0.0
+Hiatal Hernia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Fungal Infection Of The Hair,5,80.0,80.0,100.0,100.0,0.0,0.0
+Gout,5,100.0,100.0,100.0,100.0,0.0,0.0
+Gastroesophageal Reflux Disease (Gerd),5,100.0,100.0,100.0,100.0,0.0,0.0
+Gastrointestinal Hemorrhage,5,100.0,100.0,100.0,100.0,0.0,0.0
+Glaucoma,5,100.0,100.0,100.0,100.0,0.0,0.0
+Heart Attack,5,100.0,100.0,100.0,100.0,0.0,0.0
+Gum Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Heart Block,5,80.0,80.0,100.0,80.0,0.0,-20.0
+Gastroduodenal Ulcer,5,100.0,100.0,100.0,100.0,0.0,0.0
+Hypokalemia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Hyperkalemia,4,100.0,100.0,100.0,100.0,0.0,0.0
+Hypoglycemia,1,100.0,100.0,100.0,100.0,0.0,0.0
+Hypertensive Heart Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Concussion,5,100.0,100.0,100.0,100.0,0.0,0.0
+Conduct Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Common Cold,4,100.0,100.0,100.0,100.0,0.0,0.0
+Complex Regional Pain Syndrome,5,100.0,100.0,100.0,100.0,0.0,0.0
+Conjunctivitis Due To Allergy,5,100.0,100.0,100.0,100.0,0.0,0.0
+Dermatitis Due To Sun Exposure,5,100.0,100.0,100.0,100.0,0.0,0.0
+Balanitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Bell Palsy,5,100.0,100.0,100.0,100.0,0.0,0.0
+Benign Vaginal Discharge (Leukorrhea),5,100.0,100.0,100.0,100.0,0.0,0.0
+Alcohol Abuse,5,80.0,80.0,100.0,100.0,0.0,0.0
+Acute Otitis Media,3,100.0,100.0,100.0,100.0,0.0,0.0
+Acute Pancreatitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pneumonia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pleural Effusion,5,100.0,100.0,100.0,100.0,0.0,0.0
+Personality Disorder,5,60.0,60.0,100.0,100.0,0.0,0.0
+Peripheral Nerve Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pulmonary Embolism,5,100.0,100.0,100.0,100.0,0.0,0.0
+Postpartum Depression,5,100.0,100.0,100.0,100.0,0.0,0.0
+Prostatitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Problem During Pregnancy,5,100.0,100.0,100.0,100.0,0.0,0.0
+Hemorrhoids,5,100.0,100.0,100.0,100.0,0.0,0.0
+Idiopathic Excessive Menstruation,5,80.0,80.0,100.0,100.0,0.0,0.0
+Hyponatremia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Idiopathic Absence Of Menstruation,5,100.0,100.0,100.0,100.0,0.0,0.0
+Inguinal Hernia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Ingrown Toe Nail,4,75.0,75.0,100.0,100.0,0.0,0.0
+Injury To The Face,5,100.0,100.0,100.0,100.0,0.0,0.0
+Idiopathic Irregular Menstrual Cycle,5,100.0,100.0,100.0,100.0,0.0,0.0
+Intestinal Obstruction,5,80.0,80.0,100.0,100.0,0.0,0.0
+Intracerebral Hemorrhage,5,100.0,100.0,100.0,100.0,0.0,0.0
+Iron Deficiency Anemia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Iridocyclitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Ischemic Heart Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Itching Of Unknown Cause,5,100.0,100.0,100.0,100.0,0.0,0.0
+Joint Effusion,5,80.0,80.0,100.0,100.0,0.0,0.0
+Irritable Bowel Syndrome,5,100.0,100.0,100.0,100.0,0.0,0.0
+Kidney Stone,5,100.0,100.0,100.0,100.0,0.0,0.0
+Labyrinthitis,3,66.66666666666666,66.66666666666666,100.0,66.66666666666666,0.0,-33.33333333333334
+Lipoma,5,100.0,100.0,100.0,100.0,0.0,0.0
+Injury To The Arm,5,100.0,100.0,100.0,100.0,0.0,0.0
+Indigestion,5,80.0,80.0,100.0,80.0,0.0,-20.0
+Infectious Gastroenteritis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Ileus,5,100.0,100.0,100.0,100.0,0.0,0.0
+Idiopathic Painful Menstruation,5,100.0,100.0,100.0,100.0,0.0,0.0
+Marijuana Abuse,5,100.0,100.0,100.0,100.0,0.0,0.0
+Macular Degeneration,3,100.0,100.0,100.0,100.0,0.0,0.0
+Lymphedema,5,100.0,100.0,100.0,100.0,0.0,0.0
+Liver Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Laryngitis,5,80.0,80.0,100.0,100.0,0.0,0.0
+Mitral Valve Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Molluscum Contagiosum,5,100.0,100.0,100.0,100.0,0.0,0.0
+Multiple Sclerosis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Noninfectious Gastroenteritis,5,20.0,20.0,100.0,100.0,0.0,0.0
+Nose Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Obsessive Compulsive Disorder (Ocd),1,100.0,100.0,100.0,100.0,0.0,0.0
+Obstructive Sleep Apnea (Osa),5,100.0,100.0,100.0,100.0,0.0,0.0
+Muscle Spasm,5,100.0,100.0,100.0,100.0,0.0,0.0
+Myopia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Neuralgia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Neurosis,5,80.0,80.0,100.0,100.0,0.0,0.0
+Oral Thrush (Yeast Infection),5,100.0,100.0,100.0,100.0,0.0,0.0
+Oral Mucosal Lesion,5,100.0,100.0,100.0,100.0,0.0,0.0
+Oppositional Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Onychomycosis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Otitis Media,2,100.0,100.0,100.0,100.0,0.0,0.0
+Panic Disorder,5,60.0,60.0,100.0,100.0,0.0,0.0
+Otitis Externa (Swimmer'S Ear),1,100.0,100.0,100.0,100.0,0.0,0.0
+Osteoarthritis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Paronychia,3,100.0,100.0,100.0,100.0,0.0,0.0
+Parkinson Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pelvic Organ Prolapse,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pelvic Inflammatory Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Injury To The Leg,5,100.0,100.0,100.0,100.0,0.0,0.0
+Injury To The Trunk,5,100.0,100.0,100.0,100.0,0.0,0.0
+Insect Bite,5,100.0,100.0,100.0,100.0,0.0,0.0
+Impetigo,5,100.0,100.0,100.0,100.0,0.0,0.0
+Urethritis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Transient Ischemic Attack,5,100.0,100.0,100.0,100.0,0.0,0.0
+Spinal Stenosis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Spondylosis,5,60.0,60.0,100.0,80.0,0.0,-20.0
+Stroke,5,100.0,100.0,100.0,100.0,0.0,0.0
+Stye,5,100.0,100.0,100.0,100.0,0.0,0.0
+Sprain Or Strain,5,100.0,100.0,100.0,100.0,0.0,0.0
+Strep Throat,5,100.0,100.0,100.0,100.0,0.0,0.0
+Rheumatoid Arthritis,5,80.0,80.0,100.0,100.0,0.0,0.0
+Pyelonephritis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Rectal Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pyogenic Skin Infection,5,80.0,80.0,100.0,100.0,0.0,0.0
+Sciatica,5,80.0,80.0,100.0,100.0,0.0,0.0
+Pulmonary Congestion,5,100.0,100.0,100.0,100.0,0.0,0.0
+Pulmonary Hypertension,3,100.0,100.0,100.0,100.0,0.0,0.0
+Psychotic Disorder,5,40.0,40.0,100.0,100.0,0.0,0.0
+Skin Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Seborrheic Dermatitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Seborrheic Keratosis,5,60.0,60.0,100.0,100.0,0.0,0.0
+Sepsis,3,100.0,100.0,100.0,100.0,0.0,0.0
+Sialoadenitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Sickle Cell Crisis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Sinus Bradycardia,4,75.0,75.0,100.0,100.0,0.0,0.0
+Skin Cancer,5,100.0,100.0,100.0,100.0,0.0,0.0
+Spondylitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Skin Polyp,5,80.0,80.0,100.0,100.0,0.0,0.0
+Smoking Or Tobacco Addiction,5,100.0,100.0,100.0,100.0,0.0,0.0
+Social Phobia,5,80.0,80.0,100.0,100.0,0.0,0.0
+Spondylolisthesis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Rosacea,4,100.0,100.0,100.0,100.0,0.0,0.0
+Seasonal Allergies (Hay Fever),5,100.0,100.0,100.0,100.0,0.0,0.0
+Sebaceous Cyst,5,100.0,100.0,100.0,100.0,0.0,0.0
+Viral Exanthem,5,100.0,100.0,100.0,100.0,0.0,0.0
+Viral Warts,5,100.0,100.0,100.0,100.0,0.0,0.0
+Urge Incontinence,5,80.0,80.0,100.0,100.0,0.0,0.0
+Urinary Tract Infection,5,100.0,100.0,100.0,100.0,0.0,0.0
+Uterine Fibroids,5,80.0,80.0,100.0,80.0,0.0,-20.0
+Urinary Tract Obstruction,5,80.0,80.0,100.0,100.0,0.0,0.0
+Vaginal Cyst,3,100.0,100.0,100.0,100.0,0.0,0.0
+Vaginitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Tendinitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Threatened Pregnancy,5,80.0,80.0,100.0,100.0,0.0,0.0
+Thrombophlebitis,5,100.0,100.0,100.0,100.0,0.0,0.0
+Tonsillitis,5,60.0,60.0,100.0,80.0,0.0,-20.0
+Tooth Abscess,5,80.0,80.0,100.0,100.0,0.0,0.0
+Tooth Disorder,5,100.0,100.0,100.0,100.0,0.0,0.0
+Teething Syndrome,5,100.0,100.0,100.0,100.0,0.0,0.0
+Temporary Or Benign Blood In Urine,5,100.0,100.0,100.0,100.0,0.0,0.0
+Yeast Infection,5,100.0,100.0,100.0,100.0,0.0,0.0
+White Blood Cell Disease,5,100.0,100.0,100.0,100.0,0.0,0.0
+Vulvodynia,5,100.0,100.0,100.0,100.0,0.0,0.0
+Chronic Glaucoma,5,80.0,100.0,100.0,100.0,20.0,0.0
+Corneal Disorder,5,80.0,100.0,100.0,100.0,20.0,0.0
+Blepharitis,5,80.0,100.0,100.0,100.0,20.0,0.0
+Acute Bronchitis,5,60.0,80.0,100.0,100.0,20.0,0.0
+Bipolar Disorder,5,80.0,100.0,100.0,100.0,20.0,0.0
+Skin Pigmentation Disorder,5,60.0,80.0,100.0,80.0,20.0,-20.0
+Psoriasis,5,80.0,100.0,100.0,100.0,20.0,0.0
+Gallstone,5,60.0,80.0,100.0,100.0,20.0,0.0
+Contact Dermatitis,5,60.0,100.0,100.0,100.0,40.0,0.0
+Acute Sinusitis,5,60.0,100.0,100.0,100.0,40.0,0.0

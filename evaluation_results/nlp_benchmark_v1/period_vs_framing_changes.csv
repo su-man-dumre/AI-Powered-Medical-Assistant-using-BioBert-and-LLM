@@ -1,0 +1,7 @@
+source_id,actual_disease,period_prediction,period_correct,patient_report_prediction,patient_report_correct,period_score,patient_report_score
+VAL_0027,Acute Bronchospasm,Acute Bronchospasm,True,Chronic Obstructive Pulmonary Disease (Copd),False,0.601297,0.598919
+VAL_0397,Diabetic Retinopathy,Dry Eye Of Unknown Cause,False,Chronic Glaucoma,False,0.204584,0.139521
+VAL_0412,Diverticulitis,Diverticulitis,True,Urinary Tract Infection,False,0.718222,0.201267
+VAL_0522,Fracture Of The Leg,Fracture Of The Leg,True,Injury To The Leg,False,0.984657,0.639133
+VAL_0602,Heart Block,Sinus Bradycardia,False,Benign Paroxysmal Positional Vertical (Bppv),False,0.551605,0.162434
+VAL_0967,Pain After An Operation,Pain After An Operation,True,Fracture Of The Rib,False,0.880883,0.303245

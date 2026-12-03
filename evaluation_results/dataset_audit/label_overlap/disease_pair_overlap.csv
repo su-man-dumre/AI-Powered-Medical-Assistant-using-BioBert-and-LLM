@@ -1,0 +1,2863 @@
+disease_1,disease_2,shared_descriptions
+Infectious Gastroenteritis,Noninfectious Gastroenteritis,268
+Skin Disorder,Skin Polyp,196
+Corneal Disorder,Dry Eye Of Unknown Cause,189
+Psychotic Disorder,Schizophrenia,172
+Skin Pigmentation Disorder,Skin Polyp,167
+Personality Disorder,Schizophrenia,167
+Depression,Post-Traumatic Stress Disorder (Ptsd),156
+Seborrheic Keratosis,Skin Pigmentation Disorder,156
+Seborrheic Keratosis,Skin Polyp,152
+Kidney Stone,Pyelonephritis,150
+Cystitis,Temporary Or Benign Blood In Urine,135
+Bladder Disorder,Temporary Or Benign Blood In Urine,131
+Acute Bronchitis,Chronic Obstructive Pulmonary Disease (Copd),125
+Acute Bronchospasm,Pneumonia,115
+Diabetic Retinopathy,Dry Eye Of Unknown Cause,115
+Bipolar Disorder,Psychotic Disorder,114
+Gum Disease,Tooth Disorder,114
+Diabetic Retinopathy,Macular Degeneration,113
+Degenerative Disc Disease,Spinal Stenosis,113
+Marijuana Abuse,Personality Disorder,112
+Cholecystitis,Gallstone,112
+Degenerative Disc Disease,Spondylosis,111
+Personality Disorder,Post-Traumatic Stress Disorder (Ptsd),105
+Cataract,Macular Degeneration,105
+Seborrheic Keratosis,Skin Disorder,96
+Post-Traumatic Stress Disorder (Ptsd),Psychotic Disorder,93
+Bladder Disorder,Cystitis,92
+Spinal Stenosis,Spondylosis,88
+Acute Otitis Media,Otitis Media,85
+Dental Caries,Tooth Abscess,84
+Degenerative Disc Disease,Herniated Disk,84
+Fungal Infection Of The Hair,Fungal Infection Of The Skin,83
+Personality Disorder,Psychotic Disorder,82
+Kidney Stone,Urinary Tract Infection,81
+Drug Abuse (Opioids),Post-Traumatic Stress Disorder (Ptsd),81
+Neuralgia,Spinal Stenosis,81
+Skin Cancer,Skin Polyp,79
+Spontaneous Abortion,Vaginal Cyst,77
+Asthma,Chronic Obstructive Pulmonary Disease (Copd),77
+Psoriasis,Skin Pigmentation Disorder,76
+Marijuana Abuse,Post-Traumatic Stress Disorder (Ptsd),72
+Bipolar Disorder,Social Phobia,72
+Threatened Pregnancy,Vaginal Cyst,72
+Actinic Keratosis,Skin Disorder,71
+Hemangioma,Skin Cancer,70
+Skin Disorder,Skin Pigmentation Disorder,70
+Corneal Abrasion,Dry Eye Of Unknown Cause,68
+Corneal Abrasion,Corneal Disorder,67
+Neuralgia,Spondylosis,66
+Herniated Disk,Spinal Stenosis,65
+Blepharitis,Cornea Infection,65
+Dry Eye Of Unknown Cause,Macular Degeneration,65
+Fibromyalgia,Neuralgia,63
+Actinic Keratosis,Skin Pigmentation Disorder,63
+Paroxysmal Ventricular Tachycardia,Sinus Bradycardia,61
+Eczema,Skin Polyp,61
+Herniated Disk,Spondylosis,60
+Fungal Infection Of The Hair,Skin Disorder,60
+Acute Sinusitis,Nose Disorder,60
+Fungal Infection Of The Hair,Psoriasis,59
+Spontaneous Abortion,Threatened Pregnancy,58
+Acne,Skin Pigmentation Disorder,58
+Chronic Glaucoma,Corneal Disorder,57
+Ovarian Cyst,Pelvic Inflammatory Disease,56
+Acute Bronchitis,Pneumonia,56
+Acute Pancreatitis,Gallstone,55
+Actinic Keratosis,Skin Polyp,54
+Conjunctivitis,Conjunctivitis Due To Virus,54
+Depression,Personality Disorder,54
+Cataract,Diabetic Retinopathy,54
+Eczema,Skin Pigmentation Disorder,54
+Psychotic Disorder,Social Phobia,53
+Contact Dermatitis,Skin Disorder,53
+Fungal Infection Of The Hair,Skin Polyp,53
+Dry Eye Of Unknown Cause,Glaucoma,52
+Depression,Marijuana Abuse,52
+Rosacea,Skin Disorder,52
+Pyelonephritis,Urinary Tract Infection,51
+Actinic Keratosis,Psoriasis,51
+Appendicitis,Diverticulitis,50
+Acute Sinusitis,Chronic Sinusitis,50
+Acute Bronchitis,Asthma,49
+Corneal Disorder,Macular Degeneration,49
+Depression,Psychotic Disorder,49
+Acute Bronchospasm,Chronic Obstructive Pulmonary Disease (Copd),48
+Hemorrhoids,Rectal Disorder,48
+Blepharitis,Chronic Glaucoma,47
+Depression,Drug Abuse (Opioids),46
+Corneal Disorder,Diabetic Retinopathy,46
+Fungal Infection Of The Skin,Psoriasis,46
+Corneal Disorder,Glaucoma,46
+Chronic Glaucoma,Corneal Abrasion,46
+Chronic Glaucoma,Dry Eye Of Unknown Cause,45
+Acute Bronchospasm,Asthma,45
+Fungal Infection Of The Hair,Seborrheic Keratosis,45
+Idiopathic Excessive Menstruation,Idiopathic Irregular Menstrual Cycle,45
+Actinic Keratosis,Seborrheic Keratosis,44
+Conjunctivitis Due To Allergy,Conjunctivitis Due To Virus,43
+Vaginal Yeast Infection,Vaginitis,43
+Rosacea,Skin Polyp,43
+Bipolar Disorder,Post-Traumatic Stress Disorder (Ptsd),43
+Fungal Infection Of The Hair,Skin Pigmentation Disorder,43
+Bipolar Disorder,Personality Disorder,42
+Fungal Infection Of The Skin,Seborrheic Dermatitis,42
+Eczema,Seborrheic Keratosis,42
+Skin Cancer,Skin Pigmentation Disorder,42
+Eczema,Molluscum Contagiosum,42
+Atrophic Skin Condition,Viral Warts,42
+Psoriasis,Seborrheic Keratosis,41
+Cornea Infection,Glaucoma,41
+Acute Bronchitis,Acute Bronchospasm,41
+Bipolar Disorder,Schizophrenia,40
+Marijuana Abuse,Psychotic Disorder,40
+Idiopathic Irregular Menstrual Cycle,Uterine Fibroids,40
+Acute Pancreatitis,Cholecystitis,40
+Fungal Infection Of The Skin,Skin Pigmentation Disorder,39
+Bipolar Disorder,Drug Abuse (Opioids),39
+Corneal Abrasion,Glaucoma,39
+Actinic Keratosis,Contact Dermatitis,39
+Blepharitis,Corneal Abrasion,39
+Chronic Sinusitis,Nose Disorder,39
+Skin Cancer,Skin Disorder,38
+Benign Prostatic Hyperplasia (Bph),Erectile Dysfunction,38
+Ear Drum Damage,Ear Wax Impaction,38
+Acute Bronchospasm,Croup,38
+Cystitis,Kidney Stone,38
+Psoriasis,Skin Polyp,37
+Post-Traumatic Stress Disorder (Ptsd),Schizophrenia,37
+Herniated Disk,Neuralgia,36
+Atrophic Skin Condition,Skin Disorder,35
+Skin Cancer,Viral Warts,35
+Croup,Interstitial Lung Disease,35
+Common Cold,Strep Throat,35
+Psoriasis,Skin Disorder,35
+Idiopathic Excessive Menstruation,Idiopathic Painful Menstruation,35
+Contact Dermatitis,Eczema,35
+Contact Dermatitis,Seborrheic Keratosis,34
+Drug Abuse (Opioids),Personality Disorder,34
+Skin Polyp,Viral Warts,34
+Contact Dermatitis,Skin Pigmentation Disorder,34
+Eczema,Fungal Infection Of The Hair,34
+Eczema,Skin Disorder,33
+Dermatitis Due To Sun Exposure,Skin Pigmentation Disorder,33
+Seborrheic Keratosis,Skin Cancer,33
+Contact Dermatitis,Skin Polyp,33
+Neurosis,Post-Traumatic Stress Disorder (Ptsd),32
+Adjustment Reaction,Schizophrenia,32
+Marijuana Abuse,Schizophrenia,32
+Actinic Keratosis,Seborrheic Dermatitis,32
+Chronic Glaucoma,Cornea Infection,32
+Kidney Stone,Urinary Tract Obstruction,32
+Chronic Obstructive Pulmonary Disease (Copd),Pneumonia,32
+Acne,Dermatitis Due To Sun Exposure,31
+Degenerative Disc Disease,Neuralgia,31
+Acute Otitis Media,Otitis Externa (Swimmer'S Ear),31
+Cornea Infection,Dry Eye Of Unknown Cause,31
+Heart Block,Sinus Bradycardia,31
+Herniated Disk,Spondylolisthesis,31
+Acute Bronchiolitis,Acute Bronchospasm,31
+Actinic Keratosis,Fungal Infection Of The Hair,31
+Acne,Psoriasis,31
+Depression,Dysthymic Disorder,30
+Molluscum Contagiosum,Skin Pigmentation Disorder,30
+Fungal Infection Of The Hair,Seborrheic Dermatitis,30
+Fibromyalgia,Muscle Spasm,30
+Actinic Keratosis,Skin Cancer,30
+Complex Regional Pain Syndrome,Peripheral Nerve Disorder,30
+Bipolar Disorder,Depression,30
+Blepharitis,Conjunctivitis Due To Allergy,30
+Pelvic Inflammatory Disease,Vulvodynia,30
+Diabetic Retinopathy,Glaucoma,30
+Drug Abuse (Opioids),Psychotic Disorder,30
+Cystitis,Urinary Tract Infection,29
+Adjustment Reaction,Psychotic Disorder,29
+Chronic Glaucoma,Glaucoma,29
+Impetigo,Viral Exanthem,29
+Fungal Infection Of The Skin,Molluscum Contagiosum,29
+Acute Bronchiolitis,Croup,29
+Chronic Pain Disorder,Neuralgia,28
+Idiopathic Irregular Menstrual Cycle,Idiopathic Painful Menstruation,28
+Diverticulosis,Gastrointestinal Hemorrhage,28
+Idiopathic Excessive Menstruation,Uterine Fibroids,28
+Atrophic Skin Condition,Skin Polyp,28
+Drug Abuse (Opioids),Marijuana Abuse,28
+Acne,Skin Polyp,28
+Bipolar Disorder,Marijuana Abuse,28
+Chronic Glaucoma,Diabetic Retinopathy,27
+Acute Bronchitis,Interstitial Lung Disease,27
+Cataract,Corneal Disorder,27
+Ankylosing Spondylitis,Spondylosis,27
+Eczema,Fungal Infection Of The Skin,27
+Depression,Neurosis,27
+Conductive Hearing Loss,Sensorineural Hearing Loss,26
+Muscle Spasm,Neuralgia,26
+Diverticulitis,Noninfectious Gastroenteritis,26
+Seborrheic Dermatitis,Skin Pigmentation Disorder,26
+Acute Stress Reaction,Anxiety,26
+Neurosis,Personality Disorder,26
+Cornea Infection,Corneal Disorder,26
+Chalazion,Corneal Abrasion,26
+Blepharitis,Corneal Disorder,26
+Heart Block,Paroxysmal Ventricular Tachycardia,25
+Diverticulitis,Infectious Gastroenteritis,25
+Benign Vaginal Discharge (Leukorrhea),Vaginitis,25
+Alcohol Abuse,Drug Abuse,25
+Anxiety,Panic Disorder,25
+Sciatica,Spondylolisthesis,24
+Croup,Pneumonia,24
+Brachial Neuritis,Herniated Disk,24
+Cornea Infection,Corneal Abrasion,24
+Adjustment Reaction,Personality Disorder,24
+Hemangioma,Skin Disorder,24
+Chronic Constipation,Ileus,24
+Atrophic Skin Condition,Skin Cancer,24
+Complex Regional Pain Syndrome,Spondylosis,23
+Acute Respiratory Distress Syndrome (Ards),Pneumonia,23
+Problem During Pregnancy,Threatened Pregnancy,23
+Spinal Stenosis,Spondylolisthesis,23
+Gastritis,Hyperemesis Gravidarum,23
+Complex Regional Pain Syndrome,Muscle Spasm,23
+Mitral Valve Disease,Paroxysmal Ventricular Tachycardia,23
+Insect Bite,Pyogenic Skin Infection,23
+Fibromyalgia,Sickle Cell Crisis,23
+Sprain Or Strain,Tendinitis,23
+Drug Abuse,Neurosis,23
+Cataract,Dry Eye Of Unknown Cause,23
+Pyelonephritis,Urinary Tract Obstruction,23
+Fungal Infection Of The Skin,Seborrheic Keratosis,23
+Blepharitis,Chalazion,23
+Rosacea,Seborrheic Keratosis,22
+Conjunctivitis Due To Allergy,Cornea Infection,22
+Urinary Tract Infection,Urinary Tract Obstruction,22
+Temporary Or Benign Blood In Urine,Urinary Tract Obstruction,22
+Chronic Otitis Media,Ear Wax Impaction,22
+Kidney Stone,Temporary Or Benign Blood In Urine,22
+Cystitis,Urinary Tract Obstruction,22
+Dermatitis Due To Sun Exposure,Skin Disorder,22
+Temporary Or Benign Blood In Urine,Urinary Tract Infection,22
+Blepharitis,Conjunctivitis Due To Virus,22
+Gastritis,Ileus,21
+Deviated Nasal Septum,Nose Disorder,21
+Mononeuritis,Tendinitis,21
+Diverticulitis,Ileus,21
+Acute Bronchiolitis,Pneumonia,21
+Asthma,Pneumonia,21
+Blepharitis,Dry Eye Of Unknown Cause,21
+Rosacea,Skin Pigmentation Disorder,21
+Muscle Spasm,Spinal Stenosis,21
+Gastritis,Hypokalemia,21
+Hemangioma,Skin Polyp,21
+Cystitis,Pyelonephritis,21
+Dermatitis Due To Sun Exposure,Skin Polyp,21
+Sebaceous Cyst,Skin Polyp,20
+Glaucoma,Macular Degeneration,20
+Dermatitis Due To Sun Exposure,Fungal Infection Of The Skin,20
+Acne,Seborrheic Keratosis,20
+Brachial Neuritis,Complex Regional Pain Syndrome,20
+Croup,Otitis Media,20
+Psoriasis,Rosacea,20
+Molluscum Contagiosum,Seborrheic Keratosis,20
+Schizophrenia,Social Phobia,20
+Fungal Infection Of The Skin,Skin Disorder,20
+Gastritis,Noninfectious Gastroenteritis,20
+Hemangioma,Skin Pigmentation Disorder,20
+Ear Wax Impaction,Otitis Media,20
+Brachial Neuritis,Spinal Stenosis,20
+Benign Vaginal Discharge (Leukorrhea),Vaginal Yeast Infection,20
+Sebaceous Cyst,Skin Pigmentation Disorder,20
+Skin Pigmentation Disorder,Viral Warts,19
+Chronic Pain Disorder,Sickle Cell Crisis,19
+Personality Disorder,Social Phobia,19
+Adjustment Reaction,Post-Traumatic Stress Disorder (Ptsd),19
+Acute Stress Reaction,Panic Disorder,19
+Marijuana Abuse,Social Phobia,19
+Hemangioma,Psoriasis,19
+Common Cold,Pneumonia,19
+Acne,Actinic Keratosis,19
+Depression,Schizophrenia,19
+Acute Otitis Media,Ear Drum Damage,19
+Contact Dermatitis,Fungal Infection Of The Hair,19
+Gastritis,Infectious Gastroenteritis,19
+Conjunctivitis Due To Virus,Corneal Abrasion,19
+Acne,Fungal Infection Of The Hair,19
+Common Cold,Otitis Media,19
+Herniated Disk,Peripheral Nerve Disorder,19
+Acne,Skin Disorder,18
+Bladder Disorder,Prostatitis,18
+Corneal Abrasion,Diabetic Retinopathy,18
+Chronic Constipation,Intestinal Obstruction,18
+Acute Otitis Media,Ear Wax Impaction,18
+Seborrheic Dermatitis,Skin Disorder,18
+Ear Wax Impaction,Otitis Externa (Swimmer'S Ear),18
+Sebaceous Cyst,Skin Disorder,18
+Dermatitis Due To Sun Exposure,Eczema,18
+Fibromyalgia,Spondylosis,17
+Atrophic Skin Condition,Rosacea,17
+Molluscum Contagiosum,Skin Polyp,17
+Complex Regional Pain Syndrome,Herniated Disk,17
+Prostatitis,Temporary Or Benign Blood In Urine,17
+Psoriasis,Skin Cancer,17
+Problem During Pregnancy,Spontaneous Abortion,17
+Flu,Strep Throat,17
+Appendicitis,Indigestion,17
+Lipoma,Sebaceous Cyst,17
+Heart Failure,Pulmonary Congestion,17
+Dental Caries,Tooth Disorder,17
+Diverticulitis,Diverticulosis,17
+Common Cold,Flu,17
+Arthritis Of The Hip,Chronic Pain Disorder,17
+Blepharitis,Stye,17
+Gout,Injury To The Leg,17
+Atrophic Skin Condition,Seborrheic Keratosis,17
+Hemangioma,Rosacea,17
+Chronic Pain Disorder,Spondylosis,16
+Cornea Infection,Iridocyclitis,16
+Fungal Infection Of The Hair,Skin Cancer,16
+Contact Dermatitis,Dermatitis Due To Sun Exposure,16
+Sebaceous Cyst,Seborrheic Keratosis,16
+Atrophic Skin Condition,Sebaceous Cyst,16
+Chronic Back Pain,Spondylitis,16
+Interstitial Lung Disease,Pneumonia,16
+Neuralgia,Sprain Or Strain,16
+Heart Failure,Pulmonary Embolism,16
+Neurosis,Psychotic Disorder,16
+Angina,Sinus Bradycardia,16
+Esophagitis,Gastroesophageal Reflux Disease (Gerd),16
+Contact Dermatitis,Psoriasis,16
+Pneumonia,Sepsis,16
+Fungal Infection Of The Hair,Rosacea,16
+Contact Dermatitis,Rosacea,16
+Drug Abuse (Opioids),Social Phobia,16
+Acute Respiratory Distress Syndrome (Ards),Asthma,16
+Drug Abuse (Opioids),Schizophrenia,16
+Multiple Sclerosis,Transient Ischemic Attack,16
+Carpal Tunnel Syndrome,Injury To The Arm,16
+Acne,Hemangioma,16
+Adjustment Reaction,Bipolar Disorder,16
+Callus,Onychomycosis,16
+Cornea Infection,Diabetic Retinopathy,15
+Blepharitis,Glaucoma,15
+Contact Dermatitis,Fungal Infection Of The Skin,15
+Seborrheic Keratosis,Viral Warts,15
+Herniated Disk,Muscle Spasm,15
+Complex Regional Pain Syndrome,Spondylolisthesis,15
+Acute Bronchospasm,Interstitial Lung Disease,15
+Brachial Neuritis,Degenerative Disc Disease,15
+Gastrointestinal Hemorrhage,Hyperemesis Gravidarum,15
+Common Cold,Croup,15
+Complex Regional Pain Syndrome,Spinal Stenosis,15
+Angina,Mitral Valve Disease,15
+Bladder Disorder,Urinary Tract Obstruction,15
+Bipolar Disorder,Dysthymic Disorder,15
+Adjustment Reaction,Drug Abuse (Opioids),15
+Allergy,Insect Bite,15
+Acute Bronchospasm,Common Cold,15
+Complex Regional Pain Syndrome,Neuralgia,15
+Acute Bronchitis,Acute Sinusitis,15
+Mononeuritis,Sprain Or Strain,15
+Bipolar Disorder,Neurosis,15
+Drug Abuse,Post-Traumatic Stress Disorder (Ptsd),15
+Drug Abuse (Opioids),Neurosis,15
+Attention Deficit Hyperactivity Disorder (Adhd),Post-Traumatic Stress Disorder (Ptsd),15
+Molluscum Contagiosum,Rosacea,15
+Bladder Disorder,Urinary Tract Infection,15
+Neurosis,Schizophrenia,15
+Dry Eye Of Unknown Cause,Iridocyclitis,15
+Acne,Fungal Infection Of The Skin,14
+Corneal Abrasion,Iridocyclitis,14
+Acute Bronchiolitis,Asthma,14
+Acute Bronchiolitis,Acute Bronchitis,14
+Post-Traumatic Stress Disorder (Ptsd),Social Phobia,14
+Actinic Keratosis,Eczema,14
+Brachial Neuritis,Neuralgia,14
+Chronic Constipation,Diverticulitis,14
+Otitis Externa (Swimmer'S Ear),Otitis Media,14
+Diabetic Ketoacidosis,Infectious Gastroenteritis,14
+Chronic Pain Disorder,Fibromyalgia,14
+Hemangioma,Viral Warts,14
+Fibromyalgia,Spinal Stenosis,14
+Molluscum Contagiosum,Skin Disorder,14
+Sebaceous Cyst,Viral Warts,14
+Sickle Cell Crisis,Spondylosis,14
+Appendicitis,Infectious Gastroenteritis,14
+Autism,Developmental Disability,14
+Dental Caries,Gum Disease,14
+Appendicitis,Noninfectious Gastroenteritis,14
+Attention Deficit Hyperactivity Disorder (Adhd),Developmental Disability,14
+Dysthymic Disorder,Psychotic Disorder,13
+Conduct Disorder,Marijuana Abuse,13
+Chronic Glaucoma,Macular Degeneration,13
+Adjustment Reaction,Social Phobia,13
+Adjustment Reaction,Depression,13
+Chronic Obstructive Pulmonary Disease (Copd),Interstitial Lung Disease,13
+Prostatitis,Urinary Tract Obstruction,13
+Conjunctivitis Due To Virus,Cornea Infection,13
+Alcohol Abuse,Marijuana Abuse,13
+Pyelonephritis,Temporary Or Benign Blood In Urine,13
+Prostatitis,Urinary Tract Infection,13
+Allergy,Eczema,13
+Rosacea,Viral Warts,13
+Spondylolisthesis,Spondylosis,13
+Skin Disorder,Viral Warts,13
+Spontaneous Abortion,Vulvodynia,13
+Brachial Neuritis,Spondylosis,13
+Callus,Molluscum Contagiosum,13
+Dermatitis Due To Sun Exposure,Psoriasis,13
+Contact Dermatitis,Molluscum Contagiosum,13
+Cataract,Glaucoma,13
+Appendicitis,Ileus,13
+Chronic Constipation,Gastroduodenal Ulcer,13
+Muscle Spasm,Pain After An Operation,13
+Delirium,Stroke,13
+Multiple Sclerosis,Peripheral Nerve Disorder,13
+Idiopathic Painful Menstruation,Vaginal Cyst,13
+Fungal Infection Of The Skin,Skin Polyp,13
+Eczema,Psoriasis,12
+Gastroesophageal Reflux Disease (Gerd),Hiatal Hernia,12
+Acute Bronchospasm,Acute Respiratory Distress Syndrome (Ards),12
+Chronic Obstructive Pulmonary Disease (Copd),Pulmonary Congestion,12
+Vaginitis,Vulvodynia,12
+Fracture Of The Leg,Injury To The Leg,12
+Molluscum Contagiosum,Seborrheic Dermatitis,12
+Rosacea,Sebaceous Cyst,12
+Common Cold,Interstitial Lung Disease,12
+Conduct Disorder,Post-Traumatic Stress Disorder (Ptsd),12
+Dermatitis Due To Sun Exposure,Fungal Infection Of The Hair,12
+Dry Eye Of Unknown Cause,Myopia,12
+Bursitis,Fracture Of The Arm,12
+Fungal Infection Of The Hair,Molluscum Contagiosum,12
+Conjunctivitis Due To Virus,Corneal Disorder,12
+Chronic Otitis Media,Otitis Media,12
+Pain After An Operation,Pyelonephritis,12
+Acute Bronchitis,Croup,12
+Stroke,Transient Ischemic Attack,12
+Attention Deficit Hyperactivity Disorder (Adhd),Obsessive Compulsive Disorder (Ocd),12
+Adjustment Reaction,Neurosis,12
+Diverticulitis,White Blood Cell Disease,12
+Kidney Stone,Prostatitis,12
+Hypokalemia,Hyponatremia,12
+Chronic Otitis Media,Ear Drum Damage,12
+Infectious Gastroenteritis,White Blood Cell Disease,12
+Problem During Pregnancy,Vaginal Cyst,11
+Fracture Of The Arm,Injury To The Arm,11
+Actinic Keratosis,Hemangioma,11
+Complex Regional Pain Syndrome,Sprain Or Strain,11
+Actinic Keratosis,Rosacea,11
+Cystitis,Prostatitis,11
+Post-Traumatic Stress Disorder (Ptsd),Postpartum Depression,11
+Acne,Seborrheic Dermatitis,11
+Atrophic Skin Condition,Callus,11
+Conjunctivitis Due To Allergy,Corneal Disorder,11
+Eczema,Seborrheic Dermatitis,11
+Rosacea,Seborrheic Dermatitis,11
+Bladder Disorder,Pelvic Organ Prolapse,11
+Bladder Disorder,Pyelonephritis,11
+Acute Sinusitis,Common Cold,11
+Mitral Valve Disease,Sinus Bradycardia,11
+Fracture Of The Leg,Osteoarthritis,11
+Indigestion,Infectious Gastroenteritis,11
+Acute Sinusitis,Chronic Obstructive Pulmonary Disease (Copd),11
+Chalazion,Cornea Infection,11
+Eczema,Skin Cancer,11
+Gastroduodenal Ulcer,Gastrointestinal Hemorrhage,11
+Chronic Constipation,Rectal Disorder,11
+Appendicitis,Choledocholithiasis,11
+Noninfectious Gastroenteritis,White Blood Cell Disease,11
+Ankylosing Spondylitis,Spondylitis,11
+Pelvic Inflammatory Disease,Pyelonephritis,11
+Actinic Keratosis,Dermatitis Due To Sun Exposure,11
+Acute Respiratory Distress Syndrome (Ards),Chronic Obstructive Pulmonary Disease (Copd),11
+Bladder Disorder,Urethritis,11
+Complex Regional Pain Syndrome,Degenerative Disc Disease,11
+Temporary Or Benign Blood In Urine,Urethritis,11
+Drug Abuse (Opioids),Dysthymic Disorder,11
+Bladder Disorder,Kidney Stone,11
+Depression,Social Phobia,11
+Heart Failure,Hypertensive Heart Disease,11
+Multiple Sclerosis,Stroke,11
+Fibromyalgia,Pain After An Operation,11
+Seborrheic Dermatitis,Skin Polyp,10
+Atrophic Skin Condition,Fungal Infection Of The Hair,10
+Macular Degeneration,Myopia,10
+Callus,Skin Pigmentation Disorder,10
+Temporary Or Benign Blood In Urine,Urge Incontinence,10
+Complex Regional Pain Syndrome,Fibromyalgia,10
+Kidney Stone,Pain After An Operation,10
+Degenerative Disc Disease,Spondylolisthesis,10
+Diverticulitis,Gastritis,10
+Depression,Drug Abuse,10
+Eustachian Tube Dysfunction (Ear Disorder),Sensorineural Hearing Loss,10
+Alcohol Abuse,Neurosis,10
+Hemangioma,Seborrheic Keratosis,10
+Bladder Disorder,Urge Incontinence,10
+Urethritis,Urinary Tract Obstruction,10
+Dysthymic Disorder,Post-Traumatic Stress Disorder (Ptsd),10
+Conjunctivitis Due To Allergy,Corneal Abrasion,10
+Angina,Heart Attack,10
+Esophagitis,Hiatal Hernia,10
+Psoriasis,Seborrheic Dermatitis,10
+Spondylosis,Sprain Or Strain,10
+Callus,Viral Warts,10
+Idiopathic Irregular Menstrual Cycle,Spontaneous Abortion,10
+Acute Otitis Media,Chronic Otitis Media,10
+Conjunctivitis Due To Allergy,Glaucoma,10
+Seborrheic Dermatitis,Seborrheic Keratosis,10
+Problem During Pregnancy,Vulvodynia,10
+Diverticulosis,Gastroduodenal Ulcer,10
+Diverticulosis,Liver Disease,10
+Dysthymic Disorder,Schizophrenia,10
+Dysthymic Disorder,Personality Disorder,10
+Pelvic Organ Prolapse,Temporary Or Benign Blood In Urine,9
+Conduct Disorder,Depression,9
+Dermatitis Due To Sun Exposure,Seborrheic Keratosis,9
+Pain After An Operation,Sickle Cell Crisis,9
+Urethritis,Urge Incontinence,9
+Alcohol Abuse,Post-Traumatic Stress Disorder (Ptsd),9
+Aortic Valve Disease,Ischemic Heart Disease,9
+Atrophic Skin Condition,Skin Pigmentation Disorder,9
+Atrophic Skin Condition,Hemangioma,9
+Corneal Disorder,Iridocyclitis,9
+Abdominal Hernia,Inguinal Hernia,9
+Asthma,Pulmonary Congestion,9
+Acute Kidney Injury,Hyponatremia,9
+Acute Bronchitis,Nose Disorder,9
+Drug Abuse,Marijuana Abuse,9
+Common Cold,Nose Disorder,9
+Ear Wax Impaction,Sensorineural Hearing Loss,9
+Chronic Obstructive Pulmonary Disease (Copd),Croup,9
+Chronic Constipation,Diverticulosis,9
+Acute Pancreatitis,Appendicitis,9
+Molluscum Contagiosum,Psoriasis,9
+Injury To The Arm,Rheumatoid Arthritis,9
+Ileus,Noninfectious Gastroenteritis,9
+Marijuana Abuse,Neurosis,9
+Flu,White Blood Cell Disease,9
+Gastrointestinal Hemorrhage,Hypovolemia,9
+Chronic Otitis Media,Otitis Externa (Swimmer'S Ear),9
+Hemangioma,Sebaceous Cyst,9
+Neuralgia,Sickle Cell Crisis,9
+Food Allergy,Viral Exanthem,9
+Appendicitis,Cholecystitis,9
+Diverticulosis,Hemorrhoids,9
+Bell Palsy,Multiple Sclerosis,9
+Lymphedema,Pyogenic Skin Infection,9
+Gum Disease,Oral Mucosal Lesion,9
+Pyelonephritis,Vulvodynia,9
+Gallstone,Gastroduodenal Ulcer,9
+Acne,Contact Dermatitis,9
+Esophagitis,Gallstone,9
+Sebaceous Cyst,Skin Cancer,9
+Otitis Media,Strep Throat,9
+Brachial Neuritis,Sprain Or Strain,9
+Conjunctivitis Due To Allergy,Dry Eye Of Unknown Cause,9
+Conjunctivitis Due To Allergy,Iridocyclitis,9
+Cataract,Chronic Glaucoma,9
+Vaginal Cyst,Vulvodynia,9
+Hypertensive Heart Disease,Ischemic Heart Disease,9
+Callus,Rosacea,9
+Glaucoma,Myopia,9
+Fibromyalgia,Sprain Or Strain,9
+Acne,Onychomycosis,9
+Cornea Infection,Macular Degeneration,9
+Herniated Disk,Sprain Or Strain,9
+Acne,Eczema,9
+Contact Dermatitis,Seborrheic Dermatitis,9
+Dermatitis Due To Sun Exposure,Hemangioma,9
+Gallstone,Hiatal Hernia,8
+Idiopathic Painful Menstruation,Uterine Fibroids,8
+Arthritis Of The Hip,Spondylosis,8
+Muscle Spasm,Spondylolisthesis,8
+Spinal Stenosis,Sprain Or Strain,8
+Benign Vaginal Discharge (Leukorrhea),Urethritis,8
+Idiopathic Excessive Menstruation,Vaginal Cyst,8
+Cystitis,Urge Incontinence,8
+Callus,Pyogenic Skin Infection,8
+Molluscum Contagiosum,Viral Warts,8
+Muscle Spasm,Spondylosis,8
+Idiopathic Painful Menstruation,Threatened Pregnancy,8
+Muscle Spasm,Sprain Or Strain,8
+Conductive Hearing Loss,Eustachian Tube Dysfunction (Ear Disorder),8
+Chalazion,Stye,8
+Eustachian Tube Dysfunction (Ear Disorder),Tonsillitis,8
+Spinal Stenosis,Spondylitis,8
+Degenerative Disc Disease,Fibromyalgia,8
+Appendicitis,Irritable Bowel Syndrome,8
+Drug Abuse (Opioids),Eating Disorder,8
+Onychomycosis,Seborrheic Dermatitis,8
+Dermatitis Due To Sun Exposure,Molluscum Contagiosum,8
+Dermatitis Due To Sun Exposure,Skin Cancer,8
+Ear Drum Damage,Eustachian Tube Dysfunction (Ear Disorder),8
+Acute Sinusitis,Laryngitis,8
+Cholecystitis,Indigestion,8
+Injury To The Trunk,Sprain Or Strain,8
+Otitis Externa (Swimmer'S Ear),Sensorineural Hearing Loss,8
+Rosacea,Skin Cancer,8
+Interstitial Lung Disease,Strep Throat,8
+Asthma,Interstitial Lung Disease,8
+Chalazion,Conjunctivitis Due To Allergy,8
+Blepharitis,Iridocyclitis,8
+Pelvic Inflammatory Disease,Temporary Or Benign Blood In Urine,8
+Callus,Fungal Infection Of The Hair,8
+Ear Drum Damage,Otitis Media,8
+Multiple Sclerosis,Parkinson Disease,8
+Blepharitis,Cataract,8
+Gum Disease,Tooth Abscess,8
+Chronic Otitis Media,Teething Syndrome,8
+Brachial Neuritis,Mononeuritis,8
+Acute Respiratory Distress Syndrome (Ards),Sepsis,8
+Vaginitis,Yeast Infection,8
+Prostatitis,Pyelonephritis,8
+Actinic Keratosis,Onychomycosis,8
+Dermatitis Due To Sun Exposure,Rosacea,8
+Esophagitis,Indigestion,8
+Chalazion,Dry Eye Of Unknown Cause,8
+Drug Abuse (Opioids),Postpartum Depression,8
+Depression,Postpartum Depression,8
+Chronic Glaucoma,Conjunctivitis Due To Virus,8
+Cataract,Cornea Infection,8
+Allergy,Viral Exanthem,8
+Acne,Sebaceous Cyst,8
+Acute Bronchospasm,Otitis Media,8
+Conjunctivitis Due To Allergy,Seasonal Allergies (Hay Fever),8
+Diverticulitis,Irritable Bowel Syndrome,8
+Neuralgia,Spondylolisthesis,8
+Acute Bronchitis,Common Cold,8
+Allergy,Food Allergy,8
+Hemiplegia,Stroke,8
+Gastritis,Indigestion,8
+Corneal Disorder,Myopia,8
+Actinic Keratosis,Atrophic Skin Condition,8
+Benign Prostatic Hyperplasia (Bph),Urinary Tract Obstruction,8
+Onychomycosis,Psoriasis,8
+Attention Deficit Hyperactivity Disorder (Adhd),Marijuana Abuse,8
+Diverticulosis,Noninfectious Gastroenteritis,8
+Gout,Rheumatoid Arthritis,8
+Gout,Tendinitis,8
+Attention Deficit Hyperactivity Disorder (Adhd),Personality Disorder,7
+Bipolar Disorder,Eating Disorder,7
+Pneumonia,Strep Throat,7
+Threatened Pregnancy,Vulvodynia,7
+Gastrointestinal Hemorrhage,Noninfectious Gastroenteritis,7
+Impetigo,Molluscum Contagiosum,7
+Otitis Media,Pneumonia,7
+Attention Deficit Hyperactivity Disorder (Adhd),Conduct Disorder,7
+Chronic Back Pain,Spondylolisthesis,7
+Acute Pancreatitis,Hiatal Hernia,7
+Adjustment Reaction,Marijuana Abuse,7
+Acute Bronchiolitis,Chronic Obstructive Pulmonary Disease (Copd),7
+Heart Attack,Sinus Bradycardia,7
+Sepsis,White Blood Cell Disease,7
+Fungal Infection Of The Skin,Impetigo,7
+Ankylosing Spondylitis,Spinal Stenosis,7
+Ankylosing Spondylitis,Arthritis Of The Hip,7
+Idiopathic Irregular Menstrual Cycle,Vaginal Cyst,7
+Acute Sinusitis,Otitis Media,7
+Allergy,Itching Of Unknown Cause,7
+Fibromyalgia,Herniated Disk,7
+Brachial Neuritis,Muscle Spasm,7
+Callus,Fungal Infection Of The Skin,7
+Atrophic Skin Condition,Contact Dermatitis,7
+Conjunctivitis,Conjunctivitis Due To Allergy,7
+Callus,Skin Polyp,7
+Callus,Seborrheic Keratosis,7
+Heart Failure,Pleural Effusion,7
+Acute Sinusitis,Seasonal Allergies (Hay Fever),7
+Ischemic Heart Disease,Mitral Valve Disease,7
+Acute Otitis Media,Acute Sinusitis,7
+Allergy,Contact Dermatitis,7
+Ingrown Toe Nail,Onychomycosis,7
+Ear Drum Damage,Otitis Externa (Swimmer'S Ear),7
+Gallstone,Gastritis,7
+Cornea Infection,Stye,7
+Benign Prostatic Hyperplasia (Bph),Urge Incontinence,7
+Pelvic Organ Prolapse,Urge Incontinence,7
+Esophagitis,Gastroduodenal Ulcer,7
+Pelvic Organ Prolapse,Urethritis,7
+Gastroduodenal Ulcer,Indigestion,7
+Acute Otitis Media,Common Cold,7
+Dermatitis Due To Sun Exposure,Seborrheic Dermatitis,7
+Cornea Infection,Myopia,7
+Diverticulitis,Liver Disease,7
+Attention Deficit Hyperactivity Disorder (Adhd),Drug Abuse,7
+Gastroduodenal Ulcer,Hiatal Hernia,7
+Acne,Rosacea,7
+Diabetic Retinopathy,Iridocyclitis,7
+Attention Deficit Hyperactivity Disorder (Adhd),Drug Abuse (Opioids),7
+Diabetic Ketoacidosis,Noninfectious Gastroenteritis,7
+Obsessive Compulsive Disorder (Ocd),Personality Disorder,7
+Hyperemesis Gravidarum,Noninfectious Gastroenteritis,7
+Neurosis,Postpartum Depression,7
+Diverticulosis,Rectal Disorder,7
+Flu,Infectious Gastroenteritis,7
+Benign Vaginal Discharge (Leukorrhea),Yeast Infection,7
+Corneal Abrasion,Myopia,7
+Sciatica,Spinal Stenosis,7
+Chronic Back Pain,Spondylosis,7
+Nose Disorder,Seasonal Allergies (Hay Fever),7
+Actinic Keratosis,Fungal Infection Of The Skin,7
+Fungal Infection Of The Hair,Hemangioma,7
+Acute Otitis Media,Eustachian Tube Dysfunction (Ear Disorder),7
+Chronic Back Pain,Sciatica,7
+Attention Deficit Hyperactivity Disorder (Adhd),Autism,7
+Conjunctivitis Due To Virus,Dry Eye Of Unknown Cause,7
+Chalazion,Myopia,7
+Marijuana Abuse,Postpartum Depression,7
+Acute Pancreatitis,Esophagitis,7
+Acute Bronchospasm,Pulmonary Congestion,7
+Gastroduodenal Ulcer,Noninfectious Gastroenteritis,7
+Ankylosing Spondylitis,Chronic Pain Disorder,6
+Idiopathic Irregular Menstrual Cycle,Threatened Pregnancy,6
+Peripheral Nerve Disorder,Spondylolisthesis,6
+Nose Disorder,Pneumonia,6
+Oppositional Disorder,Personality Disorder,6
+Attention Deficit Hyperactivity Disorder (Adhd),Oppositional Disorder,6
+Developmental Disability,Oppositional Disorder,6
+Croup,Laryngitis,6
+Pain After An Operation,Spondylitis,6
+Flu,Nose Disorder,6
+Conduct Disorder,Psychotic Disorder,6
+Acute Sinusitis,Pneumonia,6
+Acne,Molluscum Contagiosum,6
+Degenerative Disc Disease,Muscle Spasm,6
+Fracture Of The Arm,Injury To The Shoulder,6
+Fibromyalgia,Spondylolisthesis,6
+Attention Deficit Hyperactivity Disorder (Adhd),Depression,6
+Hypertensive Heart Disease,Pulmonary Congestion,6
+Ileus,Irritable Bowel Syndrome,6
+Acute Pancreatitis,Diverticulitis,6
+Aortic Valve Disease,Sinus Bradycardia,6
+Heart Attack,Mitral Valve Disease,6
+Ovarian Cyst,Vulvodynia,6
+Pneumonia,Pulmonary Congestion,6
+Cataract,Myopia,6
+Arthritis Of The Hip,Sciatica,6
+Acute Kidney Injury,Drug Reaction,6
+Hyperkalemia,Hyponatremia,6
+Conjunctivitis Due To Virus,Glaucoma,6
+Chronic Back Pain,Spinal Stenosis,6
+Chronic Back Pain,Degenerative Disc Disease,6
+Acne,Skin Cancer,6
+Pelvic Inflammatory Disease,Vaginal Yeast Infection,6
+Injury To The Trunk,Spinal Stenosis,6
+Flu,Gastritis,6
+Ileus,Infectious Gastroenteritis,6
+Diabetic Retinopathy,Myopia,6
+Gastroduodenal Ulcer,Infectious Gastroenteritis,6
+Eating Disorder,Post-Traumatic Stress Disorder (Ptsd),6
+Appendicitis,Diverticulosis,6
+Chalazion,Corneal Disorder,6
+Chalazion,Glaucoma,6
+Chronic Obstructive Pulmonary Disease (Copd),Esophagitis,6
+Flu,Interstitial Lung Disease,6
+Alcohol Abuse,Personality Disorder,6
+Paronychia,Pyogenic Skin Infection,6
+Drug Abuse,Personality Disorder,6
+Psoriasis,Viral Warts,6
+Actinic Keratosis,Viral Warts,6
+Acute Pancreatitis,Gastritis,6
+Benign Vaginal Discharge (Leukorrhea),Vulvodynia,6
+Erectile Dysfunction,Urge Incontinence,6
+Corneal Abrasion,Macular Degeneration,6
+Fungal Infection Of The Skin,Skin Cancer,6
+Blepharitis,Diabetic Retinopathy,6
+Heart Block,Ischemic Heart Disease,6
+Pulmonary Congestion,Pulmonary Embolism,6
+Actinic Keratosis,Sebaceous Cyst,6
+Blepharitis,Macular Degeneration,6
+Ear Wax Impaction,Nose Disorder,6
+Dermatitis Due To Sun Exposure,Viral Warts,6
+Chronic Glaucoma,Iridocyclitis,6
+Callus,Eczema,6
+Pelvic Inflammatory Disease,Urinary Tract Infection,6
+Tooth Abscess,Tooth Disorder,6
+Blepharitis,Conjunctivitis,6
+Appendicitis,Problem During Pregnancy,6
+Appendicitis,Chronic Constipation,6
+Chalazion,Iridocyclitis,6
+Diverticulosis,White Blood Cell Disease,6
+Diabetic Ketoacidosis,Indigestion,6
+Idiopathic Excessive Menstruation,Threatened Pregnancy,6
+Acute Bronchospasm,Esophagitis,6
+Gout,Joint Effusion,6
+Parkinson Disease,Stroke,6
+Strep Throat,Viral Exanthem,6
+Fungal Infection Of The Skin,Rosacea,6
+Chronic Pain Disorder,Pain After An Operation,6
+Eczema,Impetigo,6
+Eczema,Viral Exanthem,6
+Complex Regional Pain Syndrome,Spondylitis,5
+Fibromyalgia,Spondylitis,5
+Eczema,Envenomation From Spider Or Animal Bite,5
+Callus,Ingrown Toe Nail,5
+Delirium,Dysthymic Disorder,5
+Chronic Otitis Media,Eustachian Tube Dysfunction (Ear Disorder),5
+Food Allergy,Impetigo,5
+Benign Paroxysmal Positional Vertical (Bppv),Hypoglycemia,5
+Ischemic Heart Disease,Paroxysmal Ventricular Tachycardia,5
+Common Cold,Seasonal Allergies (Hay Fever),5
+Diaper Rash,Teething Syndrome,5
+Acute Kidney Injury,Gastrointestinal Hemorrhage,5
+Acute Sinusitis,Croup,5
+Developmental Disability,Marijuana Abuse,5
+Obsessive Compulsive Disorder (Ocd),Oppositional Disorder,5
+Spondylitis,Spondylolisthesis,5
+Chronic Pain Disorder,Spinal Stenosis,5
+Gastritis,White Blood Cell Disease,5
+Indigestion,White Blood Cell Disease,5
+Ileus,Problem During Pregnancy,5
+Uterine Fibroids,Vaginal Cyst,5
+Cystitis,Vaginitis,5
+Chronic Constipation,Ovarian Cyst,5
+Appendicitis,Diabetic Ketoacidosis,5
+Fungal Infection Of The Skin,Onychomycosis,5
+Parkinson Disease,Transient Ischemic Attack,5
+Chronic Constipation,Pyelonephritis,5
+Problem During Pregnancy,Pyelonephritis,5
+Peripheral Nerve Disorder,Spinal Stenosis,5
+Croup,Strep Throat,5
+Acute Otitis Media,Conductive Hearing Loss,5
+Conductive Hearing Loss,Ear Drum Damage,5
+Asthma,Croup,5
+Cholecystitis,Vulvodynia,5
+Acute Pancreatitis,Pain After An Operation,5
+Bursitis,Osteoarthritis,5
+Temporary Or Benign Blood In Urine,Vaginal Yeast Infection,5
+Ovarian Cyst,Problem During Pregnancy,5
+Chronic Otitis Media,Strep Throat,5
+Angina,Heart Block,5
+Chronic Back Pain,Herniated Disk,5
+Chronic Back Pain,Neuralgia,5
+Oral Mucosal Lesion,Oral Thrush (Yeast Infection),5
+Acute Kidney Injury,Hyperkalemia,5
+Atrophic Skin Condition,Dermatitis Due To Sun Exposure,5
+Dermatitis Due To Sun Exposure,Sebaceous Cyst,5
+Fungal Infection Of The Hair,Sebaceous Cyst,5
+Actinic Keratosis,Callus,5
+Callus,Contact Dermatitis,5
+Actinic Keratosis,Molluscum Contagiosum,5
+Envenomation From Spider Or Animal Bite,Insect Bite,5
+Glaucoma,Iridocyclitis,5
+Chronic Glaucoma,Conjunctivitis Due To Allergy,5
+Seasonal Allergies (Hay Fever),Strep Throat,5
+Strep Throat,Teething Syndrome,5
+Urethritis,Urinary Tract Infection,5
+Esophagitis,Hyponatremia,5
+Impetigo,Insect Bite,5
+Insect Bite,Molluscum Contagiosum,5
+Acute Sinusitis,Ear Wax Impaction,5
+Arthritis Of The Hip,Sickle Cell Crisis,5
+Arthritis Of The Hip,Chronic Back Pain,5
+Allergy,Drug Reaction,5
+Acute Bronchitis,Acute Respiratory Distress Syndrome (Ards),5
+Flu,Pneumonia,5
+Heart Block,Heart Failure,5
+Neurosis,Social Phobia,5
+Attention Deficit Hyperactivity Disorder (Adhd),Psychotic Disorder,5
+Obsessive Compulsive Disorder (Ocd),Schizophrenia,5
+Chronic Pain Disorder,Sprain Or Strain,5
+Gastrointestinal Hemorrhage,Hemorrhoids,5
+Chronic Constipation,Gastrointestinal Hemorrhage,5
+Callus,Skin Disorder,5
+Contact Dermatitis,Skin Cancer,5
+Nose Disorder,Otitis Media,5
+Drug Abuse,Drug Abuse (Opioids),5
+Gastrointestinal Hemorrhage,Liver Disease,5
+Chalazion,Conjunctivitis Due To Virus,5
+Onychomycosis,Skin Polyp,5
+Psoriasis,Sebaceous Cyst,5
+Gastritis,Gastroduodenal Ulcer,5
+Conjunctivitis Due To Allergy,Stye,5
+Chronic Constipation,Noninfectious Gastroenteritis,5
+Aortic Valve Disease,Heart Block,5
+Hypertensive Heart Disease,Pulmonary Embolism,5
+Cystitis,Pelvic Organ Prolapse,5
+Diverticulosis,Irritable Bowel Syndrome,5
+Diverticulosis,Indigestion,5
+Fungal Infection Of The Hair,Viral Warts,5
+Fracture Of The Rib,Pleural Effusion,5
+Cholecystitis,Esophagitis,5
+Personality Disorder,Postpartum Depression,5
+Postpartum Depression,Social Phobia,5
+Asthma,Heart Failure,5
+Alcohol Abuse,Depression,5
+Conduct Disorder,Schizophrenia,5
+Common Cold,Laryngitis,5
+Vaginal Cyst,Vaginitis,5
+Pelvic Inflammatory Disease,Vaginitis,5
+Herniated Disk,Sickle Cell Crisis,5
+Ankylosing Spondylitis,Degenerative Disc Disease,5
+Acute Sinusitis,Flu,5
+Pleural Effusion,Pulmonary Embolism,5
+Conjunctivitis,Seasonal Allergies (Hay Fever),5
+Callus,Sebaceous Cyst,5
+Peripheral Nerve Disorder,Sciatica,5
+Diverticulitis,Ovarian Cyst,4
+Brachial Neuritis,Carpal Tunnel Syndrome,4
+Degenerative Disc Disease,Sprain Or Strain,4
+Spondylitis,Spondylosis,4
+Muscle Spasm,Spondylitis,4
+Complex Regional Pain Syndrome,Mononeuritis,4
+Noninfectious Gastroenteritis,Sepsis,4
+Chronic Obstructive Pulmonary Disease (Copd),Common Cold,4
+Acute Bronchiolitis,Interstitial Lung Disease,4
+Vaginal Yeast Infection,Yeast Infection,4
+Chronic Constipation,Problem During Pregnancy,4
+Irritable Bowel Syndrome,Pelvic Inflammatory Disease,4
+Diverticulitis,Pelvic Inflammatory Disease,4
+Mononeuritis,Peripheral Nerve Disorder,4
+Choledocholithiasis,Liver Disease,4
+Acute Bronchospasm,Strep Throat,4
+Acute Otitis Media,Teething Syndrome,4
+Dysthymic Disorder,Marijuana Abuse,4
+Bipolar Disorder,Conduct Disorder,4
+Conduct Disorder,Social Phobia,4
+Acute Stress Reaction,Psychotic Disorder,4
+Carpal Tunnel Syndrome,Mononeuritis,4
+Chronic Constipation,Hemorrhoids,4
+Dysthymic Disorder,Social Phobia,4
+Esophagitis,Gastritis,4
+Esophagitis,Pain After An Operation,4
+Iridocyclitis,Myopia,4
+Diverticulosis,Ileus,4
+Urge Incontinence,Urinary Tract Obstruction,4
+Chronic Glaucoma,Stye,4
+Erectile Dysfunction,Urinary Tract Obstruction,4
+Hypertensive Heart Disease,Sinus Bradycardia,4
+Injury To The Leg,Joint Effusion,4
+Heart Failure,Pulmonary Hypertension,4
+Benign Vaginal Discharge (Leukorrhea),Pelvic Inflammatory Disease,4
+Idiopathic Absence Of Menstruation,Idiopathic Painful Menstruation,4
+Cataract,Corneal Abrasion,4
+Eczema,Rosacea,4
+Aortic Valve Disease,Heart Attack,4
+Drug Abuse,Postpartum Depression,4
+Panic Disorder,Psychotic Disorder,4
+Food Allergy,Insect Bite,4
+Cholecystitis,Gastroduodenal Ulcer,4
+Corneal Abrasion,Stye,4
+Onychomycosis,Skin Pigmentation Disorder,4
+Bell Palsy,Intracerebral Hemorrhage,4
+Laryngitis,Strep Throat,4
+Laryngitis,Pneumonia,4
+Esophagitis,Pneumonia,4
+Diverticulosis,Infectious Gastroenteritis,4
+Chronic Obstructive Pulmonary Disease (Copd),Laryngitis,4
+Benign Prostatic Hyperplasia (Bph),Pelvic Organ Prolapse,4
+Diabetic Peripheral Neuropathy,Peripheral Nerve Disorder,4
+Laryngitis,Nose Disorder,4
+Blepharitis,Myopia,4
+Nose Disorder,Strep Throat,4
+Acute Kidney Injury,Esophagitis,4
+Acute Pancreatitis,Infectious Gastroenteritis,4
+Cholecystitis,Sickle Cell Crisis,4
+Drug Abuse,Psychotic Disorder,4
+Eating Disorder,Social Phobia,4
+Depression,Eating Disorder,4
+Alcohol Abuse,Obsessive Compulsive Disorder (Ocd),4
+Pelvic Inflammatory Disease,Problem During Pregnancy,4
+Appendicitis,Liver Disease,4
+Insect Bite,Lymphedema,4
+Ischemic Heart Disease,Sinus Bradycardia,4
+Ovarian Cyst,Threatened Pregnancy,4
+Arthritis Of The Hip,Spinal Stenosis,4
+Degenerative Disc Disease,Sickle Cell Crisis,4
+Hyperemesis Gravidarum,Ileus,4
+Bell Palsy,Transient Ischemic Attack,4
+Interstitial Lung Disease,Seasonal Allergies (Hay Fever),4
+Pleural Effusion,Sepsis,4
+Acute Bronchiolitis,Sepsis,4
+Hyperkalemia,Sinus Bradycardia,4
+Gastritis,Pain After An Operation,4
+Acute Pancreatitis,Gastroduodenal Ulcer,4
+Kidney Stone,Urethritis,4
+Pelvic Organ Prolapse,Urinary Tract Infection,4
+Eye Alignment Disorder,Myopia,4
+Ovarian Cyst,Pyelonephritis,4
+Diverticulitis,Gallstone,4
+Cholecystitis,Diverticulitis,4
+Hyponatremia,Pain After An Operation,4
+Diverticulitis,Pyelonephritis,4
+Chronic Sinusitis,Otitis Externa (Swimmer'S Ear),4
+Otitis Externa (Swimmer'S Ear),Teething Syndrome,4
+Prostatitis,Urethritis,4
+Gallstone,Sickle Cell Crisis,4
+Esophagitis,Sickle Cell Crisis,4
+Cholecystitis,Pain After An Operation,4
+Aortic Valve Disease,Paroxysmal Ventricular Tachycardia,4
+Acne,Viral Warts,4
+Angina,Paroxysmal Ventricular Tachycardia,4
+Conjunctivitis Due To Allergy,Macular Degeneration,4
+Chronic Otitis Media,Common Cold,4
+Allergy,Molluscum Contagiosum,4
+Allergy,Impetigo,4
+Benign Vaginal Discharge (Leukorrhea),Bladder Disorder,4
+Ileus,Intestinal Obstruction,4
+Interstitial Lung Disease,Pulmonary Congestion,4
+Interstitial Lung Disease,Nose Disorder,4
+Interstitial Lung Disease,Laryngitis,4
+Conjunctivitis,Cornea Infection,4
+Appendicitis,Pyelonephritis,4
+Osteoarthritis,Tendinitis,4
+Acute Bronchiolitis,Otitis Media,4
+Acute Sinusitis,Interstitial Lung Disease,4
+Contact Dermatitis,Viral Warts,4
+Acute Bronchiolitis,Diaper Rash,4
+Ear Drum Damage,Sensorineural Hearing Loss,4
+Eustachian Tube Dysfunction (Ear Disorder),Otitis Externa (Swimmer'S Ear),4
+Flu,Noninfectious Gastroenteritis,4
+Hyponatremia,Pleural Effusion,4
+Ileus,Ovarian Cyst,4
+Idiopathic Painful Menstruation,Vaginitis,4
+Chronic Constipation,Irritable Bowel Syndrome,4
+Ileus,Indigestion,4
+Herniated Disk,Spondylitis,4
+Degenerative Disc Disease,Spondylitis,4
+Chronic Back Pain,Chronic Pain Disorder,4
+Ankylosing Spondylitis,Spondylolisthesis,4
+Ankylosing Spondylitis,Complex Regional Pain Syndrome,4
+Arthritis Of The Hip,Degenerative Disc Disease,4
+Chronic Otitis Media,Nose Disorder,4
+Chronic Otitis Media,Croup,4
+Diabetic Ketoacidosis,Hyperkalemia,4
+Developmental Disability,Personality Disorder,4
+Developmental Disability,Post-Traumatic Stress Disorder (Ptsd),4
+Conduct Disorder,Developmental Disability,4
+Acute Otitis Media,Croup,4
+Acute Bronchospasm,Flu,4
+Acute Bronchospasm,Acute Sinusitis,4
+Acute Bronchitis,Seasonal Allergies (Hay Fever),4
+Eczema,Food Allergy,4
+Nose Disorder,Teething Syndrome,4
+Ear Wax Impaction,Eustachian Tube Dysfunction (Ear Disorder),4
+Indigestion,Intestinal Obstruction,4
+Conduct Disorder,Dysthymic Disorder,4
+Cystitis,Pelvic Inflammatory Disease,4
+Cystitis,Vaginal Yeast Infection,4
+Laryngitis,Otitis Media,4
+Flu,Otitis Media,4
+Acute Sinusitis,Lymphadenitis,4
+Molluscum Contagiosum,Viral Exanthem,4
+Eczema,Insect Bite,4
+Complex Regional Pain Syndrome,Sickle Cell Crisis,4
+Chronic Pain Disorder,Spondylitis,4
+Chronic Pain Disorder,Complex Regional Pain Syndrome,4
+Urethritis,Vaginal Yeast Infection,4
+Temporary Or Benign Blood In Urine,Vaginitis,4
+Atrophic Skin Condition,Molluscum Contagiosum,4
+Esophagitis,Pleural Effusion,3
+Diverticulitis,Flu,3
+Esophagitis,White Blood Cell Disease,3
+Bursitis,Spondylosis,3
+Oral Mucosal Lesion,Tooth Abscess,3
+Idiopathic Painful Menstruation,Problem During Pregnancy,3
+Brachial Neuritis,Fibromyalgia,3
+Muscle Spasm,Sickle Cell Crisis,3
+Bursitis,Injury To The Arm,3
+Pelvic Inflammatory Disease,Threatened Pregnancy,3
+Idiopathic Painful Menstruation,Ovarian Cyst,3
+Epididymitis,Varicocele Of The Testicles,3
+Cholecystitis,Hiatal Hernia,3
+Delirium,Post-Traumatic Stress Disorder (Ptsd),3
+Ingrown Toe Nail,Paronychia,3
+Acute Bronchiolitis,Viral Exanthem,3
+Acute Bronchospasm,Sepsis,3
+Diaper Rash,Oral Thrush (Yeast Infection),3
+Acute Bronchospasm,Viral Exanthem,3
+Diabetic Peripheral Neuropathy,Lymphedema,3
+Gallstone,Pain After An Operation,3
+Eating Disorder,Psychotic Disorder,3
+Appendicitis,Vulvodynia,3
+Pain After An Operation,Spondylolisthesis,3
+Neuralgia,Spondylitis,3
+Hyperemesis Gravidarum,Irritable Bowel Syndrome,3
+Irritable Bowel Syndrome,Liver Disease,3
+Acute Sinusitis,Conjunctivitis,3
+Acute Otitis Media,Interstitial Lung Disease,3
+Esophagitis,Flu,3
+Alcohol Abuse,Attention Deficit Hyperactivity Disorder (Adhd),3
+Chronic Back Pain,Complex Regional Pain Syndrome,3
+Chronic Back Pain,Muscle Spasm,3
+Chronic Back Pain,Pain After An Operation,3
+Complex Regional Pain Syndrome,Pain After An Operation,3
+Diverticulitis,Vulvodynia,3
+Diverticulitis,Urinary Tract Infection,3
+Acute Pancreatitis,Pyelonephritis,3
+Cholecystitis,Pyelonephritis,3
+Cholecystitis,Intestinal Obstruction,3
+Chronic Sinusitis,Seasonal Allergies (Hay Fever),3
+Lymphadenitis,Sialoadenitis,3
+Nose Disorder,Oral Mucosal Lesion,3
+Nose Disorder,Sialoadenitis,3
+Acute Otitis Media,Laryngitis,3
+Acute Sinusitis,Chronic Otitis Media,3
+Attention Deficit Hyperactivity Disorder (Adhd),Neurosis,3
+Gastroduodenal Ulcer,Hyperemesis Gravidarum,3
+Attention Deficit Hyperactivity Disorder (Adhd),Dysthymic Disorder,3
+Adjustment Reaction,Postpartum Depression,3
+Alcohol Abuse,Schizophrenia,3
+Ankylosing Spondylitis,Sickle Cell Crisis,3
+Bipolar Disorder,Postpartum Depression,3
+Alcohol Abuse,Psychotic Disorder,3
+Anxiety,Bipolar Disorder,3
+Bipolar Disorder,Panic Disorder,3
+Depression,Panic Disorder,3
+Marijuana Abuse,Panic Disorder,3
+Drug Abuse,Social Phobia,3
+Inguinal Hernia,Varicocele Of The Testicles,3
+Kidney Stone,Pelvic Inflammatory Disease,3
+Eustachian Tube Dysfunction (Ear Disorder),Interstitial Lung Disease,3
+Acute Sinusitis,Oral Mucosal Lesion,3
+Acute Sinusitis,Sialoadenitis,3
+Chronic Sinusitis,Interstitial Lung Disease,3
+Chronic Sinusitis,Lymphadenitis,3
+Ankylosing Spondylitis,Sprain Or Strain,3
+Arthritis Of The Hip,Osteoarthritis,3
+Brachial Neuritis,Spondylolisthesis,3
+Hypertensive Heart Disease,Pulmonary Hypertension,3
+Allergy,Envenomation From Spider Or Animal Bite,3
+Pyelonephritis,Sickle Cell Crisis,3
+Impetigo,Rosacea,3
+Insect Bite,Viral Exanthem,3
+Lipoma,Rosacea,3
+Conduct Disorder,Drug Abuse (Opioids),3
+Bipolar Disorder,Drug Abuse,3
+Erectile Dysfunction,Pelvic Organ Prolapse,3
+Prostatitis,Urge Incontinence,3
+Cystitis,Urethritis,3
+Arthritis Of The Hip,Complex Regional Pain Syndrome,3
+Injury To The Trunk,Neuralgia,3
+Herniated Disk,Sciatica,3
+Chronic Pain Disorder,Herniated Disk,3
+Chronic Pain Disorder,Spondylolisthesis,3
+Ankylosing Spondylitis,Neuralgia,3
+Chronic Back Pain,Fibromyalgia,3
+Degenerative Disc Disease,Injury To The Trunk,3
+Actinic Keratosis,Impetigo,3
+Autism,Marijuana Abuse,3
+Alcohol Withdrawal,Hyperkalemia,3
+Conduct Disorder,Oppositional Disorder,3
+Hemiplegia,Multiple Sclerosis,3
+Hypoglycemia,Multiple Sclerosis,3
+Alcohol Abuse,Drug Abuse (Opioids),3
+Chronic Constipation,Vulvodynia,3
+Idiopathic Irregular Menstrual Cycle,Vulvodynia,3
+Idiopathic Painful Menstruation,Spontaneous Abortion,3
+Idiopathic Painful Menstruation,Vulvodynia,3
+Osteoarthritis,Spondylosis,3
+Gallstone,Pyelonephritis,3
+Cholecystitis,Pelvic Inflammatory Disease,3
+Cholecystitis,Pleural Effusion,3
+Gallstone,Pleural Effusion,3
+Pain After An Operation,Problem During Pregnancy,3
+Indigestion,Noninfectious Gastroenteritis,3
+Contact Dermatitis,Onychomycosis,3
+Hemangioma,Onychomycosis,3
+Onychomycosis,Rosacea,3
+Callus,Dermatitis Due To Sun Exposure,3
+Oppositional Disorder,Schizophrenia,3
+Marijuana Abuse,Oppositional Disorder,3
+Choledocholithiasis,Noninfectious Gastroenteritis,3
+Appendicitis,Gastritis,3
+Appendicitis,White Blood Cell Disease,3
+Noninfectious Gastroenteritis,Rectal Disorder,3
+Diverticulosis,Esophagitis,3
+Esophagitis,Liver Disease,3
+Threatened Pregnancy,Uterine Fibroids,3
+Diverticulitis,Gastrointestinal Hemorrhage,3
+Croup,Pulmonary Congestion,3
+Pulmonary Hypertension,Sinus Bradycardia,3
+Developmental Disability,Psychotic Disorder,3
+Autism,Conduct Disorder,3
+Diverticulitis,Rectal Disorder,3
+Spontaneous Abortion,Uterine Fibroids,3
+Appendicitis,Intestinal Obstruction,3
+Ganglion Cyst,Gout,3
+Infectious Gastroenteritis,Liver Disease,3
+Diverticulitis,Gastroduodenal Ulcer,3
+Chronic Constipation,Infectious Gastroenteritis,3
+Appendicitis,Gallstone,3
+Diabetic Ketoacidosis,Pyelonephritis,3
+Balanitis,Impetigo,3
+Dermatitis Due To Sun Exposure,Onychomycosis,3
+Hyperemesis Gravidarum,Infectious Gastroenteritis,3
+Acute Respiratory Distress Syndrome (Ards),Pulmonary Congestion,3
+Chronic Obstructive Pulmonary Disease (Copd),Heart Failure,3
+Impetigo,Skin Pigmentation Disorder,3
+Itching Of Unknown Cause,Molluscum Contagiosum,3
+Pleural Effusion,Pulmonary Congestion,3
+Pulmonary Congestion,Sepsis,3
+Hyperkalemia,Paroxysmal Ventricular Tachycardia,3
+Drug Reaction,Hyperkalemia,3
+Infectious Gastroenteritis,Intestinal Obstruction,3
+Complex Regional Pain Syndrome,Diabetic Peripheral Neuropathy,3
+Benign Prostatic Hyperplasia (Bph),Temporary Or Benign Blood In Urine,3
+Asthma,Nose Disorder,3
+Chronic Obstructive Pulmonary Disease (Copd),Nose Disorder,3
+Gallstone,Indigestion,3
+Gallstone,Intestinal Obstruction,3
+Choledocholithiasis,Diabetic Ketoacidosis,3
+Acute Pancreatitis,Indigestion,3
+Acute Bronchitis,Smoking Or Tobacco Addiction,3
+Conductive Hearing Loss,Otitis Externa (Swimmer'S Ear),3
+Benign Vaginal Discharge (Leukorrhea),Temporary Or Benign Blood In Urine,3
+Acute Bronchospasm,Acute Otitis Media,3
+Conjunctivitis,Corneal Abrasion,3
+Common Cold,Infectious Gastroenteritis,3
+Asthma,Sepsis,3
+Acute Pancreatitis,Noninfectious Gastroenteritis,3
+Acute Pancreatitis,Diverticulosis,3
+Acute Pancreatitis,Hyperemesis Gravidarum,3
+Hyperemesis Gravidarum,Intracerebral Hemorrhage,3
+Laryngitis,Teething Syndrome,3
+Acute Bronchitis,Acute Otitis Media,3
+Acute Bronchitis,Flu,3
+Hyperemesis Gravidarum,Hypovolemia,3
+Acute Otitis Media,Seasonal Allergies (Hay Fever),3
+Impetigo,Psoriasis,3
+Acute Sinusitis,Asthma,3
+Pulmonary Embolism,Sepsis,3
+Acute Bronchiolitis,Nose Disorder,3
+Acute Bronchiolitis,Strep Throat,3
+Callus,Psoriasis,3
+Eczema,Viral Warts,3
+Contact Dermatitis,Sebaceous Cyst,3
+Esophagitis,Noninfectious Gastroenteritis,3
+Diabetic Ketoacidosis,Gastritis,3
+Drug Reaction,Hyperemesis Gravidarum,3
+Croup,Flu,3
+Flu,Seasonal Allergies (Hay Fever),3
+Esophagitis,Hypokalemia,3
+Gastritis,Sickle Cell Crisis,3
+Heart Attack,Pulmonary Embolism,3
+Acute Otitis Media,Chronic Obstructive Pulmonary Disease (Copd),3
+Liver Disease,Pleural Effusion,3
+Heart Attack,Heart Block,3
+Callus,Seborrheic Dermatitis,3
+Fungal Infection Of The Skin,Insect Bite,3
+Fungal Infection Of The Hair,Onychomycosis,3
+Conjunctivitis Due To Allergy,Diabetic Retinopathy,3
+Oral Mucosal Lesion,Sialoadenitis,3
+Chalazion,Diabetic Retinopathy,3
+Common Cold,Teething Syndrome,3
+Otitis Externa (Swimmer'S Ear),Strep Throat,3
+Otitis Media,Seasonal Allergies (Hay Fever),3
+Chronic Sinusitis,Otitis Media,3
+Atrophic Skin Condition,Psoriasis,3
+Hyponatremia,Sickle Cell Crisis,3
+Fracture Of The Rib,Injury To The Trunk,3
+Choledocholithiasis,Gallstone,3
+Acute Pancreatitis,Sickle Cell Crisis,3
+Hypokalemia,Indigestion,3
+Diaper Rash,Viral Exanthem,3
+Heart Failure,Ischemic Heart Disease,3
+Pulmonary Congestion,Sinus Bradycardia,3
+Conjunctivitis,Interstitial Lung Disease,3
+Conjunctivitis,Laryngitis,3
+Conjunctivitis,Pneumonia,3
+Conjunctivitis Due To Virus,Macular Degeneration,3
+Ear Wax Impaction,Teething Syndrome,3
+Acute Bronchitis,Pulmonary Congestion,3
+Heart Failure,Pneumonia,3
+Flu,Lymphadenitis,3
+Acute Sinusitis,Otitis Externa (Swimmer'S Ear),3
+Chronic Otitis Media,Laryngitis,3
+Itching Of Unknown Cause,Psoriasis,3
+Interstitial Lung Disease,Lymphadenitis,3
+Interstitial Lung Disease,Oral Thrush (Yeast Infection),3
+Laryngitis,Lymphadenitis,3
+Irritable Bowel Syndrome,Ovarian Cyst,3
+Brachial Neuritis,Injury To The Shoulder,3
+Bursitis,Mononeuritis,3
+Complex Regional Pain Syndrome,Sciatica,3
+Idiopathic Irregular Menstrual Cycle,Problem During Pregnancy,3
+Bladder Disorder,Vaginal Yeast Infection,3
+Acne,Callus,3
+Intestinal Obstruction,Noninfectious Gastroenteritis,3
+Fungal Infection Of The Skin,Hemangioma,3
+Carpal Tunnel Syndrome,Fracture Of The Arm,2
+Lymphadenitis,Viral Exanthem,2
+Noninfectious Gastroenteritis,Strep Throat,2
+Gastroduodenal Ulcer,Intestinal Obstruction,2
+Gallstone,Noninfectious Gastroenteritis,2
+Gallstone,Infectious Gastroenteritis,2
+Kidney Stone,Sickle Cell Crisis,2
+Oral Mucosal Lesion,Tooth Disorder,2
+Acute Pancreatitis,Vulvodynia,2
+Adjustment Reaction,Delirium,2
+Acute Sinusitis,Strep Throat,2
+Insect Bite,Itching Of Unknown Cause,2
+Callus,Hemangioma,2
+Food Allergy,Strep Throat,2
+Common Cold,Food Allergy,2
+Common Cold,Viral Exanthem,2
+Croup,Viral Exanthem,2
+Urethritis,Vaginitis,2
+Bladder Disorder,Pelvic Inflammatory Disease,2
+Concussion,Pain After An Operation,2
+Ganglion Cyst,Mononeuritis,2
+Chronic Pain Disorder,Muscle Spasm,2
+Eating Disorder,Schizophrenia,2
+Diabetic Peripheral Neuropathy,Injury To The Leg,2
+Pleural Effusion,Pneumonia,2
+Conjunctivitis Due To Virus,Pneumonia,2
+Flu,Laryngitis,2
+Flu,Otitis Externa (Swimmer'S Ear),2
+Chalazion,Chronic Glaucoma,2
+Chronic Otitis Media,Interstitial Lung Disease,2
+Pulmonary Embolism,Pulmonary Hypertension,2
+Acute Bronchospasm,Ischemic Heart Disease,2
+Ischemic Heart Disease,Pneumonia,2
+Impetigo,Seborrheic Dermatitis,2
+Interstitial Lung Disease,Otitis Externa (Swimmer'S Ear),2
+Lymphadenitis,Otitis Externa (Swimmer'S Ear),2
+Lymphadenitis,Pneumonia,2
+Conjunctivitis Due To Virus,Interstitial Lung Disease,2
+Paroxysmal Ventricular Tachycardia,Pulmonary Hypertension,2
+Fracture Of The Rib,Sickle Cell Crisis,2
+Otitis Externa (Swimmer'S Ear),Pneumonia,2
+Acute Bronchospasm,Heart Failure,2
+Paroxysmal Ventricular Tachycardia,Pulmonary Congestion,2
+Hypertensive Heart Disease,Mitral Valve Disease,2
+Acute Bronchitis,Esophagitis,2
+Conjunctivitis,Flu,2
+Conjunctivitis,Lymphadenitis,2
+Conjunctivitis,Oral Thrush (Yeast Infection),2
+Ear Wax Impaction,Strep Throat,2
+Nose Disorder,Otitis Externa (Swimmer'S Ear),2
+Chronic Otitis Media,Chronic Sinusitis,2
+Acute Bronchitis,Heart Failure,2
+Acute Bronchitis,Pulmonary Embolism,2
+Esophagitis,Heart Failure,2
+Esophagitis,Pulmonary Congestion,2
+Pneumonia,Pulmonary Embolism,2
+Seasonal Allergies (Hay Fever),Teething Syndrome,2
+Chronic Sinusitis,Ear Wax Impaction,2
+Chronic Sinusitis,Strep Throat,2
+Chronic Otitis Media,Seasonal Allergies (Hay Fever),2
+Acute Respiratory Distress Syndrome (Ards),Esophagitis,2
+Acute Pancreatitis,Diabetic Ketoacidosis,2
+Acute Pancreatitis,Hypokalemia,2
+Diabetic Ketoacidosis,Hypokalemia,2
+Angina,Anxiety,2
+Choledocholithiasis,Esophagitis,2
+Acute Kidney Injury,Diabetic Ketoacidosis,2
+Diabetic Ketoacidosis,Hyponatremia,2
+Acute Bronchitis,Strep Throat,2
+Lymphadenitis,Strep Throat,2
+Oral Thrush (Yeast Infection),Pneumonia,2
+Oral Thrush (Yeast Infection),Strep Throat,2
+Conjunctivitis Due To Virus,Seasonal Allergies (Hay Fever),2
+Herpangina,Oral Thrush (Yeast Infection),2
+Acute Bronchiolitis,Chronic Otitis Media,2
+Chronic Obstructive Pulmonary Disease (Copd),Otitis Media,2
+Acute Bronchospasm,Pulmonary Hypertension,2
+Benign Paroxysmal Positional Vertical (Bppv),Sinus Bradycardia,2
+Atrophic Skin Condition,Seborrheic Dermatitis,2
+Atrophic Skin Condition,Eczema,2
+Common Cold,Otitis Externa (Swimmer'S Ear),2
+Cataract,Chalazion,2
+Cataract,Conjunctivitis Due To Allergy,2
+Heart Block,Mitral Valve Disease,2
+Benign Paroxysmal Positional Vertical (Bppv),Hypovolemia,2
+Cataract,Iridocyclitis,2
+Otitis Externa (Swimmer'S Ear),Seasonal Allergies (Hay Fever),2
+Otitis Media,Teething Syndrome,2
+Contact Dermatitis,Hemangioma,2
+Molluscum Contagiosum,Skin Cancer,2
+Appendicitis,Ovarian Cyst,2
+Ileus,Pyelonephritis,2
+Diverticulitis,Indigestion,2
+Benign Paroxysmal Positional Vertical (Bppv),Drug Reaction,2
+Benign Paroxysmal Positional Vertical (Bppv),Hyperemesis Gravidarum,2
+Croup,Seasonal Allergies (Hay Fever),2
+Sepsis,Strep Throat,2
+Strep Throat,White Blood Cell Disease,2
+Choledocholithiasis,Pain After An Operation,2
+Gastritis,Hyponatremia,2
+Hypokalemia,Pneumonia,2
+Gastroduodenal Ulcer,Pain After An Operation,2
+Hyponatremia,Sinus Bradycardia,2
+Angina,Asthma,2
+Hyperemesis Gravidarum,Indigestion,2
+Hypovolemia,Indigestion,2
+Insect Bite,Psoriasis,2
+Seborrheic Dermatitis,Skin Cancer,2
+Acute Bronchiolitis,Acute Respiratory Distress Syndrome (Ards),2
+Angina,Heart Failure,2
+Angina,Pulmonary Embolism,2
+Asthma,Heart Attack,2
+Asthma,Pulmonary Embolism,2
+Heart Attack,Heart Failure,2
+Heart Failure,Sepsis,2
+Eye Alignment Disorder,Macular Degeneration,2
+Acute Bronchiolitis,Pulmonary Congestion,2
+Acute Bronchiolitis,Teething Syndrome,2
+Heart Failure,Smoking Or Tobacco Addiction,2
+Hypertensive Heart Disease,Panic Disorder,2
+Hypoglycemia,Hyponatremia,2
+Acute Kidney Injury,White Blood Cell Disease,2
+Chronic Constipation,Gastritis,2
+Gastritis,Gastrointestinal Hemorrhage,2
+Hyponatremia,Kidney Stone,2
+Gastritis,Hiatal Hernia,2
+Acute Pancreatitis,Ileus,2
+Cholecystitis,Gastritis,2
+Acute Kidney Injury,Sinus Bradycardia,2
+Nose Disorder,Pulmonary Congestion,2
+Pulmonary Congestion,Teething Syndrome,2
+Drug Reaction,Labyrinthitis,2
+Gastrointestinal Hemorrhage,Intracerebral Hemorrhage,2
+Hypoglycemia,Intracerebral Hemorrhage,2
+Acute Kidney Injury,Hypovolemia,2
+Acute Bronchospasm,Seasonal Allergies (Hay Fever),2
+Injury To The Face,Labyrinthitis,2
+Acute Bronchiolitis,Heart Failure,2
+Pulmonary Hypertension,Sepsis,2
+Laryngitis,Pulmonary Congestion,2
+Chronic Constipation,Pain After An Operation,2
+Diverticulosis,Gallstone,2
+Intestinal Obstruction,Rectal Disorder,2
+Urinary Tract Obstruction,Vaginal Yeast Infection,2
+Benign Vaginal Discharge (Leukorrhea),Pyelonephritis,2
+Benign Vaginal Discharge (Leukorrhea),Urinary Tract Obstruction,2
+Allergy,Dermatitis Due To Sun Exposure,2
+Allergy,Fungal Infection Of The Skin,2
+Allergy,Onychomycosis,2
+Conductive Hearing Loss,Ear Wax Impaction,2
+Conjunctivitis Due To Virus,Stye,2
+Conjunctivitis,Glaucoma,2
+Gallstone,Irritable Bowel Syndrome,2
+Diverticulosis,Hyperemesis Gravidarum,2
+Gastroesophageal Reflux Disease (Gerd),Laryngitis,2
+Heart Failure,Interstitial Lung Disease,2
+Interstitial Lung Disease,Teething Syndrome,2
+Heart Attack,Paroxysmal Ventricular Tachycardia,2
+Heart Block,Panic Disorder,2
+Panic Disorder,Sinus Bradycardia,2
+Acute Bronchospasm,Smoking Or Tobacco Addiction,2
+Pneumonia,Smoking Or Tobacco Addiction,2
+Diaper Rash,Noninfectious Gastroenteritis,2
+Diaper Rash,White Blood Cell Disease,2
+Hemiplegia,Transient Ischemic Attack,2
+Delirium,Hemiplegia,2
+Acute Otitis Media,Sensorineural Hearing Loss,2
+Otitis Media,Sensorineural Hearing Loss,2
+Idiopathic Absence Of Menstruation,Irritable Bowel Syndrome,2
+Idiopathic Absence Of Menstruation,Pelvic Inflammatory Disease,2
+Idiopathic Absence Of Menstruation,Pyelonephritis,2
+Idiopathic Absence Of Menstruation,White Blood Cell Disease,2
+Callus,Injury To The Leg,2
+Benign Prostatic Hyperplasia (Bph),Bladder Disorder,2
+Pelvic Organ Prolapse,Urinary Tract Obstruction,2
+Asthma,Food Allergy,2
+Asthma,Laryngitis,2
+Asthma,Teething Syndrome,2
+Chronic Obstructive Pulmonary Disease (Copd),Teething Syndrome,2
+Intestinal Obstruction,Irritable Bowel Syndrome,2
+Irritable Bowel Syndrome,Pyelonephritis,2
+Liver Disease,Pyelonephritis,2
+Pyelonephritis,White Blood Cell Disease,2
+Hyponatremia,Pyelonephritis,2
+Erectile Dysfunction,Prostatitis,2
+Chronic Obstructive Pulmonary Disease (Copd),Gastroesophageal Reflux Disease (Gerd),2
+Gastroesophageal Reflux Disease (Gerd),Heart Failure,2
+Gastroesophageal Reflux Disease (Gerd),Pulmonary Congestion,2
+Impetigo,Skin Disorder,2
+Insect Bite,Skin Pigmentation Disorder,2
+Itching Of Unknown Cause,Skin Pigmentation Disorder,2
+Itching Of Unknown Cause,Seborrheic Dermatitis,2
+Contact Dermatitis,Impetigo,2
+Obstructive Sleep Apnea (Osa),Pulmonary Hypertension,2
+Acute Stress Reaction,Paroxysmal Ventricular Tachycardia,2
+Acute Stress Reaction,Alcohol Withdrawal,2
+Chronic Obstructive Pulmonary Disease (Copd),Strep Throat,2
+Croup,Diaper Rash,2
+Hyperemesis Gravidarum,Problem During Pregnancy,2
+Hyperemesis Gravidarum,White Blood Cell Disease,2
+Oppositional Disorder,Post-Traumatic Stress Disorder (Ptsd),2
+Diabetic Ketoacidosis,Intracerebral Hemorrhage,2
+Chronic Constipation,Pelvic Inflammatory Disease,2
+Irritable Bowel Syndrome,Vulvodynia,2
+Abdominal Hernia,Diverticulosis,2
+Chronic Constipation,Idiopathic Absence Of Menstruation,2
+Chronic Constipation,White Blood Cell Disease,2
+Carpal Tunnel Syndrome,Complex Regional Pain Syndrome,2
+Ganglion Cyst,Osteoarthritis,2
+Gout,Osteoarthritis,2
+Liver Disease,Noninfectious Gastroenteritis,2
+Diabetic Ketoacidosis,Diverticulitis,2
+Diverticulitis,Hyperemesis Gravidarum,2
+Diverticulitis,Problem During Pregnancy,2
+Hyperemesis Gravidarum,Intestinal Obstruction,2
+Angina,Hypertensive Heart Disease,2
+Carpal Tunnel Syndrome,Rheumatoid Arthritis,2
+Gout,Sprain Or Strain,2
+Fibromyalgia,Injury To The Trunk,2
+Neuralgia,Pain After An Operation,2
+Pain After An Operation,Sprain Or Strain,2
+Gastrointestinal Hemorrhage,Infectious Gastroenteritis,2
+Croup,Nose Disorder,2
+Aortic Valve Disease,Mitral Valve Disease,2
+Drug Reaction,Hyponatremia,2
+Acute Bronchospasm,Acute Kidney Injury,2
+Acute Respiratory Distress Syndrome (Ards),Mitral Valve Disease,2
+Anxiety,Sinus Bradycardia,2
+Anxiety,Smoking Or Tobacco Addiction,2
+Esophagitis,Hyperkalemia,2
+Mitral Valve Disease,Pulmonary Embolism,2
+Intracerebral Hemorrhage,Transient Ischemic Attack,2
+Rosacea,Stye,2
+Delirium,Parkinson Disease,2
+Acute Stress Reaction,Multiple Sclerosis,2
+Idiopathic Excessive Menstruation,Spontaneous Abortion,2
+Diverticulosis,Gastritis,2
+Appendicitis,Hypovolemia,2
+Ileus,Rectal Disorder,2
+Chronic Pain Disorder,Problem During Pregnancy,2
+Gastroduodenal Ulcer,Liver Disease,2
+Common Cold,Labyrinthitis,2
+Gastroduodenal Ulcer,Rectal Disorder,2
+Gastrointestinal Hemorrhage,Rectal Disorder,2
+Diverticulosis,Hiatal Hernia,2
+Abdominal Hernia,Irritable Bowel Syndrome,2
+Cystitis,Problem During Pregnancy,2
+Irritable Bowel Syndrome,Problem During Pregnancy,2
+Ankylosing Spondylitis,Sciatica,2
+Chronic Back Pain,Osteoarthritis,2
+Chronic Back Pain,Sickle Cell Crisis,2
+Intestinal Obstruction,Pelvic Inflammatory Disease,2
+Contact Dermatitis,Itching Of Unknown Cause,2
+Itching Of Unknown Cause,Onychomycosis,2
+Eczema,Onychomycosis,2
+Diaper Rash,Strep Throat,2
+Ear Drum Damage,Nose Disorder,2
+Ear Drum Damage,Seasonal Allergies (Hay Fever),2
+Ear Drum Damage,Teething Syndrome,2
+Common Cold,Ear Wax Impaction,2
+Actinic Keratosis,Lipoma,2
+Callus,Lipoma,2
+Hiatal Hernia,Rectal Disorder,2
+Molluscum Contagiosum,Onychomycosis,2
+Lipoma,Skin Polyp,2
+Lipoma,Viral Warts,2
+Cholecystitis,Diverticulosis,2
+Bell Palsy,Peripheral Nerve Disorder,2
+Complex Regional Pain Syndrome,Multiple Sclerosis,2
+Bell Palsy,Hemiplegia,2
+Alcohol Abuse,Social Phobia,2
+Chronic Constipation,Idiopathic Painful Menstruation,2
+Neuralgia,Osteoarthritis,2
+Osteoarthritis,Sickle Cell Crisis,2
+Rectal Disorder,Spontaneous Abortion,2
+Rectal Disorder,Vulvodynia,2
+Pyelonephritis,Urethritis,2
+Noninfectious Gastroenteritis,Pain After An Operation,2
+Hemiplegia,Intracerebral Hemorrhage,2
+Gallstone,Liver Disease,2
+Bursitis,Fracture Of The Leg,2
+Chronic Back Pain,Sprain Or Strain,2
+Herniated Disk,Injury To The Trunk,2
+Pyelonephritis,Spondylitis,2
+Sickle Cell Crisis,Spondylitis,2
+Cholecystitis,Chronic Constipation,2
+Actinic Keratosis,Insect Bite,2
+Envenomation From Spider Or Animal Bite,Impetigo,2
+Envenomation From Spider Or Animal Bite,Molluscum Contagiosum,2
+Eczema,Hemangioma,2
+Alcohol Withdrawal,Panic Disorder,2
+Alcohol Withdrawal,Bipolar Disorder,2
+Acute Stress Reaction,Hyperkalemia,2
+Alcohol Withdrawal,Hypoglycemia,2
+Intracerebral Hemorrhage,Stroke,2
+Lipoma,Onychomycosis,2
+Callus,Skin Cancer,2
+Callus,Insect Bite,2
+Callus,Impetigo,2
+Fracture Of The Leg,Joint Effusion,2
+Pelvic Organ Prolapse,Prostatitis,2
+Chronic Constipation,Cystitis,2
+Neuralgia,Sciatica,2
+Sciatica,Spondylosis,2
+Degenerative Disc Disease,Sciatica,2
+Sciatica,Spondylitis,2
+Fracture Of The Leg,Spondylolisthesis,2
+Chronic Pain Disorder,Pyelonephritis,2
+Acute Kidney Injury,Chronic Constipation,2
+Acute Kidney Injury,Intestinal Obstruction,2
+Appendicitis,Idiopathic Painful Menstruation,2
+Ankylosing Spondylitis,Chronic Back Pain,2
+Acute Stress Reaction,Personality Disorder,2
+Anxiety,Depression,2
+Ovarian Cyst,Uterine Fibroids,2
+Allergy,Psoriasis,2
+Joint Effusion,Osteoarthritis,2
+Joint Effusion,Tendinitis,2
+Contact Dermatitis,Envenomation From Spider Or Animal Bite,2
+Impetigo,Skin Polyp,2
+Insect Bite,Skin Polyp,2
+Allergy,Fungal Infection Of The Hair,2
+Fungal Infection Of The Hair,Viral Exanthem,2
+Onychomycosis,Skin Disorder,2
+Fungal Infection Of The Skin,Pyogenic Skin Infection,2
+Lipoma,Skin Disorder,2
+Psoriasis,Pyogenic Skin Infection,2
+Atrophic Skin Condition,Lipoma,2
+Chronic Pain Disorder,Sciatica,2
+Acute Bronchospasm,Chronic Sinusitis,2
+Acute Bronchospasm,Lymphadenitis,2
+Acute Bronchospasm,Oral Mucosal Lesion,2
+Chronic Sinusitis,Flu,2
+Panic Disorder,Schizophrenia,2
+Conduct Disorder,Obsessive Compulsive Disorder (Ocd),2
+Delirium,Marijuana Abuse,2
+Adjustment Reaction,Dysthymic Disorder,2
+Conduct Disorder,Personality Disorder,2
+Alcohol Abuse,Developmental Disability,2
+Chronic Sinusitis,Oral Mucosal Lesion,2
+Heart Block,Hypertensive Heart Disease,2
+Eczema,Itching Of Unknown Cause,2
+Fracture Of The Leg,Gout,2
+Acute Stress Reaction,Depression,2
+Attention Deficit Hyperactivity Disorder (Adhd),Schizophrenia,2
+Depression,Obsessive Compulsive Disorder (Ocd),2
+Alcohol Abuse,Bipolar Disorder,2
+Attention Deficit Hyperactivity Disorder (Adhd),Postpartum Depression,2
+Conjunctivitis,Corneal Disorder,2
+Conjunctivitis,Iridocyclitis,2
+Bipolar Disorder,Obsessive Compulsive Disorder (Ocd),2
+Postpartum Depression,Psychotic Disorder,2
+Postpartum Depression,Schizophrenia,2
+Degenerative Disc Disease,Mononeuritis,2
+Degenerative Disc Disease,Peripheral Nerve Disorder,2
+Herniated Disk,Mononeuritis,2
+Peripheral Nerve Disorder,Tendinitis,2
+Panic Disorder,Personality Disorder,2
+Aortic Valve Disease,Hypertensive Heart Disease,2
+Aortic Valve Disease,Pulmonary Hypertension,2
+Acute Stress Reaction,Neurosis,2
+Acute Stress Reaction,Schizophrenia,2
+Acute Stress Reaction,Social Phobia,2
+Acute Pancreatitis,Liver Disease,2
+Osteoarthritis,Spondylolisthesis,2
+Urinary Tract Infection,Vulvodynia,2
+Flu,Oral Mucosal Lesion,2
+Interstitial Lung Disease,Oral Mucosal Lesion,2
+Lymphadenitis,Oral Mucosal Lesion,2
+Esophagitis,Strep Throat,2
+Common Cold,Lymphadenitis,2
+Acute Bronchospasm,Conjunctivitis,2
+Delirium,Schizophrenia,2
+Obsessive Compulsive Disorder (Ocd),Post-Traumatic Stress Disorder (Ptsd),2
+Acute Otitis Media,Nose Disorder,2
+Acute Bronchospasm,Laryngitis,2
+Gallstone,Vulvodynia,2
+Appendicitis,Hyperemesis Gravidarum,2
+Hyperemesis Gravidarum,Liver Disease,2
+Chronic Sinusitis,Common Cold,2
+Acute Otitis Media,Conjunctivitis,2
+Acute Otitis Media,Oral Thrush (Yeast Infection),2
+Acute Otitis Media,Pneumonia,2
+Acute Otitis Media,Strep Throat,2
+Herpangina,Sialoadenitis,2
+Esophagitis,Otitis Media,2
+Pneumonia,Viral Exanthem,2
+Infectious Gastroenteritis,Sepsis,2
+Drug Abuse (Opioids),Panic Disorder,2
+Panic Disorder,Post-Traumatic Stress Disorder (Ptsd),2
+Alcohol Abuse,Conduct Disorder,2
+Conduct Disorder,Drug Abuse,2
+Iridocyclitis,Macular Degeneration,2
+Molluscum Contagiosum,Sebaceous Cyst,2
+Esophagitis,Lymphadenitis,2
+Herpangina,Viral Exanthem,2
+Herpangina,Strep Throat,2
+Esophagitis,Intestinal Obstruction,2
+Carpal Tunnel Syndrome,Herniated Disk,2
+Common Cold,Sepsis,2
+Chronic Back Pain,Injury To The Trunk,2
+Brachial Neuritis,Sickle Cell Crisis,2
+Ovarian Cyst,Vaginitis,2
+Acute Otitis Media,Tonsillitis,2
+Acute Bronchiolitis,Ear Wax Impaction,2
+Croup,Ear Wax Impaction,2
+Otitis Media,Viral Exanthem,2
+Irritable Bowel Syndrome,Noninfectious Gastroenteritis,2
+Hiatal Hernia,Hyponatremia,2
+Common Cold,Esophagitis,2
+Carpal Tunnel Syndrome,Peripheral Nerve Disorder,2
+Injury To The Arm,Injury To The Shoulder,2
+Bursitis,Injury To The Shoulder,2
+Arthritis Of The Hip,Neuralgia,2
+Arthritis Of The Hip,Spondylolisthesis,2
+Diabetic Peripheral Neuropathy,Herniated Disk,2
+Spondylitis,Sprain Or Strain,2
+Injury To The Shoulder,Muscle Spasm,2
+Injury To The Shoulder,Spinal Stenosis,2
+Idiopathic Irregular Menstrual Cycle,Ovarian Cyst,2
+Bladder Disorder,Vaginitis,2
+Acne,Atrophic Skin Condition,2
+Urethritis,Yeast Infection,2
+Corneal Disorder,Stye,2
+Labyrinthitis,Noninfectious Gastroenteritis,1
+Noninfectious Gastroenteritis,Ovarian Cyst,1
+Esophagitis,Ovarian Cyst,1
+Gallstone,Hyperemesis Gravidarum,1
+Gallstone,Ovarian Cyst,1
+Hyperemesis Gravidarum,Ovarian Cyst,1
+Labyrinthitis,Pain After An Operation,1
+Acute Pancreatitis,Intestinal Obstruction,1
+Acute Pancreatitis,Ovarian Cyst,1
+Appendicitis,Labyrinthitis,1
+Appendicitis,Intracerebral Hemorrhage,1
+Appendicitis,Gastroduodenal Ulcer,1
+Appendicitis,Esophagitis,1
+Pain After An Operation,Urinary Tract Infection,1
+Pain After An Operation,Pelvic Inflammatory Disease,1
+Kidney Stone,Problem During Pregnancy,1
+Appendicitis,Kidney Stone,1
+Concussion,Problem During Pregnancy,1
+Flu,Hyperemesis Gravidarum,1
+Drug Reaction,Noninfectious Gastroenteritis,1
+Drug Reaction,Gastritis,1
+Drug Reaction,Flu,1
+Ileus,Pain After An Operation,1
+Common Cold,Noninfectious Gastroenteritis,1
+Flu,Pain After An Operation,1
+Carpal Tunnel Syndrome,Diabetic Peripheral Neuropathy,1
+Cornea Infection,Fracture Of The Facial Bones,1
+Atrophic Skin Condition,Insect Bite,1
+Injury To The Shoulder,Injury To The Trunk,1
+Injury To The Trunk,Spondylitis,1
+Injury To The Shoulder,Spondylosis,1
+Carpal Tunnel Syndrome,Injury To The Shoulder,1
+Herniated Disk,Injury To The Arm,1
+Complex Regional Pain Syndrome,Injury To The Arm,1
+Food Allergy,Skin Cancer,1
+Mononeuritis,Spondylosis,1
+Diabetic Peripheral Neuropathy,Spinal Stenosis,1
+Diabetic Peripheral Neuropathy,Sciatica,1
+Ankylosing Spondylitis,Peripheral Nerve Disorder,1
+Spondylolisthesis,Sprain Or Strain,1
+Gastroduodenal Ulcer,Labyrinthitis,1
+Muscle Spasm,Sciatica,1
+Diabetic Peripheral Neuropathy,Spondylosis,1
+Lymphedema,Thrombophlebitis,1
+Ganglion Cyst,Injury To The Leg,1
+Ankylosing Spondylitis,Osteoarthritis,1
+Bursitis,Herniated Disk,1
+Fibromyalgia,Osteoarthritis,1
+Arthritis Of The Hip,Fibromyalgia,1
+Osteoarthritis,Sciatica,1
+Brachial Neuritis,Bursitis,1
+Degenerative Disc Disease,Injury To The Shoulder,1
+Ovarian Cyst,Spontaneous Abortion,1
+Irritable Bowel Syndrome,Spontaneous Abortion,1
+Diverticulitis,Spontaneous Abortion,1
+Cystitis,Threatened Pregnancy,1
+Ankylosing Spondylitis,Brachial Neuritis,1
+Ear Wax Impaction,Tonsillitis,1
+Deviated Nasal Septum,Pneumonia,1
+Interstitial Lung Disease,Tonsillitis,1
+Croup,Deviated Nasal Septum,1
+Herpangina,Impetigo,1
+Pelvic Inflammatory Disease,Vaginal Cyst,1
+Peripheral Nerve Disorder,Spondylosis,1
+Neuralgia,Peripheral Nerve Disorder,1
+Idiopathic Absence Of Menstruation,Vaginal Cyst,1
+Idiopathic Absence Of Menstruation,Idiopathic Irregular Menstrual Cycle,1
+Pelvic Inflammatory Disease,Spontaneous Abortion,1
+Injury To The Shoulder,Neuralgia,1
+Herniated Disk,Injury To The Shoulder,1
+Injury To The Shoulder,Mononeuritis,1
+Sciatica,Sprain Or Strain,1
+Pain After An Operation,Sciatica,1
+Chronic Obstructive Pulmonary Disease (Copd),Conjunctivitis Due To Virus,1
+Asthma,Ear Wax Impaction,1
+Asthma,Conjunctivitis Due To Virus,1
+Acute Sinusitis,Conjunctivitis Due To Virus,1
+Acute Bronchitis,Ear Wax Impaction,1
+Acute Bronchitis,Conjunctivitis Due To Virus,1
+Acute Bronchiolitis,Conjunctivitis Due To Virus,1
+Acute Bronchiolitis,Acute Sinusitis,1
+Eustachian Tube Dysfunction (Ear Disorder),Teething Syndrome,1
+Seasonal Allergies (Hay Fever),Sensorineural Hearing Loss,1
+Nose Disorder,Sensorineural Hearing Loss,1
+Ear Wax Impaction,Seasonal Allergies (Hay Fever),1
+Acute Sinusitis,Sensorineural Hearing Loss,1
+Acute Sinusitis,Ear Drum Damage,1
+Sensorineural Hearing Loss,Tonsillitis,1
+Ear Drum Damage,Tonsillitis,1
+Mononeuritis,Osteoarthritis,1
+Ganglion Cyst,Tendinitis,1
+Injury To The Leg,Lymphedema,1
+Hiatal Hernia,Vulvodynia,1
+Asthma,Common Cold,1
+Acute Bronchiolitis,Common Cold,1
+Food Allergy,Otitis Media,1
+Laryngitis,Sensorineural Hearing Loss,1
+Acute Bronchiolitis,Oral Thrush (Yeast Infection),1
+Oral Thrush (Yeast Infection),Viral Exanthem,1
+Acute Bronchiolitis,Acute Otitis Media,1
+Ear Wax Impaction,Pneumonia,1
+Ear Wax Impaction,Interstitial Lung Disease,1
+Conjunctivitis Due To Virus,Ear Wax Impaction,1
+Conjunctivitis Due To Virus,Croup,1
+Chronic Obstructive Pulmonary Disease (Copd),Ear Wax Impaction,1
+Irritable Bowel Syndrome,Neurosis,1
+Eating Disorder,Personality Disorder,1
+Eating Disorder,Neurosis,1
+Eating Disorder,Irritable Bowel Syndrome,1
+Drug Abuse (Opioids),Irritable Bowel Syndrome,1
+Depression,Irritable Bowel Syndrome,1
+Fracture Of The Leg,Spondylosis,1
+Fracture Of The Leg,Sciatica,1
+Fracture Of The Leg,Neuralgia,1
+Bursitis,Spondylolisthesis,1
+Bursitis,Sciatica,1
+Bursitis,Neuralgia,1
+Pain After An Operation,Spinal Stenosis,1
+Osteoarthritis,Sprain Or Strain,1
+Ganglion Cyst,Sprain Or Strain,1
+Complex Regional Pain Syndrome,Ganglion Cyst,1
+Mononeuritis,Thrombophlebitis,1
+Diabetic Peripheral Neuropathy,Thrombophlebitis,1
+Diabetic Peripheral Neuropathy,Tendinitis,1
+Diabetic Peripheral Neuropathy,Mononeuritis,1
+Arthritis Of The Hip,Peripheral Nerve Disorder,1
+Pain After An Operation,Spondylosis,1
+Degenerative Disc Disease,Pain After An Operation,1
+Sickle Cell Crisis,Sprain Or Strain,1
+Sickle Cell Crisis,Spinal Stenosis,1
+Peripheral Nerve Disorder,Spondylitis,1
+Neuralgia,Thrombophlebitis,1
+Complex Regional Pain Syndrome,Thrombophlebitis,1
+Angina,Injury To The Arm,1
+Irritable Bowel Syndrome,Schizophrenia,1
+Irritable Bowel Syndrome,Psychotic Disorder,1
+Irritable Bowel Syndrome,Personality Disorder,1
+Muscle Spasm,Peripheral Nerve Disorder,1
+Muscle Spasm,Osteoarthritis,1
+Herniated Disk,Pain After An Operation,1
+Herniated Disk,Osteoarthritis,1
+Complex Regional Pain Syndrome,Osteoarthritis,1
+Chronic Back Pain,Peripheral Nerve Disorder,1
+Mononeuritis,Spinal Stenosis,1
+Adjustment Reaction,Obsessive Compulsive Disorder (Ocd),1
+Adjustment Reaction,Alcohol Abuse,1
+Marijuana Abuse,Obsessive Compulsive Disorder (Ocd),1
+Dysthymic Disorder,Neurosis,1
+Acute Stress Reaction,Dysthymic Disorder,1
+Ileus,Liver Disease,1
+Injury To The Leg,Pyogenic Skin Infection,1
+Tendinitis,Thrombophlebitis,1
+Peripheral Nerve Disorder,Thrombophlebitis,1
+Anxiety,Neurosis,1
+Dysthymic Disorder,Obsessive Compulsive Disorder (Ocd),1
+Chalazion,Conjunctivitis,1
+Fracture Of The Facial Bones,Myopia,1
+Fracture Of The Facial Bones,Iridocyclitis,1
+Corneal Abrasion,Fracture Of The Facial Bones,1
+Postpartum Depression,Spontaneous Abortion,1
+Postpartum Depression,Problem During Pregnancy,1
+Carpal Tunnel Syndrome,Spinal Stenosis,1
+Acute Pancreatitis,Irritable Bowel Syndrome,1
+Acute Stress Reaction,Obsessive Compulsive Disorder (Ocd),1
+Acute Stress Reaction,Bipolar Disorder,1
+Pain After An Operation,Peripheral Nerve Disorder,1
+Osteoarthritis,Spondylitis,1
+Osteoarthritis,Peripheral Nerve Disorder,1
+Osteoarthritis,Pain After An Operation,1
+Arthritis Of The Hip,Thrombophlebitis,1
+Vaginal Yeast Infection,Vulvodynia,1
+Bladder Disorder,Vulvodynia,1
+Anxiety,Personality Disorder,1
+Eating Disorder,Marijuana Abuse,1
+Mononeuritis,Neuralgia,1
+Mononeuritis,Muscle Spasm,1
+Complex Regional Pain Syndrome,Tendinitis,1
+Peripheral Nerve Disorder,Sickle Cell Crisis,1
+Mononeuritis,Sickle Cell Crisis,1
+Sickle Cell Crisis,Thrombophlebitis,1
+Sciatica,Thrombophlebitis,1
+Sciatica,Sickle Cell Crisis,1
+Injury To The Leg,Thrombophlebitis,1
+Injury To The Leg,Sickle Cell Crisis,1
+Injury To The Leg,Sciatica,1
+Acute Stress Reaction,Marijuana Abuse,1
+Contact Dermatitis,Drug Reaction,1
+Drug Reaction,Envenomation From Spider Or Animal Bite,1
+Drug Reaction,Eczema,1
+Developmental Disability,Drug Abuse (Opioids),1
+Herniated Disk,Thrombophlebitis,1
+Brachial Neuritis,Chronic Pain Disorder,1
+Arthritis Of The Hip,Sprain Or Strain,1
+Herniated Disk,Injury To The Leg,1
+Degenerative Disc Disease,Thrombophlebitis,1
+Degenerative Disc Disease,Injury To The Leg,1
+Chronic Pain Disorder,Thrombophlebitis,1
+Chronic Pain Disorder,Injury To The Leg,1
+Chronic Pain Disorder,Degenerative Disc Disease,1
+Chronic Back Pain,Thrombophlebitis,1
+Chronic Back Pain,Injury To The Leg,1
+Chronic Constipation,Urge Incontinence,1
+Erectile Dysfunction,Urethritis,1
+Bladder Disorder,Erectile Dysfunction,1
+Arthritis Of The Hip,Injury To The Leg,1
+Arthritis Of The Hip,Herniated Disk,1
+Bursitis,Injury To The Leg,1
+Bursitis,Gout,1
+Allergy,Conjunctivitis Due To Allergy,1
+Allergy,Seasonal Allergies (Hay Fever),1
+Benign Paroxysmal Positional Vertical (Bppv),Heart Attack,1
+Developmental Disability,Obsessive Compulsive Disorder (Ocd),1
+Fibromyalgia,Pyelonephritis,1
+Complex Regional Pain Syndrome,Pyelonephritis,1
+Marijuana Abuse,Smoking Or Tobacco Addiction,1
+Drug Abuse (Opioids),Smoking Or Tobacco Addiction,1
+Anxiety,Marijuana Abuse,1
+Intestinal Obstruction,Urethritis,1
+Epididymitis,Urethritis,1
+Epididymitis,Temporary Or Benign Blood In Urine,1
+Epididymitis,Prostatitis,1
+Bladder Disorder,Epididymitis,1
+Brachial Neuritis,Spondylitis,1
+Brachial Neuritis,Pyelonephritis,1
+Adjustment Reaction,Developmental Disability,1
+Alcohol Abuse,Autism,1
+Sickle Cell Crisis,Spondylolisthesis,1
+Chronic Constipation,Temporary Or Benign Blood In Urine,1
+Chronic Constipation,Kidney Stone,1
+Kidney Stone,Urge Incontinence,1
+Chronic Constipation,Prostatitis,1
+Bladder Disorder,Chronic Constipation,1
+Erectile Dysfunction,Temporary Or Benign Blood In Urine,1
+Cholecystitis,Hemorrhoids,1
+Pyelonephritis,Spondylolisthesis,1
+Injury To The Trunk,Spondylosis,1
+Kidney Stone,Spondylitis,1
+Arthritis Of The Hip,Tendinitis,1
+Ankylosing Spondylitis,Herniated Disk,1
+Ankylosing Spondylitis,Fibromyalgia,1
+Chronic Back Pain,Gallstone,1
+Appendicitis,Vaginal Cyst,1
+Appendicitis,Threatened Pregnancy,1
+Appendicitis,Spontaneous Abortion,1
+Appendicitis,Rectal Disorder,1
+Appendicitis,Idiopathic Irregular Menstrual Cycle,1
+Appendicitis,Hemorrhoids,1
+Chronic Constipation,Urinary Tract Infection,1
+Intestinal Obstruction,Urge Incontinence,1
+Diverticulosis,Problem During Pregnancy,1
+Diverticulosis,Idiopathic Painful Menstruation,1
+Diverticulosis,Idiopathic Irregular Menstrual Cycle,1
+Chronic Constipation,Vaginal Cyst,1
+Chronic Constipation,Threatened Pregnancy,1
+Chronic Constipation,Spontaneous Abortion,1
+Chronic Constipation,Idiopathic Irregular Menstrual Cycle,1
+Cholecystitis,Vaginal Cyst,1
+Cholecystitis,Threatened Pregnancy,1
+Cholecystitis,Spontaneous Abortion,1
+Cholecystitis,Rectal Disorder,1
+Cholecystitis,Problem During Pregnancy,1
+Cholecystitis,Idiopathic Painful Menstruation,1
+Bell Palsy,Hypoglycemia,1
+Hypoglycemia,Parkinson Disease,1
+Cholecystitis,Idiopathic Irregular Menstrual Cycle,1
+Idiopathic Painful Menstruation,Pyelonephritis,1
+Idiopathic Irregular Menstrual Cycle,Rectal Disorder,1
+Idiopathic Irregular Menstrual Cycle,Pyelonephritis,1
+Hemorrhoids,Vulvodynia,1
+Hemorrhoids,Vaginal Cyst,1
+Hemorrhoids,Threatened Pregnancy,1
+Hemorrhoids,Spontaneous Abortion,1
+Hemorrhoids,Pyelonephritis,1
+Hemorrhoids,Problem During Pregnancy,1
+Hemorrhoids,Idiopathic Painful Menstruation,1
+Hemorrhoids,Idiopathic Irregular Menstrual Cycle,1
+Diverticulosis,Vulvodynia,1
+Diverticulosis,Vaginal Cyst,1
+Diverticulosis,Threatened Pregnancy,1
+Diverticulosis,Spontaneous Abortion,1
+Diverticulosis,Pyelonephritis,1
+Pyelonephritis,Rectal Disorder,1
+Problem During Pregnancy,Rectal Disorder,1
+Cholecystitis,Chronic Back Pain,1
+Fracture Of The Rib,Spondylitis,1
+Gallstone,Urinary Tract Obstruction,1
+Gallstone,Kidney Stone,1
+Fracture Of The Rib,Urinary Tract Obstruction,1
+Fracture Of The Rib,Kidney Stone,1
+Fracture Of The Rib,Gallstone,1
+Cholecystitis,Urinary Tract Obstruction,1
+Cholecystitis,Kidney Stone,1
+Cholecystitis,Fracture Of The Rib,1
+Chronic Pain Disorder,Injury To The Shoulder,1
+Injury To The Trunk,Pleural Effusion,1
+Chronic Pain Disorder,Osteoarthritis,1
+Idiopathic Painful Menstruation,Rectal Disorder,1
+Bursitis,Spinal Stenosis,1
+Bursitis,Degenerative Disc Disease,1
+Injury To The Face,Injury To The Trunk,1
+Hyperemesis Gravidarum,Pain After An Operation,1
+Neuralgia,Transient Ischemic Attack,1
+Multiple Sclerosis,Neuralgia,1
+Intracerebral Hemorrhage,Multiple Sclerosis,1
+Bell Palsy,Stroke,1
+Deviated Nasal Septum,Tooth Disorder,1
+Pleural Effusion,Vulvodynia,1
+Pleural Effusion,Pyelonephritis,1
+Rectal Disorder,Vaginal Cyst,1
+Rectal Disorder,Threatened Pregnancy,1
+Pyelonephritis,Vaginal Cyst,1
+Pyelonephritis,Threatened Pregnancy,1
+Pyelonephritis,Spontaneous Abortion,1
+Chronic Pain Disorder,Noninfectious Gastroenteritis,1
+Chronic Pain Disorder,Ileus,1
+Chronic Pain Disorder,Gastritis,1
+Indigestion,Rectal Disorder,1
+Ileus,White Blood Cell Disease,1
+Choledocholithiasis,Sepsis,1
+Idiopathic Excessive Menstruation,Vulvodynia,1
+Idiopathic Excessive Menstruation,Problem During Pregnancy,1
+Bell Palsy,Parkinson Disease,1
+Hemiplegia,Parkinson Disease,1
+Ingrown Toe Nail,Stye,1
+Allergy,Stye,1
+Allergy,Ingrown Toe Nail,1
+Intestinal Obstruction,Vulvodynia,1
+Indigestion,Vulvodynia,1
+Indigestion,Pelvic Inflammatory Disease,1
+Hiatal Hernia,Liver Disease,1
+Gallstone,Hemorrhoids,1
+Hemorrhoids,Hiatal Hernia,1
+Noninfectious Gastroenteritis,Problem During Pregnancy,1
+Strep Throat,Tooth Disorder,1
+Labyrinthitis,Tooth Disorder,1
+Hemorrhoids,Iron Deficiency Anemia,1
+Diverticulosis,Iron Deficiency Anemia,1
+Labyrinthitis,Strep Throat,1
+Injury To The Face,Tooth Disorder,1
+Injury To The Face,Strep Throat,1
+Common Cold,Tooth Disorder,1
+Common Cold,Injury To The Face,1
+Concussion,Spinal Stenosis,1
+Concussion,Neuralgia,1
+Gastritis,Problem During Pregnancy,1
+Idiopathic Painful Menstruation,Ileus,1
+Cystitis,Irritable Bowel Syndrome,1
+Cystitis,Ileus,1
+Cystitis,Idiopathic Painful Menstruation,1
+Chronic Constipation,Vaginitis,1
+Appendicitis,Vaginitis,1
+Appendicitis,Cystitis,1
+Abdominal Hernia,Vaginitis,1
+Abdominal Hernia,Problem During Pregnancy,1
+Abdominal Hernia,Ileus,1
+Abdominal Hernia,Idiopathic Painful Menstruation,1
+Abdominal Hernia,Cystitis,1
+Abdominal Hernia,Chronic Constipation,1
+Abdominal Hernia,Appendicitis,1
+Chronic Pain Disorder,Kidney Stone,1
+Idiopathic Excessive Menstruation,Ovarian Cyst,1
+Cystitis,Spontaneous Abortion,1
+Ileus,Vulvodynia,1
+Ileus,Pelvic Inflammatory Disease,1
+Hemorrhoids,Liver Disease,1
+Liver Disease,Rectal Disorder,1
+Concussion,Muscle Spasm,1
+Brachial Neuritis,Concussion,1
+Injury To The Trunk,Pain After An Operation,1
+Fracture Of The Facial Bones,Injury To The Face,1
+Mononeuritis,Rheumatoid Arthritis,1
+Gout,Mononeuritis,1
+Pelvic Inflammatory Disease,Prostatitis,1
+Problem During Pregnancy,Vaginitis,1
+Irritable Bowel Syndrome,Vaginitis,1
+Ileus,Vaginitis,1
+Idiopathic Painful Menstruation,Irritable Bowel Syndrome,1
+Diabetic Ketoacidosis,Intestinal Obstruction,1
+Diabetic Ketoacidosis,Idiopathic Absence Of Menstruation,1
+Diabetic Ketoacidosis,Hyperemesis Gravidarum,1
+Pyogenic Skin Infection,Tendinitis,1
+Paronychia,Tendinitis,1
+Mononeuritis,Pyogenic Skin Infection,1
+Mononeuritis,Paronychia,1
+Carpal Tunnel Syndrome,Sprain Or Strain,1
+Injury To The Arm,Mononeuritis,1
+Brachial Neuritis,Injury To The Arm,1
+Chronic Constipation,Liver Disease,1
+Chronic Constipation,Hyperemesis Gravidarum,1
+Chronic Constipation,Diabetic Ketoacidosis,1
+Appendicitis,Pelvic Inflammatory Disease,1
+Appendicitis,Idiopathic Absence Of Menstruation,1
+Abdominal Hernia,Diverticulitis,1
+Drug Reaction,Impetigo,1
+Drug Reaction,Fungal Infection Of The Skin,1
+Dermatitis Due To Sun Exposure,Impetigo,1
+Dermatitis Due To Sun Exposure,Drug Reaction,1
+Balanitis,Seborrheic Dermatitis,1
+Balanitis,Onychomycosis,1
+Balanitis,Molluscum Contagiosum,1
+Balanitis,Fungal Infection Of The Skin,1
+Balanitis,Drug Reaction,1
+Diverticulitis,Intestinal Obstruction,1
+Diverticulitis,Idiopathic Absence Of Menstruation,1
+Diabetic Ketoacidosis,White Blood Cell Disease,1
+Diabetic Ketoacidosis,Problem During Pregnancy,1
+Diabetic Ketoacidosis,Pelvic Inflammatory Disease,1
+Diabetic Ketoacidosis,Liver Disease,1
+Diabetic Ketoacidosis,Irritable Bowel Syndrome,1
+Hyperemesis Gravidarum,Pyelonephritis,1
+Hyperemesis Gravidarum,Pelvic Inflammatory Disease,1
+Acute Respiratory Distress Syndrome (Ards),Heart Failure,1
+Acute Respiratory Distress Syndrome (Ards),Gastroesophageal Reflux Disease (Gerd),1
+Pelvic Organ Prolapse,Yeast Infection,1
+Benign Prostatic Hyperplasia (Bph),Prostatitis,1
+Benign Prostatic Hyperplasia (Bph),Cystitis,1
+Food Allergy,Nose Disorder,1
+Food Allergy,Laryngitis,1
+Food Allergy,Interstitial Lung Disease,1
+Food Allergy,Heart Failure,1
+Hyperemesis Gravidarum,Idiopathic Absence Of Menstruation,1
+Impetigo,Onychomycosis,1
+Drug Reaction,Seborrheic Dermatitis,1
+Drug Reaction,Onychomycosis,1
+Drug Reaction,Molluscum Contagiosum,1
+Intestinal Obstruction,Pyelonephritis,1
+Intestinal Obstruction,Problem During Pregnancy,1
+Intestinal Obstruction,Liver Disease,1
+Infectious Gastroenteritis,Pyelonephritis,1
+Food Allergy,Gastroesophageal Reflux Disease (Gerd),1
+Chronic Obstructive Pulmonary Disease (Copd),Food Allergy,1
+Asthma,Gastroesophageal Reflux Disease (Gerd),1
+Gout,Pyogenic Skin Infection,1
+Ingrown Toe Nail,Injury To The Leg,1
+Infectious Gastroenteritis,Problem During Pregnancy,1
+Infectious Gastroenteritis,Pelvic Inflammatory Disease,1
+Infectious Gastroenteritis,Irritable Bowel Syndrome,1
+Idiopathic Absence Of Menstruation,Problem During Pregnancy,1
+Idiopathic Absence Of Menstruation,Liver Disease,1
+Idiopathic Absence Of Menstruation,Intestinal Obstruction,1
+Idiopathic Absence Of Menstruation,Infectious Gastroenteritis,1
+Hiatal Hernia,Idiopathic Absence Of Menstruation,1
+Diverticulosis,Idiopathic Absence Of Menstruation,1
+Choledocholithiasis,Infectious Gastroenteritis,1
+Choledocholithiasis,White Blood Cell Disease,1
+Esophagitis,Irritable Bowel Syndrome,1
+Indigestion,Irritable Bowel Syndrome,1
+Hiatal Hernia,Irritable Bowel Syndrome,1
+Hiatal Hernia,Intestinal Obstruction,1
+Hiatal Hernia,Indigestion,1
+Problem During Pregnancy,White Blood Cell Disease,1
+Pelvic Inflammatory Disease,White Blood Cell Disease,1
+Liver Disease,White Blood Cell Disease,1
+Liver Disease,Problem During Pregnancy,1
+Liver Disease,Pelvic Inflammatory Disease,1
+Irritable Bowel Syndrome,White Blood Cell Disease,1
+Intestinal Obstruction,White Blood Cell Disease,1
+Idiopathic Absence Of Menstruation,Vulvodynia,1
+Idiopathic Absence Of Menstruation,Pain After An Operation,1
+Idiopathic Absence Of Menstruation,Ovarian Cyst,1
+Heart Failure,Teething Syndrome,1
+Heart Failure,Nose Disorder,1
+Heart Failure,Laryngitis,1
+Gastroesophageal Reflux Disease (Gerd),Teething Syndrome,1
+Gastroesophageal Reflux Disease (Gerd),Nose Disorder,1
+Gastroesophageal Reflux Disease (Gerd),Interstitial Lung Disease,1
+Food Allergy,Teething Syndrome,1
+Food Allergy,Pulmonary Congestion,1
+Callus,Gout,1
+Diabetic Peripheral Neuropathy,Pyogenic Skin Infection,1
+Impetigo,Oral Thrush (Yeast Infection),1
+Diaper Rash,Impetigo,1
+Hiatal Hernia,White Blood Cell Disease,1
+Diverticulitis,Kidney Stone,1
+Abdominal Hernia,Hiatal Hernia,1
+Uterine Fibroids,Vulvodynia,1
+Problem During Pregnancy,Uterine Fibroids,1
+Cystitis,Vulvodynia,1
+Pyelonephritis,Vaginitis,1
+Benign Vaginal Discharge (Leukorrhea),Prostatitis,1
+Pyelonephritis,Vaginal Yeast Infection,1
+Benign Vaginal Discharge (Leukorrhea),Spontaneous Abortion,1
+Hyperemesis Gravidarum,Vulvodynia,1
+Hyperemesis Gravidarum,Vaginitis,1
+Benign Vaginal Discharge (Leukorrhea),Hyperemesis Gravidarum,1
+Hyponatremia,Liver Disease,1
+Pain After An Operation,Vulvodynia,1
+Ovarian Cyst,Pain After An Operation,1
+Irritable Bowel Syndrome,Pain After An Operation,1
+Allergy,Seborrheic Dermatitis,1
+Allergy,Balanitis,1
+Actinic Keratosis,Drug Reaction,1
+Actinic Keratosis,Balanitis,1
+Actinic Keratosis,Allergy,1
+Acne,Impetigo,1
+Acne,Drug Reaction,1
+Acne,Balanitis,1
+Acne,Allergy,1
+Abdominal Hernia,Cholecystitis,1
+Urinary Tract Obstruction,Vulvodynia,1
+Liver Disease,Vulvodynia,1
+Liver Disease,Urinary Tract Obstruction,1
+Kidney Stone,Vulvodynia,1
+Kidney Stone,Liver Disease,1
+Diverticulitis,Urinary Tract Obstruction,1
+Idiopathic Painful Menstruation,Yeast Infection,1
+Idiopathic Absence Of Menstruation,Yeast Infection,1
+Idiopathic Absence Of Menstruation,Vaginitis,1
+Idiopathic Absence Of Menstruation,Vaginal Yeast Infection,1
+Benign Vaginal Discharge (Leukorrhea),Threatened Pregnancy,1
+Gastrointestinal Hemorrhage,Hypokalemia,1
+Hypokalemia,Hypovolemia,1
+Heart Attack,Hypoglycemia,1
+Bell Palsy,Tooth Disorder,1
+Injury To The Face,Oral Mucosal Lesion,1
+Dental Caries,Otitis Externa (Swimmer'S Ear),1
+Brachial Neuritis,Fracture Of The Arm,1
+Ankylosing Spondylitis,Carpal Tunnel Syndrome,1
+Idiopathic Painful Menstruation,Vaginal Yeast Infection,1
+Abdominal Hernia,Gallstone,1
+Balanitis,Dermatitis Due To Sun Exposure,1
+Acute Pancreatitis,Hypovolemia,1
+Appendicitis,Sepsis,1
+Chronic Constipation,Indigestion,1
+Cholecystitis,Noninfectious Gastroenteritis,1
+Cholecystitis,Infectious Gastroenteritis,1
+Cholecystitis,Ileus,1
+Acute Pancreatitis,Chronic Constipation,1
+Ovarian Cyst,White Blood Cell Disease,1
+Gastrointestinal Hemorrhage,White Blood Cell Disease,1
+Gastrointestinal Hemorrhage,Pyelonephritis,1
+Gastrointestinal Hemorrhage,Ovarian Cyst,1
+Gastritis,Pyelonephritis,1
+Gastritis,Ovarian Cyst,1
+Acute Kidney Injury,Pyelonephritis,1
+Acute Kidney Injury,Ovarian Cyst,1
+Acute Kidney Injury,Gastritis,1
+Gastrointestinal Hemorrhage,Hypoglycemia,1
+Hiatal Hernia,Hyperemesis Gravidarum,1
+Hiatal Hernia,Labyrinthitis,1
+Drug Reaction,Hiatal Hernia,1
+Peripheral Nerve Disorder,Transient Ischemic Attack,1
+Labyrinthitis,Transient Ischemic Attack,1
+Eustachian Tube Dysfunction (Ear Disorder),Seasonal Allergies (Hay Fever),1
+Eustachian Tube Dysfunction (Ear Disorder),Otitis Media,1
+Heart Block,Iron Deficiency Anemia,1
+Intracerebral Hemorrhage,Parkinson Disease,1
+Multiple Sclerosis,Sinus Bradycardia,1
+Acute Kidney Injury,Multiple Sclerosis,1
+Hypovolemia,Intracerebral Hemorrhage,1
+Acute Kidney Injury,Intracerebral Hemorrhage,1
+Hyperemesis Gravidarum,Labyrinthitis,1
+Acute Pancreatitis,White Blood Cell Disease,1
+Diabetic Ketoacidosis,Hypovolemia,1
+Diabetic Ketoacidosis,Ileus,1
+Acute Pancreatitis,Pelvic Inflammatory Disease,1
+Pain After An Operation,White Blood Cell Disease,1
+Diverticulosis,Pain After An Operation,1
+Acute Kidney Injury,Pain After An Operation,1
+Acute Kidney Injury,Diverticulosis,1
+Hypokalemia,Noninfectious Gastroenteritis,1
+Onychomycosis,Paronychia,1
+Diabetic Ketoacidosis,Kidney Stone,1
+Hypovolemia,White Blood Cell Disease,1
+Gastritis,Hypovolemia,1
+Diverticulosis,Hypovolemia,1
+Benign Paroxysmal Positional Vertical (Bppv),Labyrinthitis,1
+Alcohol Withdrawal,Benign Paroxysmal Positional Vertical (Bppv),1
+Acute Otitis Media,Flu,1
+Heart Block,Pleural Effusion,1
+Heart Attack,Pleural Effusion,1
+Heart Attack,Ischemic Heart Disease,1
+Aortic Valve Disease,Pleural Effusion,1
+Labyrinthitis,Peripheral Nerve Disorder,1
+Esophagitis,Laryngitis,1
+Acute Bronchitis,Pulmonary Hypertension,1
+Herpangina,Teething Syndrome,1
+Hyperemesis Gravidarum,Multiple Sclerosis,1
+Concussion,Hyperemesis Gravidarum,1
+Concussion,Drug Reaction,1
+Benign Paroxysmal Positional Vertical (Bppv),Concussion,1
+Choledocholithiasis,Gastroduodenal Ulcer,1
+Choledocholithiasis,Diverticulitis,1
+Gallstone,White Blood Cell Disease,1
+Hypovolemia,Infectious Gastroenteritis,1
+Conjunctivitis Due To Allergy,Myopia,1
+Hyperkalemia,Hypovolemia,1
+Hypoglycemia,Hypovolemia,1
+Hypovolemia,Sinus Bradycardia,1
+Hypovolemia,Paroxysmal Ventricular Tachycardia,1
+Heart Block,Hypovolemia,1
+Labyrinthitis,Sensorineural Hearing Loss,1
+Eustachian Tube Dysfunction (Ear Disorder),Labyrinthitis,1
+Concussion,Stroke,1
+Gastrointestinal Hemorrhage,Iron Deficiency Anemia,1
+Chalazion,Macular Degeneration,1
+Hemangioma,Seborrheic Dermatitis,1
+Sebaceous Cyst,Seborrheic Dermatitis,1
+Seborrheic Dermatitis,Viral Warts,1
+Acute Pancreatitis,Alcohol Withdrawal,1
+Ischemic Heart Disease,Pleural Effusion,1
+Breast Infection (Mastitis),Sebaceous Cyst,1
+Breast Infection (Mastitis),Rosacea,1
+Esophagitis,Pulmonary Embolism,1
+Chronic Sinusitis,Teething Syndrome,1
+Conjunctivitis Due To Virus,Diabetic Retinopathy,1
+Conjunctivitis,Otitis Externa (Swimmer'S Ear),1
+Chronic Otitis Media,Pneumonia,1
+Chronic Otitis Media,Oral Thrush (Yeast Infection),1
+Heart Failure,Sinus Bradycardia,1
+Esophagitis,Heart Attack,1
+Acute Stress Reaction,Indigestion,1
+Cholecystitis,Injury To The Trunk,1
+Injury To The Trunk,Sickle Cell Crisis,1
+Hyponatremia,Injury To The Trunk,1
+Chronic Glaucoma,Myopia,1
+Conjunctivitis Due To Virus,Iridocyclitis,1
+Pulmonary Embolism,Smoking Or Tobacco Addiction,1
+Pneumonia,Pulmonary Hypertension,1
+Pleural Effusion,Pulmonary Hypertension,1
+Chronic Otitis Media,Lymphadenitis,1
+Chronic Otitis Media,Flu,1
+Chronic Otitis Media,Conjunctivitis Due To Virus,1
+Chronic Otitis Media,Conjunctivitis,1
+Flu,Oral Thrush (Yeast Infection),1
+Conjunctivitis Due To Virus,Teething Syndrome,1
+Conjunctivitis Due To Virus,Strep Throat,1
+Conjunctivitis Due To Virus,Otitis Externa (Swimmer'S Ear),1
+Acute Bronchospasm,Pleural Effusion,1
+Breast Infection (Mastitis),Skin Polyp,1
+Breast Infection (Mastitis),Skin Pigmentation Disorder,1
+Breast Infection (Mastitis),Skin Disorder,1
+Breast Infection (Mastitis),Skin Cancer,1
+Conjunctivitis Due To Virus,Lymphadenitis,1
+Conjunctivitis Due To Virus,Laryngitis,1
+Conjunctivitis Due To Virus,Flu,1
+Conjunctivitis,Teething Syndrome,1
+Conjunctivitis,Strep Throat,1
+Lymphadenitis,Oral Thrush (Yeast Infection),1
+Laryngitis,Otitis Externa (Swimmer'S Ear),1
+Laryngitis,Oral Thrush (Yeast Infection),1
+Atrophic Skin Condition,Breast Infection (Mastitis),1
+Hemangioma,Molluscum Contagiosum,1
+Allergy,Lymphedema,1
+Acute Stress Reaction,Ischemic Heart Disease,1
+Hiatal Hernia,Paroxysmal Ventricular Tachycardia,1
+Hiatal Hernia,Ischemic Heart Disease,1
+Asthma,Ischemic Heart Disease,1
+Pulmonary Hypertension,Smoking Or Tobacco Addiction,1
+Gallstone,Gastroesophageal Reflux Disease (Gerd),1
+Acute Pancreatitis,Gastroesophageal Reflux Disease (Gerd),1
+Acute Pancreatitis,Pleural Effusion,1
+Pleural Effusion,Sickle Cell Crisis,1
+Choledocholithiasis,Sickle Cell Crisis,1
+Choledocholithiasis,Pleural Effusion,1
+Cholecystitis,Choledocholithiasis,1
+Heart Attack,Indigestion,1
+Pulmonary Embolism,Sickle Cell Crisis,1
+Pain After An Operation,Pulmonary Embolism,1
+Acute Stress Reaction,Hypertensive Heart Disease,1
+Fibromyalgia,Fracture Of The Rib,1
+Acute Bronchitis,Gastritis,1
+Acute Stress Reaction,Gastritis,1
+Acute Stress Reaction,Mitral Valve Disease,1
+Conjunctivitis Due To Virus,Oral Thrush (Yeast Infection),1
+Choledocholithiasis,Indigestion,1
+Diabetic Ketoacidosis,Gastroduodenal Ulcer,1
+Acute Kidney Injury,Gastroduodenal Ulcer,1
+Hypokalemia,Sickle Cell Crisis,1
+Flu,Teething Syndrome,1
+Pneumonia,White Blood Cell Disease,1
+Acute Respiratory Distress Syndrome (Ards),White Blood Cell Disease,1
+Acute Respiratory Distress Syndrome (Ards),Strep Throat,1
+Pneumonia,Teething Syndrome,1
+Oral Thrush (Yeast Infection),Teething Syndrome,1
+Oral Thrush (Yeast Infection),Otitis Externa (Swimmer'S Ear),1
+Lymphadenitis,Teething Syndrome,1
+Gastroesophageal Reflux Disease (Gerd),Indigestion,1
+Cholecystitis,Hyponatremia,1
+Choledocholithiasis,Hiatal Hernia,1
+Gastroesophageal Reflux Disease (Gerd),Sickle Cell Crisis,1
+Hyperkalemia,Pulmonary Embolism,1
+Heart Block,Pulmonary Embolism,1
+Heart Block,Hyponatremia,1
+Heart Block,Hyperkalemia,1
+Diabetic Ketoacidosis,Sinus Bradycardia,1
+Diabetic Ketoacidosis,Pulmonary Embolism,1
+Diabetic Ketoacidosis,Heart Block,1
+Diabetic Ketoacidosis,Pneumonia,1
+Acute Pancreatitis,Choledocholithiasis,1
+Indigestion,Pain After An Operation,1
+Hyponatremia,Indigestion,1
+Gastroduodenal Ulcer,Hyponatremia,1
+Gallstone,Hyponatremia,1
+Hypokalemia,Pain After An Operation,1
+Choledocholithiasis,Pneumonia,1
+Acute Kidney Injury,Cholecystitis,1
+Heart Attack,Sepsis,1
+Heart Attack,Interstitial Lung Disease,1
+Angina,Sepsis,1
+Angina,Interstitial Lung Disease,1
+Dry Eye Of Unknown Cause,Eye Alignment Disorder,1
+Corneal Disorder,Eye Alignment Disorder,1
+Cataract,Eye Alignment Disorder,1
+Acute Bronchiolitis,Ear Drum Damage,1
+Impetigo,Oral Mucosal Lesion,1
+Herpangina,Oral Mucosal Lesion,1
+Food Allergy,Oral Mucosal Lesion,1
+Balanitis,Viral Exanthem,1
+Allergy,Conjunctivitis,1
+Diabetic Ketoacidosis,Heart Failure,1
+Pulmonary Embolism,Sinus Bradycardia,1
+Hyponatremia,Pulmonary Embolism,1
+Heart Attack,Hypertensive Heart Disease,1
+Chronic Obstructive Pulmonary Disease (Copd),Ear Drum Damage,1
+Chronic Obstructive Pulmonary Disease (Copd),Diaper Rash,1
+Chronic Obstructive Pulmonary Disease (Copd),Chronic Otitis Media,1
+Asthma,Strep Throat,1
+Asthma,Seasonal Allergies (Hay Fever),1
+Asthma,Ear Drum Damage,1
+Asthma,Diaper Rash,1
+Asthma,Chronic Otitis Media,1
+Acute Bronchiolitis,Seasonal Allergies (Hay Fever),1
+Acute Bronchiolitis,Laryngitis,1
+Asthma,Panic Disorder,1
+Asthma,Hypertensive Heart Disease,1
+Angina,Panic Disorder,1
+Interstitial Lung Disease,Sepsis,1
+Interstitial Lung Disease,Pulmonary Embolism,1
+Injury To The Face,Otitis Media,1
+Ear Wax Impaction,Injury To The Face,1
+Ear Drum Damage,Injury To The Face,1
+Acute Otitis Media,Injury To The Face,1
+Deviated Nasal Septum,Obstructive Sleep Apnea (Osa),1
+Diaper Rash,Diverticulitis,1
+Diaper Rash,Nose Disorder,1
+Diaper Rash,Laryngitis,1
+Interstitial Lung Disease,Smoking Or Tobacco Addiction,1
+Croup,Smoking Or Tobacco Addiction,1
+Acute Bronchiolitis,Smoking Or Tobacco Addiction,1
+Ischemic Heart Disease,Panic Disorder,1
+Ischemic Heart Disease,Pulmonary Embolism,1
+Panic Disorder,Pulmonary Embolism,1
+Heart Failure,Panic Disorder,1
+Heart Attack,Panic Disorder,1
+Hyperkalemia,Sepsis,1
+Mitral Valve Disease,Pulmonary Hypertension,1
+Panic Disorder,Paroxysmal Ventricular Tachycardia,1
+Mitral Valve Disease,Panic Disorder,1
+Angina,Ischemic Heart Disease,1
+Obstructive Sleep Apnea (Osa),Sepsis,1
+Obstructive Sleep Apnea (Osa),Pleural Effusion,1
+Acute Bronchiolitis,Pleural Effusion,1
+Acute Bronchiolitis,Obstructive Sleep Apnea (Osa),1
+Itching Of Unknown Cause,Rosacea,1
+Itching Of Unknown Cause,Skin Disorder,1
+Insect Bite,Skin Disorder,1
+Impetigo,Itching Of Unknown Cause,1
+Envenomation From Spider Or Animal Bite,Skin Pigmentation Disorder,1
+Envenomation From Spider Or Animal Bite,Skin Disorder,1
+Pulmonary Congestion,Smoking Or Tobacco Addiction,1
+Angina,Pulmonary Hypertension,1
+Angina,Aortic Valve Disease,1
+Heart Attack,Liver Disease,1
+Obstructive Sleep Apnea (Osa),Panic Disorder,1
+Diaper Rash,Ear Drum Damage,1
+Croup,Teething Syndrome,1
+Croup,Ear Drum Damage,1
+Chronic Otitis Media,Pulmonary Congestion,1
+Chronic Otitis Media,Diaper Rash,1
+Chronic Obstructive Pulmonary Disease (Copd),Seasonal Allergies (Hay Fever),1
+Appendicitis,Teething Syndrome,1
+Bipolar Disorder,Oppositional Disorder,1
+Drug Abuse,Hypoglycemia,1
+Alcohol Withdrawal,Diabetic Ketoacidosis,1
+Drug Abuse (Opioids),Oppositional Disorder,1
+Anxiety,Obstructive Sleep Apnea (Osa),1
+Acute Bronchospasm,Anxiety,1
+Acute Bronchitis,Sinus Bradycardia,1
+Acute Bronchitis,Paroxysmal Ventricular Tachycardia,1
+Acute Bronchitis,Mitral Valve Disease,1
+Acute Bronchitis,Ischemic Heart Disease,1
+Acute Bronchitis,Hypertensive Heart Disease,1
+Acute Bronchitis,Hyperkalemia,1
+Acute Bronchitis,Fracture Of The Rib,1
+Acute Bronchitis,Aortic Valve Disease,1
+Acute Bronchitis,Anxiety,1
+Acute Bronchitis,Acute Kidney Injury,1
+Hyponatremia,Sepsis,1
+Acute Kidney Injury,Sepsis,1
+Acute Kidney Injury,Liver Disease,1
+Liver Disease,Sepsis,1
+Anxiety,Heart Block,1
+Acute Kidney Injury,Paroxysmal Ventricular Tachycardia,1
+Acute Kidney Injury,Mitral Valve Disease,1
+Acute Kidney Injury,Ischemic Heart Disease,1
+Acute Kidney Injury,Hypertensive Heart Disease,1
+Acute Kidney Injury,Fracture Of The Rib,1
+Acute Kidney Injury,Chronic Obstructive Pulmonary Disease (Copd),1
+Acute Kidney Injury,Aortic Valve Disease,1
+Acute Kidney Injury,Anxiety,1
+Acute Kidney Injury,Acute Respiratory Distress Syndrome (Ards),1
+Acute Bronchospasm,Sinus Bradycardia,1
+Acute Bronchospasm,Paroxysmal Ventricular Tachycardia,1
+Acute Bronchospasm,Mitral Valve Disease,1
+Acute Bronchospasm,Hypertensive Heart Disease,1
+Acute Bronchospasm,Hyperkalemia,1
+Acute Bronchospasm,Fracture Of The Rib,1
+Acute Bronchospasm,Aortic Valve Disease,1
+Anxiety,Hyperkalemia,1
+Anxiety,Fracture Of The Rib,1
+Anxiety,Esophagitis,1
+Anxiety,Chronic Obstructive Pulmonary Disease (Copd),1
+Anxiety,Aortic Valve Disease,1
+Acute Respiratory Distress Syndrome (Ards),Smoking Or Tobacco Addiction,1
+Acute Respiratory Distress Syndrome (Ards),Sinus Bradycardia,1
+Acute Respiratory Distress Syndrome (Ards),Paroxysmal Ventricular Tachycardia,1
+Acute Respiratory Distress Syndrome (Ards),Ischemic Heart Disease,1
+Acute Respiratory Distress Syndrome (Ards),Hypertensive Heart Disease,1
+Acute Respiratory Distress Syndrome (Ards),Hyperkalemia,1
+Acute Respiratory Distress Syndrome (Ards),Fracture Of The Rib,1
+Acute Respiratory Distress Syndrome (Ards),Aortic Valve Disease,1
+Acute Respiratory Distress Syndrome (Ards),Anxiety,1
+Acute Kidney Injury,Smoking Or Tobacco Addiction,1
+Acute Kidney Injury,Pneumonia,1
+Chronic Obstructive Pulmonary Disease (Copd),Mitral Valve Disease,1
+Chronic Obstructive Pulmonary Disease (Copd),Ischemic Heart Disease,1
+Chronic Obstructive Pulmonary Disease (Copd),Hypertensive Heart Disease,1
+Chronic Obstructive Pulmonary Disease (Copd),Hyperkalemia,1
+Chronic Obstructive Pulmonary Disease (Copd),Fracture Of The Rib,1
+Aortic Valve Disease,Smoking Or Tobacco Addiction,1
+Aortic Valve Disease,Pneumonia,1
+Aortic Valve Disease,Hyperkalemia,1
+Aortic Valve Disease,Fracture Of The Rib,1
+Aortic Valve Disease,Esophagitis,1
+Aortic Valve Disease,Chronic Obstructive Pulmonary Disease (Copd),1
+Anxiety,Pneumonia,1
+Anxiety,Paroxysmal Ventricular Tachycardia,1
+Anxiety,Mitral Valve Disease,1
+Anxiety,Ischemic Heart Disease,1
+Anxiety,Hypertensive Heart Disease,1
+Fracture Of The Rib,Pneumonia,1
+Fracture Of The Rib,Paroxysmal Ventricular Tachycardia,1
+Fracture Of The Rib,Mitral Valve Disease,1
+Fracture Of The Rib,Ischemic Heart Disease,1
+Fracture Of The Rib,Hypertensive Heart Disease,1
+Fracture Of The Rib,Hyperkalemia,1
+Esophagitis,Smoking Or Tobacco Addiction,1
+Esophagitis,Sinus Bradycardia,1
+Esophagitis,Paroxysmal Ventricular Tachycardia,1
+Esophagitis,Mitral Valve Disease,1
+Esophagitis,Ischemic Heart Disease,1
+Esophagitis,Hypertensive Heart Disease,1
+Esophagitis,Fracture Of The Rib,1
+Chronic Obstructive Pulmonary Disease (Copd),Smoking Or Tobacco Addiction,1
+Chronic Obstructive Pulmonary Disease (Copd),Sinus Bradycardia,1
+Chronic Obstructive Pulmonary Disease (Copd),Paroxysmal Ventricular Tachycardia,1
+Pneumonia,Sinus Bradycardia,1
+Paroxysmal Ventricular Tachycardia,Smoking Or Tobacco Addiction,1
+Paroxysmal Ventricular Tachycardia,Pneumonia,1
+Mitral Valve Disease,Smoking Or Tobacco Addiction,1
+Mitral Valve Disease,Pneumonia,1
+Ischemic Heart Disease,Smoking Or Tobacco Addiction,1
+Hypertensive Heart Disease,Smoking Or Tobacco Addiction,1
+Hypertensive Heart Disease,Pneumonia,1
+Hypertensive Heart Disease,Paroxysmal Ventricular Tachycardia,1
+Hyperkalemia,Smoking Or Tobacco Addiction,1
+Hyperkalemia,Pneumonia,1
+Hyperkalemia,Mitral Valve Disease,1
+Hyperkalemia,Ischemic Heart Disease,1
+Hyperkalemia,Hypertensive Heart Disease,1
+Fracture Of The Rib,Smoking Or Tobacco Addiction,1
+Fracture Of The Rib,Sinus Bradycardia,1
+Hyponatremia,Pneumonia,1
+Hypokalemia,Pleural Effusion,1
+Ischemic Heart Disease,Pulmonary Hypertension,1
+Hyperkalemia,Hypokalemia,1
+Acute Kidney Injury,Hypokalemia,1
+Chronic Obstructive Pulmonary Disease (Copd),Hypokalemia,1
+Acute Respiratory Distress Syndrome (Ards),Hypokalemia,1
+Acute Bronchitis,Hypokalemia,1
+Heart Attack,Hyponatremia,1
+Aortic Valve Disease,Hyponatremia,1
+Pulmonary Congestion,Pulmonary Hypertension,1
+Esophagitis,Pulmonary Hypertension,1
+Chronic Obstructive Pulmonary Disease (Copd),Pulmonary Hypertension,1
+Acute Bronchospasm,Pulmonary Embolism,1
+Fracture Of The Rib,Hyponatremia,1
+Sinus Bradycardia,Smoking Or Tobacco Addiction,1
+Croup,Hyponatremia,1
+Acute Kidney Injury,Croup,1
+Diabetic Ketoacidosis,Hypoglycemia,1
+Hyperkalemia,Intracerebral Hemorrhage,1
+Panic Disorder,Social Phobia,1
+Autism,Psychotic Disorder,1
+Depression,Oppositional Disorder,1
+Oppositional Disorder,Psychotic Disorder,1
+Drug Abuse,Oppositional Disorder,1
+Developmental Disability,Drug Abuse,1
+Alcohol Abuse,Oppositional Disorder,1
+Delirium,Transient Ischemic Attack,1
+Delirium,Intracerebral Hemorrhage,1
+Acute Bronchospasm,Hyponatremia,1
+Esophagitis,Interstitial Lung Disease,1
+Hyperkalemia,Pulmonary Congestion,1
+Pulmonary Congestion,Strep Throat,1
+Pulmonary Congestion,Seasonal Allergies (Hay Fever),1
+Laryngitis,Seasonal Allergies (Hay Fever),1
+Ear Drum Damage,Strep Throat,1
+Ear Drum Damage,Pulmonary Congestion,1
+Ear Drum Damage,Laryngitis,1
+Diaper Rash,Seasonal Allergies (Hay Fever),1
+Diaper Rash,Pulmonary Congestion,1
+Neurosis,Oppositional Disorder,1
+Contact Dermatitis,Viral Exanthem,1
+Contact Dermatitis,Food Allergy,1
+Hemangioma,Lymphedema,1
+Diabetic Peripheral Neuropathy,Hemangioma,1
+Ganglion Cyst,Onychomycosis,1
+Fungal Infection Of The Skin,Itching Of Unknown Cause,1
+Acute Respiratory Distress Syndrome (Ards),Interstitial Lung Disease,1
+Hyperkalemia,Transient Ischemic Attack,1
+Delirium,Drug Abuse,1
+Alcohol Withdrawal,Drug Abuse,1
+Alcohol Withdrawal,Post-Traumatic Stress Disorder (Ptsd),1
+Alcohol Withdrawal,Eating Disorder,1
+Hypoglycemia,Post-Traumatic Stress Disorder (Ptsd),1
+Hypoglycemia,Panic Disorder,1
+Eczema,Lipoma,1
+Envenomation From Spider Or Animal Bite,Itching Of Unknown Cause,1
+Actinic Keratosis,Itching Of Unknown Cause,1
+Actinic Keratosis,Envenomation From Spider Or Animal Bite,1
+Contact Dermatitis,Lipoma,1
+Onychomycosis,Viral Exanthem,1
+Itching Of Unknown Cause,Viral Exanthem,1
+Food Allergy,Onychomycosis,1
+Food Allergy,Itching Of Unknown Cause,1
+Impetigo,Seborrheic Keratosis,1
+Impetigo,Pyogenic Skin Infection,1
+Impetigo,Lipoma,1
+Fungal Infection Of The Skin,Lipoma,1
+Onychomycosis,Skin Cancer,1
+Fungal Infection Of The Hair,Insect Bite,1
+Skin Polyp,Viral Exanthem,1
+Rosacea,Viral Exanthem,1
+Insect Bite,Rosacea,1
+Envenomation From Spider Or Animal Bite,Viral Exanthem,1
+Envenomation From Spider Or Animal Bite,Skin Polyp,1
+Envenomation From Spider Or Animal Bite,Rosacea,1
+Atrophic Skin Condition,Fungal Infection Of The Skin,1
+Onychomycosis,Viral Warts,1
+Lipoma,Skin Pigmentation Disorder,1
+Conduct Disorder,Neurosis,1
+Callus,Viral Exanthem,1
+Allergy,Callus,1
+Pyogenic Skin Infection,Skin Pigmentation Disorder,1
+Molluscum Contagiosum,Pyogenic Skin Infection,1
+Eczema,Pyogenic Skin Infection,1
+Contact Dermatitis,Pyogenic Skin Infection,1
+Contact Dermatitis,Insect Bite,1
+Actinic Keratosis,Pyogenic Skin Infection,1
+Lipoma,Skin Cancer,1
+Fungal Infection Of The Hair,Lipoma,1
+Pyogenic Skin Infection,Skin Disorder,1
+Pyogenic Skin Infection,Seborrheic Keratosis,1
+Pyogenic Skin Infection,Rosacea,1
+Lipoma,Seborrheic Keratosis,1
+Lipoma,Pyogenic Skin Infection,1
+Lipoma,Psoriasis,1
+Bipolar Disorder,Delirium,1
+Attention Deficit Hyperactivity Disorder (Adhd),Panic Disorder,1
+Insect Bite,Viral Warts,1
+Insect Bite,Sebaceous Cyst,1
+Impetigo,Viral Warts,1
+Impetigo,Sebaceous Cyst,1
+Fungal Infection Of The Skin,Viral Warts,1
+Fungal Infection Of The Skin,Sebaceous Cyst,1
+Onychomycosis,Seborrheic Keratosis,1
+Onychomycosis,Sebaceous Cyst,1
+Atrophic Skin Condition,Onychomycosis,1
+Allergy,Tooth Abscess,1
+Psoriasis,Viral Exanthem,1
+Fungal Infection Of The Skin,Viral Exanthem,1
+Envenomation From Spider Or Animal Bite,Psoriasis,1
+Onychomycosis,Pyogenic Skin Infection,1
+Dermatitis Due To Sun Exposure,Viral Exanthem,1
+Fungal Infection Of The Hair,Impetigo,1
+Hypoglycemia,Marijuana Abuse,1
+Dysthymic Disorder,Panic Disorder,1
+Dysthymic Disorder,Hypoglycemia,1
+Developmental Disability,Panic Disorder,1
+Developmental Disability,Hypoglycemia,1
+Developmental Disability,Dysthymic Disorder,1
+Delirium,Panic Disorder,1
+Delirium,Hypoglycemia,1
+Delirium,Developmental Disability,1
+Conduct Disorder,Panic Disorder,1
+Conduct Disorder,Hypoglycemia,1
+Conduct Disorder,Delirium,1
+Bipolar Disorder,Hypoglycemia,1
+Bipolar Disorder,Developmental Disability,1
+Attention Deficit Hyperactivity Disorder (Adhd),Delirium,1
+Attention Deficit Hyperactivity Disorder (Adhd),Bipolar Disorder,1
+Alcohol Abuse,Panic Disorder,1
+Alcohol Abuse,Hypoglycemia,1
+Alcohol Abuse,Dysthymic Disorder,1
+Alcohol Abuse,Delirium,1
+Delirium,Personality Disorder,1
+Obsessive Compulsive Disorder (Ocd),Psychotic Disorder,1
+Eating Disorder,Panic Disorder,1
+Acute Bronchospasm,Sialoadenitis,1
+Acute Bronchospasm,Otitis Externa (Swimmer'S Ear),1
+Acute Bronchospasm,Nose Disorder,1
+Deviated Nasal Septum,Interstitial Lung Disease,1
+Deviated Nasal Septum,Eustachian Tube Dysfunction (Ear Disorder),1
+Eustachian Tube Dysfunction (Ear Disorder),Strep Throat,1
+Common Cold,Eustachian Tube Dysfunction (Ear Disorder),1
+Pneumonia,Seasonal Allergies (Hay Fever),1
+Otitis Media,Sialoadenitis,1
+Otitis Externa (Swimmer'S Ear),Sialoadenitis,1
+Oral Mucosal Lesion,Seasonal Allergies (Hay Fever),1
+Oral Mucosal Lesion,Pneumonia,1
+Oral Mucosal Lesion,Otitis Media,1
+Oral Mucosal Lesion,Otitis Externa (Swimmer'S Ear),1
+Lymphadenitis,Seasonal Allergies (Hay Fever),1
+Lymphadenitis,Otitis Media,1
+Lymphadenitis,Nose Disorder,1
+Interstitial Lung Disease,Sialoadenitis,1
+Interstitial Lung Disease,Otitis Media,1
+Flu,Sialoadenitis,1
+Chronic Sinusitis,Sialoadenitis,1
+Chronic Sinusitis,Pneumonia,1
+Attention Deficit Hyperactivity Disorder (Adhd),Hypoglycemia,1
+Conjunctivitis,Oral Mucosal Lesion,1
+Chronic Sinusitis,Conjunctivitis,1
+Anxiety,Schizophrenia,1
+Anxiety,Eating Disorder,1
+Anxiety,Drug Abuse (Opioids),1
+Acute Bronchitis,Otitis Media,1
+Acute Bronchospasm,Chronic Otitis Media,1
+Acute Sinusitis,Teething Syndrome,1
+Drug Abuse,Schizophrenia,1
+Dysthymic Disorder,Postpartum Depression,1
+Conduct Disorder,Eating Disorder,1
+Panic Disorder,Postpartum Depression,1
+Acute Stress Reaction,Postpartum Depression,1
+Acute Otitis Media,Lymphadenitis,1
+Seasonal Allergies (Hay Fever),Sialoadenitis,1
+Pneumonia,Sialoadenitis,1
+Croup,Eustachian Tube Dysfunction (Ear Disorder),1
+Croup,Oral Thrush (Yeast Infection),1
+Common Cold,Oral Thrush (Yeast Infection),1
+Acute Bronchitis,Chronic Sinusitis,1
+Delirium,Drug Abuse (Opioids),1
+Delirium,Depression,1
+Neurosis,Panic Disorder,1
+Drug Abuse,Panic Disorder,1
+Sepsis,Viral Exanthem,1
+Infectious Gastroenteritis,Viral Exanthem,1
+Gastroesophageal Reflux Disease (Gerd),White Blood Cell Disease,1
+Food Allergy,Pneumonia,1
+Croup,Esophagitis,1
+Conjunctivitis,Croup,1
+Chronic Obstructive Pulmonary Disease (Copd),Oral Thrush (Yeast Infection),1
+Chronic Obstructive Pulmonary Disease (Copd),Conjunctivitis,1
+Croup,Food Allergy,1
+Acute Bronchospasm,Food Allergy,1
+Diaper Rash,Food Allergy,1
+Common Cold,White Blood Cell Disease,1
+Viral Exanthem,White Blood Cell Disease,1
+Flu,Viral Exanthem,1
+Acute Bronchospasm,White Blood Cell Disease,1
+Acute Bronchiolitis,White Blood Cell Disease,1
+Hemangioma,Ingrown Toe Nail,1
+Envenomation From Spider Or Animal Bite,Lymphedema,1
+Callus,Envenomation From Spider Or Animal Bite,1
+Breast Infection (Mastitis),Viral Exanthem,1
+Breast Infection (Mastitis),Impetigo,1
+Acute Bronchitis,Laryngitis,1
+Acute Bronchitis,Conjunctivitis,1
+Otitis Media,Tonsillitis,1
+Benign Vaginal Discharge (Leukorrhea),Itching Of Unknown Cause,1
+Vaginal Cyst,Vaginal Yeast Infection,1
+Macular Degeneration,Stye,1
+Glaucoma,Stye,1
+Dry Eye Of Unknown Cause,Stye,1
+Myopia,Stye,1
+Cataract,Stye,1
+Pelvic Inflammatory Disease,Yeast Infection,1
+Kidney Stone,Yeast Infection,1
+Benign Vaginal Discharge (Leukorrhea),Kidney Stone,1
+Pelvic Inflammatory Disease,Urethritis,1
+Benign Vaginal Discharge (Leukorrhea),Cystitis,1
+Balanitis,Urethritis,1
+Urinary Tract Obstruction,Vaginitis,1
+Balanitis,Vaginal Yeast Infection,1
+Conjunctivitis,Nose Disorder,1
+Appendicitis,Strep Throat,1
+Acute Bronchiolitis,Noninfectious Gastroenteritis,1
+Acute Bronchiolitis,Appendicitis,1
+Diabetic Ketoacidosis,Herpangina,1
+Appendicitis,Herpangina,1
+Drug Reaction,Viral Exanthem,1
+Drug Reaction,Food Allergy,1
+Noninfectious Gastroenteritis,Otitis Media,1
+Kidney Stone,Otitis Media,1
+Kidney Stone,Noninfectious Gastroenteritis,1
+Infectious Gastroenteritis,Otitis Media,1
+Infectious Gastroenteritis,Kidney Stone,1
+Hyperemesis Gravidarum,Otitis Media,1
+Hyperemesis Gravidarum,Kidney Stone,1
+Acute Pancreatitis,Otitis Media,1
+Acute Pancreatitis,Kidney Stone,1
+Infectious Gastroenteritis,Strep Throat,1
+Diaper Rash,Sepsis,1
+Gastrointestinal Hemorrhage,Ileus,1
+Appendicitis,Gastrointestinal Hemorrhage,1
+Acute Bronchiolitis,Flu,1
+Herpangina,Sepsis,1
+Acute Bronchiolitis,Herpangina,1
+Flu,Sepsis,1
+Impetigo,Lymphadenitis,1
+Balanitis,Diaper Rash,1
+Intestinal Obstruction,Ovarian Cyst,1
+Fracture Of The Arm,Rheumatoid Arthritis,1
+Fracture Of The Arm,Tendinitis,1
+Fracture Of The Arm,Sprain Or Strain,1
+Fracture Of The Arm,Mononeuritis,1
+Conjunctivitis,Dry Eye Of Unknown Cause,1
+Esophagitis,Hyperemesis Gravidarum,1
+Intracerebral Hemorrhage,Pain After An Operation,1
+Intracerebral Hemorrhage,Noninfectious Gastroenteritis,1
+Intracerebral Hemorrhage,Labyrinthitis,1
+Intestinal Obstruction,Pain After An Operation,1
+Intestinal Obstruction,Labyrinthitis,1
+Intestinal Obstruction,Intracerebral Hemorrhage,1
+Benign Paroxysmal Positional Vertical (Bppv),Diabetic Ketoacidosis,1
+Appendicitis,Urinary Tract Infection,1
+Gastroduodenal Ulcer,White Blood Cell Disease,1
+Diabetic Ketoacidosis,Urinary Tract Infection,1
+Hypokalemia,Infectious Gastroenteritis,1
+Flu,Hypokalemia,1
+Diverticulitis,Hypokalemia,1
+Diabetic Ketoacidosis,Diverticulosis,1
+Infectious Gastroenteritis,Ovarian Cyst,1
+Gastroduodenal Ulcer,Intracerebral Hemorrhage,1
+Esophagitis,Labyrinthitis,1
+Esophagitis,Intracerebral Hemorrhage,1
+Chronic Constipation,Labyrinthitis,1
+Chronic Constipation,Intracerebral Hemorrhage,1
+Chronic Constipation,Esophagitis,1
+Appendicitis,Pain After An Operation,1
+Balanitis,Food Allergy,1
+Balanitis,Eczema,1
+Lymphadenitis,Pleural Effusion,1
+Benign Paroxysmal Positional Vertical (Bppv),Gastrointestinal Hemorrhage,1
+Chronic Glaucoma,Conjunctivitis,1
+Hemiplegia,Hypoglycemia,1
+Hyperemesis Gravidarum,Sepsis,1
+Diabetic Ketoacidosis,Gastrointestinal Hemorrhage,1
+Esophagitis,Infectious Gastroenteritis,1

@@ -1,0 +1,101 @@
+source_id,disease,symptoms,label,word_count,source_category,transformation_status
+VAL_0027,Acute Bronchospasm,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever,5,12,compact_keywords,candidate_for_controlled_variants
+VAL_0032,Acute Kidney Injury,shortness of breath sharp chest pain dizziness retention of urine sharp abdominal pain vomiting peripheral edema kidney mass,6,18,compact_keywords,candidate_for_controlled_variants
+VAL_0047,Acute Respiratory Distress Syndrome (Ards),depressive or psychotic symptoms chest tightness cough chills,9,8,compact_keywords,candidate_for_controlled_variants
+VAL_0052,Acute Sinusitis,sore throat facial pain ear pain frontal headache fever coughing up sputum sinus congestion,10,14,compact_keywords,candidate_for_controlled_variants
+VAL_0062,Adjustment Reaction,depression insomnia hostile behavior restlessness excessive anger delusions or hallucinations,12,10,compact_keywords,candidate_for_controlled_variants
+VAL_0077,Allergy,cough skin swelling abnormal appearing skin fluid retention swollen eye,15,10,compact_keywords,candidate_for_controlled_variants
+VAL_0082,Angina,dizziness chest tightness palpitations irregular heartbeat hot flashes,16,8,compact_keywords,candidate_for_controlled_variants
+VAL_0092,Anxiety,anxiety and nervousness depression depressive or psychotic symptoms sharp chest pain insomnia palpitations headache fears and phobias,18,17,compact_keywords,candidate_for_controlled_variants
+VAL_0097,Aortic Valve Disease,sharp chest pain irregular heartbeat peripheral edema lymphedema,19,8,compact_keywords,candidate_for_controlled_variants
+VAL_0117,Asthma,shortness of breath cough wheezing coughing up sputum coryza allergic reaction,23,11,compact_keywords,candidate_for_controlled_variants
+VAL_0127,Attention Deficit Hyperactivity Disorder (Adhd),depression lack of growth hostile behavior drug abuse restlessness temper problems,25,11,compact_keywords,candidate_for_controlled_variants
+VAL_0132,Autism,difficulty speaking lack of growth hostile behavior seizures constipation temper problems long menstrual periods,26,14,compact_keywords,candidate_for_controlled_variants
+VAL_0147,Benign Paroxysmal Positional Vertical (Bppv),dizziness irregular heartbeat vomiting headache problems with movement,29,8,compact_keywords,candidate_for_controlled_variants
+VAL_0152,Benign Prostatic Hyperplasia (Bph),retention of urine swelling of scrotum pain in testicles frequent urination blood in urine impotence symptoms of prostate excessive urination at night hesitancy,30,23,compact_keywords,candidate_for_controlled_variants
+VAL_0157,Benign Vaginal Discharge (Leukorrhea),sharp abdominal pain burning abdominal pain vaginal redness problems during pregnancy,31,11,compact_keywords,candidate_for_controlled_variants
+VAL_0162,Bipolar Disorder,abusing alcohol excessive anger delusions or hallucinations temper problems fears and phobias obsessions and compulsions,32,15,compact_keywords,candidate_for_controlled_variants
+VAL_0172,Blepharitis,symptoms of eye spots or clouds in vision itchiness of eye eyelid swelling,34,13,compact_keywords,candidate_for_controlled_variants
+VAL_0182,Breast Infection (Mastitis),skin growth fever chills pain or soreness of breast lump or mass of breast postpartum problems of the breast,36,19,compact_keywords,candidate_for_controlled_variants
+VAL_0202,Carpal Tunnel Syndrome,hand or finger swelling arm pain loss of sensation paresthesia arm weakness,40,12,compact_keywords,candidate_for_controlled_variants
+VAL_0232,Choledocholithiasis,sharp chest pain jaundice sharp abdominal pain vomiting decreased appetite side pain upper abdominal pain,46,15,compact_keywords,candidate_for_controlled_variants
+VAL_0247,Chronic Glaucoma,white discharge from eye symptoms of eye pain in eye itchiness of eye mass on eyelid,49,16,compact_keywords,candidate_for_controlled_variants
+VAL_0297,Conjunctivitis,cough white discharge from eye pain in eye itchiness of eye fever,59,12,compact_keywords,candidate_for_controlled_variants
+VAL_0302,Conjunctivitis Due To Allergy,cough nasal congestion eye redness itchiness of eye allergic reaction swollen eye sneezing,60,13,compact_keywords,candidate_for_controlled_variants
+VAL_0322,Corneal Abrasion,white discharge from eye pain in eye foreign body sensation in eye itchiness of eye eyelid swelling,64,17,compact_keywords,candidate_for_controlled_variants
+VAL_0347,Delirium,depressive or psychotic symptoms problems with movement slurring words disturbance of memory delusions or hallucinations,69,15,compact_keywords,candidate_for_controlled_variants
+VAL_0357,Dental Caries,skin swelling facial pain peripheral edema ear pain jaw swelling gum pain skin irritation pain in gums,71,17,compact_keywords,candidate_for_controlled_variants
+VAL_0362,Depression,anxiety and nervousness depression disturbance of memory delusions or hallucinations,72,10,compact_keywords,candidate_for_controlled_variants
+VAL_0367,Dermatitis Due To Sun Exposure,lack of growth irregular appearing scalp skin dryness peeling scaliness or roughness skin rash,73,14,compact_keywords,candidate_for_controlled_variants
+VAL_0372,Developmental Disability,depressive or psychotic symptoms hostile behavior restlessness temper problems obsessions and compulsions,74,12,compact_keywords,candidate_for_controlled_variants
+VAL_0397,Diabetic Retinopathy,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye,79,15,compact_keywords,candidate_for_controlled_variants
+VAL_0412,Diverticulitis,sharp abdominal pain side pain fever,82,6,compact_keywords,candidate_for_controlled_variants
+VAL_0432,Drug Reaction,dizziness throat swelling headache abnormal appearing skin allergic reaction itching of skin skin rash,86,14,compact_keywords,candidate_for_controlled_variants
+VAL_0448,Ear Drum Damage,cough nasal congestion ear pain ringing in ear bleeding from ear,89,11,compact_keywords,candidate_for_controlled_variants
+VAL_0457,Eating Disorder,depression acne or pimples,91,4,compact_keywords,candidate_for_controlled_variants
+VAL_0462,Eczema,acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation,92,14,compact_keywords,candidate_for_controlled_variants
+VAL_0467,Envenomation From Spider Or Animal Bite,skin swelling abnormal appearing skin foot or toe swelling allergic reaction fluid retention,93,13,compact_keywords,candidate_for_controlled_variants
+VAL_0488,Eustachian Tube Dysfunction (Ear Disorder),sore throat diminished hearing ringing in ear abnormal breathing sounds swollen or red tonsils,97,14,compact_keywords,candidate_for_controlled_variants
+VAL_0517,Fracture Of The Facial Bones,abusing alcohol facial pain pain in eye peripheral edema swollen eye redness in or around nose,103,16,compact_keywords,candidate_for_controlled_variants
+VAL_0522,Fracture Of The Leg,hip pain knee swelling problems with movement ankle swelling,104,9,compact_keywords,candidate_for_controlled_variants
+VAL_0547,Gallstone,sharp chest pain sharp abdominal pain heartburn side pain regurgitation 1,109,11,compact_keywords,candidate_for_controlled_variants
+VAL_0562,Gastroduodenal Ulcer,sharp chest pain blood in stool vomiting upper abdominal pain changes in stool appearance,112,14,compact_keywords,candidate_for_controlled_variants
+VAL_0587,Gout,wrist pain hand or finger swelling wrist swelling knee pain leg swelling foot or toe swelling ankle swelling,117,18,compact_keywords,candidate_for_controlled_variants
+VAL_0592,Gum Disease,toothache facial pain peripheral edema ear pain jaw swelling fever,118,10,compact_keywords,candidate_for_controlled_variants
+VAL_0602,Heart Block,palpitations fainting,120,2,compact_keywords,candidate_for_controlled_variants
+VAL_0607,Heart Failure,chest tightness palpitations cough weight gain weakness difficulty breathing,121,9,compact_keywords,candidate_for_controlled_variants
+VAL_0612,Hemangioma,skin swelling skin lesion lymphedema skin dryness peeling scaliness or roughness,122,11,compact_keywords,candidate_for_controlled_variants
+VAL_0617,Hemiplegia,abnormal involuntary movements headache loss of sensation seizures,123,8,compact_keywords,candidate_for_controlled_variants
+VAL_0622,Hemorrhoids,blood in stool pain of the anus lower body pain rectal bleeding,124,12,compact_keywords,candidate_for_controlled_variants
+VAL_0632,Herpangina,insomnia sore throat vomiting swollen lymph nodes fever skin rash,126,10,compact_keywords,candidate_for_controlled_variants
+VAL_0648,Hyperkalemia,depressive or psychotic symptoms sharp chest pain dizziness difficulty in swallowing vomiting nausea,129,13,compact_keywords,candidate_for_controlled_variants
+VAL_0672,Hyponatremia,shortness of breath sharp chest pain fainting vomiting nausea weakness,134,10,compact_keywords,candidate_for_controlled_variants
+VAL_0682,Idiopathic Absence Of Menstruation,sharp abdominal pain nausea vaginal itching lower abdominal pain pelvic pain pain or soreness of breast long menstrual periods,136,19,compact_keywords,candidate_for_controlled_variants
+VAL_0687,Idiopathic Excessive Menstruation,sharp abdominal pain vaginal discharge blood clots during menstrual periods long menstrual periods heavy menstrual flow unpredictable menstruation,137,18,compact_keywords,candidate_for_controlled_variants
+VAL_0712,Indigestion,sharp chest pain diarrhea heartburn,142,5,compact_keywords,candidate_for_controlled_variants
+VAL_0732,Injury To The Arm,hand or finger pain wrist pain arm pain wrist swelling arm stiffness or tightness arm swelling elbow pain loss of sensation joint pain elbow swelling,146,25,compact_keywords,candidate_for_controlled_variants
+VAL_0737,Injury To The Face,diminished hearing headache facial pain neck pain ear pain neck stiffness or tightness nosebleed mouth pain,147,16,compact_keywords,candidate_for_controlled_variants
+VAL_0747,Injury To The Shoulder,arm pain bones are painful elbow pain shoulder stiffness or tightness muscle cramps contractures or spasms,149,16,compact_keywords,candidate_for_controlled_variants
+VAL_0757,Insect Bite,skin swelling hand or finger swelling abnormal appearing skin skin lesion leg swelling fluid retention itching of skin skin rash,151,20,compact_keywords,candidate_for_controlled_variants
+VAL_0767,Intestinal Obstruction,retention of urine vomiting vaginal itching pain of the anus,153,10,compact_keywords,candidate_for_controlled_variants
+VAL_0772,Intracerebral Hemorrhage,depressive or psychotic symptoms dizziness vomiting headache diminished vision blindness,154,10,compact_keywords,candidate_for_controlled_variants
+VAL_0792,Ischemic Heart Disease,shortness of breath palpitations throat feels tight lymphedema,158,8,compact_keywords,candidate_for_controlled_variants
+VAL_0817,Labyrinthitis,dizziness headache loss of sensation,163,5,compact_keywords,candidate_for_controlled_variants
+VAL_0827,Lipoma,skin swelling groin mass abnormal appearing skin skin growth neck mass bones are painful arm lump or mass,165,18,compact_keywords,candidate_for_controlled_variants
+VAL_0857,Marijuana Abuse,abusing alcohol delusions or hallucinations temper problems low self esteem,171,10,compact_keywords,candidate_for_controlled_variants
+VAL_0877,Mononeuritis,leg pain hand or finger pain ankle pain elbow pain shoulder pain,175,12,compact_keywords,candidate_for_controlled_variants
+VAL_0907,Noninfectious Gastroenteritis,sharp abdominal pain nausea burning abdominal pain fever chills fluid retention,181,11,compact_keywords,candidate_for_controlled_variants
+VAL_0920,Obsessive Compulsive Disorder (Ocd),anxiety and nervousness lack of growth hostile behavior temper problems low self esteem,183,13,compact_keywords,candidate_for_controlled_variants
+VAL_0932,Oppositional Disorder,depressive or psychotic symptoms fainting excessive anger temper problems low urine output,186,12,compact_keywords,candidate_for_controlled_variants
+VAL_0942,Oral Thrush (Yeast Infection),cough nasal congestion fever skin rash mouth pain,188,8,compact_keywords,candidate_for_controlled_variants
+VAL_0947,Osteoarthritis,hand or finger pain back pain ankle pain knee weakness,189,10,compact_keywords,candidate_for_controlled_variants
+VAL_0953,Otitis Externa (Swimmer'S Ear),sore throat diminished hearing facial pain itchy ear s fluid in ear fever,190,13,compact_keywords,candidate_for_controlled_variants
+VAL_0967,Pain After An Operation,sharp chest pain leg pain back pain neck pain side pain,193,11,compact_keywords,candidate_for_controlled_variants
+VAL_0987,Paroxysmal Ventricular Tachycardia,shortness of breath chest tightness fainting increased heart rate fatigue,197,10,compact_keywords,candidate_for_controlled_variants
+VAL_0992,Pelvic Inflammatory Disease,suprapubic pain vomiting nausea painful urination burning abdominal pain,198,9,compact_keywords,candidate_for_controlled_variants
+VAL_1042,Prostatitis,painful urination impotence,208,3,compact_keywords,candidate_for_controlled_variants
+VAL_1057,Pulmonary Congestion,shortness of breath leg swelling weakness fever,211,7,compact_keywords,candidate_for_controlled_variants
+VAL_1062,Pulmonary Embolism,shortness of breath chest tightness cough leg pain leg swelling difficulty breathing hemoptysis sweating,212,14,compact_keywords,candidate_for_controlled_variants
+VAL_1068,Pulmonary Hypertension,shortness of breath palpitations difficulty breathing fatigue apnea,213,8,compact_keywords,candidate_for_controlled_variants
+VAL_1072,Pyelonephritis,suprapubic pain sharp abdominal pain vomiting nausea frequent urination blood in urine back pain side pain,214,16,compact_keywords,candidate_for_controlled_variants
+VAL_1093,Rosacea,skin swelling abnormal appearing skin acne or pimples skin growth symptoms of eye skin moles lymphedema,218,16,compact_keywords,candidate_for_controlled_variants
+VAL_1097,Schizophrenia,insomnia hostile behavior temper problems fears and phobias low self esteem hysterical behavior,219,13,compact_keywords,candidate_for_controlled_variants
+VAL_1102,Sciatica,leg pain low back pain problems with movement loss of sensation leg cramps or spasms lower body pain back cramps or spasms,220,22,compact_keywords,candidate_for_controlled_variants
+VAL_1112,Sebaceous Cyst,abnormal appearing skin skin lesion skin moles arm lump or mass,222,11,compact_keywords,candidate_for_controlled_variants
+VAL_1152,Skin Cancer,lip swelling abnormal appearing skin skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts,230,19,compact_keywords,candidate_for_controlled_variants
+VAL_1157,Skin Disorder,skin growth irregular appearing scalp skin moles skin irritation,231,9,compact_keywords,candidate_for_controlled_variants
+VAL_1162,Skin Pigmentation Disorder,skin lesion acne or pimples skin growth itching of skin warts skin rash,232,13,compact_keywords,candidate_for_controlled_variants
+VAL_1172,Smoking Or Tobacco Addiction,shortness of breath sharp chest pain abusing alcohol headache smoking problems excessive anger hemoptysis hurts to breath,234,17,compact_keywords,candidate_for_controlled_variants
+VAL_1177,Social Phobia,depression insomnia abusing alcohol excessive appetite excessive anger delusions or hallucinations fears and phobias,235,14,compact_keywords,candidate_for_controlled_variants
+VAL_1187,Spondylitis,hip pain neck pain low back pain side pain lower body pain back mass or lump,237,16,compact_keywords,candidate_for_controlled_variants
+VAL_1212,Strep Throat,vomiting headache ear pain chills skin rash,242,7,compact_keywords,candidate_for_controlled_variants
+VAL_1217,Stroke,depressive or psychotic symptoms dizziness problems with movement focal weakness slurring words seizures,243,13,compact_keywords,candidate_for_controlled_variants
+VAL_1237,Tendinitis,hip pain hand or finger pain wrist pain arm pain knee pain foot or toe pain ankle pain,247,18,compact_keywords,candidate_for_controlled_variants
+VAL_1247,Thrombophlebitis,skin swelling leg pain foot or toe pain leg swelling ache all over,249,13,compact_keywords,candidate_for_controlled_variants
+VAL_1257,Tooth Abscess,toothache facial pain jaw swelling,251,5,compact_keywords,candidate_for_controlled_variants
+VAL_1282,Urge Incontinence,painful urination frequent urination excessive urination at night constipation,256,9,compact_keywords,candidate_for_controlled_variants
+VAL_1287,Urinary Tract Infection,suprapubic pain lower abdominal pain blood in urine side pain fever,257,11,compact_keywords,candidate_for_controlled_variants
+VAL_1297,Uterine Fibroids,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms,259,10,compact_keywords,candidate_for_controlled_variants
+VAL_1312,Vaginitis,painful urination pain during intercourse lower abdominal pain pain during pregnancy pelvic pain vaginal redness,262,15,compact_keywords,candidate_for_controlled_variants
+VAL_1337,Vulvodynia,painful urination burning abdominal pain cramps and spasms,267,8,compact_keywords,candidate_for_controlled_variants
+VAL_1342,White Blood Cell Disease,cough sharp abdominal pain nausea chills fatigue,268,7,compact_keywords,candidate_for_controlled_variants

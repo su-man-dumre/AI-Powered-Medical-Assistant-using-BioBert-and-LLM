@@ -1,0 +1,64 @@
+source_id,actual_disease,period_prediction,period_correct,patient_report_prediction,patient_report_correct,period_score,patient_report_score,top5_period_correct,top5_patient_report_correct
+VAL_0025,Acute Bronchitis,Acute Bronchospasm,False,Acute Bronchitis,True,0.364781,0.394765,True,True
+VAL_0026,Acute Bronchospasm,Acute Bronchospasm,True,Chronic Obstructive Pulmonary Disease (Copd),False,0.807714,0.594874,True,True
+VAL_0027,Acute Bronchospasm,Acute Bronchospasm,True,Chronic Obstructive Pulmonary Disease (Copd),False,0.601297,0.598919,True,True
+VAL_0051,Acute Sinusitis,Chronic Sinusitis,False,Acute Sinusitis,True,0.860333,0.593436,True,True
+VAL_0054,Acute Sinusitis,Chronic Sinusitis,False,Acute Sinusitis,True,0.43762,0.341024,True,True
+VAL_0102,Appendicitis,Appendicitis,True,Cholecystitis,False,0.986479,0.348165,True,True
+VAL_0103,Appendicitis,Appendicitis,True,Acute Pancreatitis,False,0.818279,0.259061,True,True
+VAL_0104,Appendicitis,Appendicitis,True,Choledocholithiasis,False,0.941311,0.563194,True,True
+VAL_0129,Attention Deficit Hyperactivity Disorder (Adhd),Attention Deficit Hyperactivity Disorder (Adhd),True,Drug Abuse (Opioids),False,0.658308,0.736726,True,True
+VAL_0165,Bipolar Disorder,Neurosis,False,Bipolar Disorder,True,0.557243,0.788057,True,True
+VAL_0168,Bladder Disorder,Prostatitis,False,Epididymitis,False,0.655452,0.270268,True,True
+VAL_0174,Blepharitis,Cornea Infection,False,Blepharitis,True,0.498028,0.293117,True,True
+VAL_0235,Choledocholithiasis,Infectious Gastroenteritis,False,Hypovolemia,False,0.774826,0.298869,True,True
+VAL_0241,Chronic Constipation,Chronic Constipation,True,Hemorrhoids,False,0.812847,0.87504,True,True
+VAL_0248,Chronic Glaucoma,Blepharitis,False,Chronic Glaucoma,True,0.717928,0.499733,True,True
+VAL_0296,Conjunctivitis,Conjunctivitis,True,Fracture Of The Facial Bones,False,0.496335,0.734468,True,True
+VAL_0299,Conjunctivitis,Conjunctivitis Due To Virus,False,Conjunctivitis,True,0.560582,0.772438,True,True
+VAL_0306,Conjunctivitis Due To Virus,Conjunctivitis Due To Virus,True,Fracture Of The Facial Bones,False,0.981719,0.46065,True,True
+VAL_0310,Conjunctivitis Due To Virus,Conjunctivitis Due To Virus,True,Fracture Of The Facial Bones,False,0.983644,0.420103,True,True
+VAL_0314,Contact Dermatitis,Eczema,False,Contact Dermatitis,True,0.591205,0.801544,True,True
+VAL_0315,Contact Dermatitis,Seborrheic Keratosis,False,Contact Dermatitis,True,0.462514,0.219569,True,True
+VAL_0324,Corneal Abrasion,Corneal Abrasion,True,Blepharitis,False,0.682733,0.491603,True,True
+VAL_0328,Corneal Disorder,Dry Eye Of Unknown Cause,False,Corneal Disorder,True,0.509399,0.292536,True,True
+VAL_0340,Cystitis,Threatened Pregnancy,False,Vulvodynia,False,0.330268,0.435076,False,False
+VAL_0343,Degenerative Disc Disease,Degenerative Disc Disease,True,Spinal Stenosis,False,0.643894,0.466787,True,True
+VAL_0345,Degenerative Disc Disease,Degenerative Disc Disease,True,Spinal Stenosis,False,0.407895,0.460956,True,True
+VAL_0397,Diabetic Retinopathy,Dry Eye Of Unknown Cause,False,Chronic Glaucoma,False,0.204584,0.139521,True,True
+VAL_0412,Diverticulitis,Diverticulitis,True,Urinary Tract Infection,False,0.718222,0.201267,True,True
+VAL_0423,Drug Abuse,Anxiety,False,Social Phobia,False,0.459045,0.09979,False,False
+VAL_0424,Drug Abuse,Drug Abuse,True,Neurosis,False,0.833228,0.507416,True,True
+VAL_0497,Fibromyalgia,Fibromyalgia,True,Sickle Cell Crisis,False,0.975464,0.501724,True,True
+VAL_0499,Fibromyalgia,Chronic Pain Disorder,False,Thrombophlebitis,False,0.296126,0.346154,True,True
+VAL_0522,Fracture Of The Leg,Fracture Of The Leg,True,Injury To The Leg,False,0.984657,0.639133,True,True
+VAL_0525,Fracture Of The Leg,Fracture Of The Leg,True,Injury To The Leg,False,0.98856,0.750071,True,True
+VAL_0546,Gallstone,Cholecystitis,False,Gallstone,True,0.348212,0.519862,True,True
+VAL_0602,Heart Block,Sinus Bradycardia,False,Benign Paroxysmal Positional Vertical (Bppv),False,0.551605,0.162434,True,False
+VAL_0680,Hypovolemia,Hypovolemia,True,Hypokalemia,False,0.618145,0.697735,True,True
+VAL_0749,Injury To The Shoulder,Injury To The Shoulder,True,Fracture Of The Rib,False,0.944756,0.436204,True,True
+VAL_0761,Interstitial Lung Disease,Interstitial Lung Disease,True,Obstructive Sleep Apnea (Osa),False,0.982128,0.584337,True,True
+VAL_0762,Interstitial Lung Disease,Common Cold,False,Acute Bronchitis,False,0.631617,0.329408,True,False
+VAL_0837,Lymphadenitis,Lymphadenitis,True,Sialoadenitis,False,0.900118,0.639051,True,True
+VAL_0879,Mononeuritis,Mononeuritis,True,Sprain Or Strain,False,0.925142,0.36832,True,True
+VAL_0908,Noninfectious Gastroenteritis,Infectious Gastroenteritis,False,Diabetic Ketoacidosis,False,0.827303,0.518609,True,True
+VAL_0962,Ovarian Cyst,Vaginal Cyst,False,Threatened Pregnancy,False,0.550256,0.730736,True,False
+VAL_0963,Ovarian Cyst,Ovarian Cyst,True,Pelvic Inflammatory Disease,False,0.537057,0.843624,True,True
+VAL_0967,Pain After An Operation,Pain After An Operation,True,Fracture Of The Rib,False,0.880883,0.303245,True,True
+VAL_0986,Paroxysmal Ventricular Tachycardia,Paroxysmal Ventricular Tachycardia,True,Heart Attack,False,0.964792,0.275099,True,True
+VAL_0989,Paroxysmal Ventricular Tachycardia,Paroxysmal Ventricular Tachycardia,True,Mitral Valve Disease,False,0.924801,0.652278,True,True
+VAL_1011,Personality Disorder,Schizophrenia,False,Personality Disorder,True,0.479923,0.544232,True,True
+VAL_1013,Personality Disorder,Bipolar Disorder,False,Marijuana Abuse,False,0.272781,0.436201,True,True
+VAL_1014,Personality Disorder,Personality Disorder,True,Marijuana Abuse,False,0.213363,0.476724,True,True
+VAL_1026,Post-Traumatic Stress Disorder (Ptsd),Drug Abuse,False,Marijuana Abuse,False,0.602891,0.715304,True,True
+VAL_1027,Post-Traumatic Stress Disorder (Ptsd),Post-Traumatic Stress Disorder (Ptsd),True,Marijuana Abuse,False,0.258946,0.5719,True,True
+VAL_1028,Post-Traumatic Stress Disorder (Ptsd),Post-Traumatic Stress Disorder (Ptsd),True,Marijuana Abuse,False,0.463923,0.548725,True,True
+VAL_1048,Psoriasis,Fungal Infection Of The Skin,False,Psoriasis,True,0.600462,0.759603,True,True
+VAL_1096,Schizophrenia,Schizophrenia,True,Personality Disorder,False,0.507607,0.484188,True,True
+VAL_1149,Sinus Bradycardia,Paroxysmal Ventricular Tachycardia,False,Mitral Valve Disease,False,0.686781,0.493527,True,True
+VAL_1163,Skin Pigmentation Disorder,Skin Disorder,False,Psoriasis,False,0.184421,0.139909,True,False
+VAL_1164,Skin Pigmentation Disorder,Seborrheic Keratosis,False,Skin Pigmentation Disorder,True,0.464351,0.660214,True,True
+VAL_1179,Social Phobia,Post-Traumatic Stress Disorder (Ptsd),False,Marijuana Abuse,False,0.342371,0.683575,True,True
+VAL_1203,Spontaneous Abortion,Spontaneous Abortion,True,Threatened Pregnancy,False,0.840015,0.66175,True,True
+VAL_1307,Vaginal Yeast Infection,Vaginal Yeast Infection,True,Vaginitis,False,0.60007,0.586446,True,True
+VAL_1316,Varicocele Of The Testicles,Varicocele Of The Testicles,True,Inguinal Hernia,False,0.555292,0.75905,True,True

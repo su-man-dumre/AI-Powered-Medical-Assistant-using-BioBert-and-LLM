@@ -1,0 +1,5 @@
+variant,samples,top1_accuracy,top5_accuracy,mean_top1_score
+A_original,100,89.0,99.0,93.272844
+B_period,100,91.0,100.0,92.3839
+C_patient_reports,100,87.0,97.0,88.432203
+D_sentence_case,100,90.0,98.0,91.686667

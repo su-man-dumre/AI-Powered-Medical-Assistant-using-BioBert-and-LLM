@@ -1,0 +1,401 @@
+source_id,disease,label,variant,input_text
+VAL_0027,Acute Bronchospasm,5,A_original,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever
+VAL_0027,Acute Bronchospasm,5,B_period,shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.
+VAL_0027,Acute Bronchospasm,5,C_patient_reports,the patient reports: shortness of breath chest tightness sore throat cough nasal congestion wheezing fever.
+VAL_0027,Acute Bronchospasm,5,D_sentence_case,Shortness of breath chest tightness sore throat cough nasal congestion wheezing fever
+VAL_0032,Acute Kidney Injury,6,A_original,shortness of breath sharp chest pain dizziness retention of urine sharp abdominal pain vomiting peripheral edema kidney mass
+VAL_0032,Acute Kidney Injury,6,B_period,shortness of breath sharp chest pain dizziness retention of urine sharp abdominal pain vomiting peripheral edema kidney mass.
+VAL_0032,Acute Kidney Injury,6,C_patient_reports,the patient reports: shortness of breath sharp chest pain dizziness retention of urine sharp abdominal pain vomiting peripheral edema kidney mass.
+VAL_0032,Acute Kidney Injury,6,D_sentence_case,Shortness of breath sharp chest pain dizziness retention of urine sharp abdominal pain vomiting peripheral edema kidney mass
+VAL_0047,Acute Respiratory Distress Syndrome (Ards),9,A_original,depressive or psychotic symptoms chest tightness cough chills
+VAL_0047,Acute Respiratory Distress Syndrome (Ards),9,B_period,depressive or psychotic symptoms chest tightness cough chills.
+VAL_0047,Acute Respiratory Distress Syndrome (Ards),9,C_patient_reports,the patient reports: depressive or psychotic symptoms chest tightness cough chills.
+VAL_0047,Acute Respiratory Distress Syndrome (Ards),9,D_sentence_case,Depressive or psychotic symptoms chest tightness cough chills
+VAL_0052,Acute Sinusitis,10,A_original,sore throat facial pain ear pain frontal headache fever coughing up sputum sinus congestion
+VAL_0052,Acute Sinusitis,10,B_period,sore throat facial pain ear pain frontal headache fever coughing up sputum sinus congestion.
+VAL_0052,Acute Sinusitis,10,C_patient_reports,the patient reports: sore throat facial pain ear pain frontal headache fever coughing up sputum sinus congestion.
+VAL_0052,Acute Sinusitis,10,D_sentence_case,Sore throat facial pain ear pain frontal headache fever coughing up sputum sinus congestion
+VAL_0062,Adjustment Reaction,12,A_original,depression insomnia hostile behavior restlessness excessive anger delusions or hallucinations
+VAL_0062,Adjustment Reaction,12,B_period,depression insomnia hostile behavior restlessness excessive anger delusions or hallucinations.
+VAL_0062,Adjustment Reaction,12,C_patient_reports,the patient reports: depression insomnia hostile behavior restlessness excessive anger delusions or hallucinations.
+VAL_0062,Adjustment Reaction,12,D_sentence_case,Depression insomnia hostile behavior restlessness excessive anger delusions or hallucinations
+VAL_0077,Allergy,15,A_original,cough skin swelling abnormal appearing skin fluid retention swollen eye
+VAL_0077,Allergy,15,B_period,cough skin swelling abnormal appearing skin fluid retention swollen eye.
+VAL_0077,Allergy,15,C_patient_reports,the patient reports: cough skin swelling abnormal appearing skin fluid retention swollen eye.
+VAL_0077,Allergy,15,D_sentence_case,Cough skin swelling abnormal appearing skin fluid retention swollen eye
+VAL_0082,Angina,16,A_original,dizziness chest tightness palpitations irregular heartbeat hot flashes
+VAL_0082,Angina,16,B_period,dizziness chest tightness palpitations irregular heartbeat hot flashes.
+VAL_0082,Angina,16,C_patient_reports,the patient reports: dizziness chest tightness palpitations irregular heartbeat hot flashes.
+VAL_0082,Angina,16,D_sentence_case,Dizziness chest tightness palpitations irregular heartbeat hot flashes
+VAL_0092,Anxiety,18,A_original,anxiety and nervousness depression depressive or psychotic symptoms sharp chest pain insomnia palpitations headache fears and phobias
+VAL_0092,Anxiety,18,B_period,anxiety and nervousness depression depressive or psychotic symptoms sharp chest pain insomnia palpitations headache fears and phobias.
+VAL_0092,Anxiety,18,C_patient_reports,the patient reports: anxiety and nervousness depression depressive or psychotic symptoms sharp chest pain insomnia palpitations headache fears and phobias.
+VAL_0092,Anxiety,18,D_sentence_case,Anxiety and nervousness depression depressive or psychotic symptoms sharp chest pain insomnia palpitations headache fears and phobias
+VAL_0097,Aortic Valve Disease,19,A_original,sharp chest pain irregular heartbeat peripheral edema lymphedema
+VAL_0097,Aortic Valve Disease,19,B_period,sharp chest pain irregular heartbeat peripheral edema lymphedema.
+VAL_0097,Aortic Valve Disease,19,C_patient_reports,the patient reports: sharp chest pain irregular heartbeat peripheral edema lymphedema.
+VAL_0097,Aortic Valve Disease,19,D_sentence_case,Sharp chest pain irregular heartbeat peripheral edema lymphedema
+VAL_0117,Asthma,23,A_original,shortness of breath cough wheezing coughing up sputum coryza allergic reaction
+VAL_0117,Asthma,23,B_period,shortness of breath cough wheezing coughing up sputum coryza allergic reaction.
+VAL_0117,Asthma,23,C_patient_reports,the patient reports: shortness of breath cough wheezing coughing up sputum coryza allergic reaction.
+VAL_0117,Asthma,23,D_sentence_case,Shortness of breath cough wheezing coughing up sputum coryza allergic reaction
+VAL_0127,Attention Deficit Hyperactivity Disorder (Adhd),25,A_original,depression lack of growth hostile behavior drug abuse restlessness temper problems
+VAL_0127,Attention Deficit Hyperactivity Disorder (Adhd),25,B_period,depression lack of growth hostile behavior drug abuse restlessness temper problems.
+VAL_0127,Attention Deficit Hyperactivity Disorder (Adhd),25,C_patient_reports,the patient reports: depression lack of growth hostile behavior drug abuse restlessness temper problems.
+VAL_0127,Attention Deficit Hyperactivity Disorder (Adhd),25,D_sentence_case,Depression lack of growth hostile behavior drug abuse restlessness temper problems
+VAL_0132,Autism,26,A_original,difficulty speaking lack of growth hostile behavior seizures constipation temper problems long menstrual periods
+VAL_0132,Autism,26,B_period,difficulty speaking lack of growth hostile behavior seizures constipation temper problems long menstrual periods.
+VAL_0132,Autism,26,C_patient_reports,the patient reports: difficulty speaking lack of growth hostile behavior seizures constipation temper problems long menstrual periods.
+VAL_0132,Autism,26,D_sentence_case,Difficulty speaking lack of growth hostile behavior seizures constipation temper problems long menstrual periods
+VAL_0147,Benign Paroxysmal Positional Vertical (Bppv),29,A_original,dizziness irregular heartbeat vomiting headache problems with movement
+VAL_0147,Benign Paroxysmal Positional Vertical (Bppv),29,B_period,dizziness irregular heartbeat vomiting headache problems with movement.
+VAL_0147,Benign Paroxysmal Positional Vertical (Bppv),29,C_patient_reports,the patient reports: dizziness irregular heartbeat vomiting headache problems with movement.
+VAL_0147,Benign Paroxysmal Positional Vertical (Bppv),29,D_sentence_case,Dizziness irregular heartbeat vomiting headache problems with movement
+VAL_0152,Benign Prostatic Hyperplasia (Bph),30,A_original,retention of urine swelling of scrotum pain in testicles frequent urination blood in urine impotence symptoms of prostate excessive urination at night hesitancy
+VAL_0152,Benign Prostatic Hyperplasia (Bph),30,B_period,retention of urine swelling of scrotum pain in testicles frequent urination blood in urine impotence symptoms of prostate excessive urination at night hesitancy.
+VAL_0152,Benign Prostatic Hyperplasia (Bph),30,C_patient_reports,the patient reports: retention of urine swelling of scrotum pain in testicles frequent urination blood in urine impotence symptoms of prostate excessive urination at night hesitancy.
+VAL_0152,Benign Prostatic Hyperplasia (Bph),30,D_sentence_case,Retention of urine swelling of scrotum pain in testicles frequent urination blood in urine impotence symptoms of prostate excessive urination at night hesitancy
+VAL_0157,Benign Vaginal Discharge (Leukorrhea),31,A_original,sharp abdominal pain burning abdominal pain vaginal redness problems during pregnancy
+VAL_0157,Benign Vaginal Discharge (Leukorrhea),31,B_period,sharp abdominal pain burning abdominal pain vaginal redness problems during pregnancy.
+VAL_0157,Benign Vaginal Discharge (Leukorrhea),31,C_patient_reports,the patient reports: sharp abdominal pain burning abdominal pain vaginal redness problems during pregnancy.
+VAL_0157,Benign Vaginal Discharge (Leukorrhea),31,D_sentence_case,Sharp abdominal pain burning abdominal pain vaginal redness problems during pregnancy
+VAL_0162,Bipolar Disorder,32,A_original,abusing alcohol excessive anger delusions or hallucinations temper problems fears and phobias obsessions and compulsions
+VAL_0162,Bipolar Disorder,32,B_period,abusing alcohol excessive anger delusions or hallucinations temper problems fears and phobias obsessions and compulsions.
+VAL_0162,Bipolar Disorder,32,C_patient_reports,the patient reports: abusing alcohol excessive anger delusions or hallucinations temper problems fears and phobias obsessions and compulsions.
+VAL_0162,Bipolar Disorder,32,D_sentence_case,Abusing alcohol excessive anger delusions or hallucinations temper problems fears and phobias obsessions and compulsions
+VAL_0172,Blepharitis,34,A_original,symptoms of eye spots or clouds in vision itchiness of eye eyelid swelling
+VAL_0172,Blepharitis,34,B_period,symptoms of eye spots or clouds in vision itchiness of eye eyelid swelling.
+VAL_0172,Blepharitis,34,C_patient_reports,the patient reports: symptoms of eye spots or clouds in vision itchiness of eye eyelid swelling.
+VAL_0172,Blepharitis,34,D_sentence_case,Symptoms of eye spots or clouds in vision itchiness of eye eyelid swelling
+VAL_0182,Breast Infection (Mastitis),36,A_original,skin growth fever chills pain or soreness of breast lump or mass of breast postpartum problems of the breast
+VAL_0182,Breast Infection (Mastitis),36,B_period,skin growth fever chills pain or soreness of breast lump or mass of breast postpartum problems of the breast.
+VAL_0182,Breast Infection (Mastitis),36,C_patient_reports,the patient reports: skin growth fever chills pain or soreness of breast lump or mass of breast postpartum problems of the breast.
+VAL_0182,Breast Infection (Mastitis),36,D_sentence_case,Skin growth fever chills pain or soreness of breast lump or mass of breast postpartum problems of the breast
+VAL_0202,Carpal Tunnel Syndrome,40,A_original,hand or finger swelling arm pain loss of sensation paresthesia arm weakness
+VAL_0202,Carpal Tunnel Syndrome,40,B_period,hand or finger swelling arm pain loss of sensation paresthesia arm weakness.
+VAL_0202,Carpal Tunnel Syndrome,40,C_patient_reports,the patient reports: hand or finger swelling arm pain loss of sensation paresthesia arm weakness.
+VAL_0202,Carpal Tunnel Syndrome,40,D_sentence_case,Hand or finger swelling arm pain loss of sensation paresthesia arm weakness
+VAL_0232,Choledocholithiasis,46,A_original,sharp chest pain jaundice sharp abdominal pain vomiting decreased appetite side pain upper abdominal pain
+VAL_0232,Choledocholithiasis,46,B_period,sharp chest pain jaundice sharp abdominal pain vomiting decreased appetite side pain upper abdominal pain.
+VAL_0232,Choledocholithiasis,46,C_patient_reports,the patient reports: sharp chest pain jaundice sharp abdominal pain vomiting decreased appetite side pain upper abdominal pain.
+VAL_0232,Choledocholithiasis,46,D_sentence_case,Sharp chest pain jaundice sharp abdominal pain vomiting decreased appetite side pain upper abdominal pain
+VAL_0247,Chronic Glaucoma,49,A_original,white discharge from eye symptoms of eye pain in eye itchiness of eye mass on eyelid
+VAL_0247,Chronic Glaucoma,49,B_period,white discharge from eye symptoms of eye pain in eye itchiness of eye mass on eyelid.
+VAL_0247,Chronic Glaucoma,49,C_patient_reports,the patient reports: white discharge from eye symptoms of eye pain in eye itchiness of eye mass on eyelid.
+VAL_0247,Chronic Glaucoma,49,D_sentence_case,White discharge from eye symptoms of eye pain in eye itchiness of eye mass on eyelid
+VAL_0297,Conjunctivitis,59,A_original,cough white discharge from eye pain in eye itchiness of eye fever
+VAL_0297,Conjunctivitis,59,B_period,cough white discharge from eye pain in eye itchiness of eye fever.
+VAL_0297,Conjunctivitis,59,C_patient_reports,the patient reports: cough white discharge from eye pain in eye itchiness of eye fever.
+VAL_0297,Conjunctivitis,59,D_sentence_case,Cough white discharge from eye pain in eye itchiness of eye fever
+VAL_0302,Conjunctivitis Due To Allergy,60,A_original,cough nasal congestion eye redness itchiness of eye allergic reaction swollen eye sneezing
+VAL_0302,Conjunctivitis Due To Allergy,60,B_period,cough nasal congestion eye redness itchiness of eye allergic reaction swollen eye sneezing.
+VAL_0302,Conjunctivitis Due To Allergy,60,C_patient_reports,the patient reports: cough nasal congestion eye redness itchiness of eye allergic reaction swollen eye sneezing.
+VAL_0302,Conjunctivitis Due To Allergy,60,D_sentence_case,Cough nasal congestion eye redness itchiness of eye allergic reaction swollen eye sneezing
+VAL_0322,Corneal Abrasion,64,A_original,white discharge from eye pain in eye foreign body sensation in eye itchiness of eye eyelid swelling
+VAL_0322,Corneal Abrasion,64,B_period,white discharge from eye pain in eye foreign body sensation in eye itchiness of eye eyelid swelling.
+VAL_0322,Corneal Abrasion,64,C_patient_reports,the patient reports: white discharge from eye pain in eye foreign body sensation in eye itchiness of eye eyelid swelling.
+VAL_0322,Corneal Abrasion,64,D_sentence_case,White discharge from eye pain in eye foreign body sensation in eye itchiness of eye eyelid swelling
+VAL_0347,Delirium,69,A_original,depressive or psychotic symptoms problems with movement slurring words disturbance of memory delusions or hallucinations
+VAL_0347,Delirium,69,B_period,depressive or psychotic symptoms problems with movement slurring words disturbance of memory delusions or hallucinations.
+VAL_0347,Delirium,69,C_patient_reports,the patient reports: depressive or psychotic symptoms problems with movement slurring words disturbance of memory delusions or hallucinations.
+VAL_0347,Delirium,69,D_sentence_case,Depressive or psychotic symptoms problems with movement slurring words disturbance of memory delusions or hallucinations
+VAL_0357,Dental Caries,71,A_original,skin swelling facial pain peripheral edema ear pain jaw swelling gum pain skin irritation pain in gums
+VAL_0357,Dental Caries,71,B_period,skin swelling facial pain peripheral edema ear pain jaw swelling gum pain skin irritation pain in gums.
+VAL_0357,Dental Caries,71,C_patient_reports,the patient reports: skin swelling facial pain peripheral edema ear pain jaw swelling gum pain skin irritation pain in gums.
+VAL_0357,Dental Caries,71,D_sentence_case,Skin swelling facial pain peripheral edema ear pain jaw swelling gum pain skin irritation pain in gums
+VAL_0362,Depression,72,A_original,anxiety and nervousness depression disturbance of memory delusions or hallucinations
+VAL_0362,Depression,72,B_period,anxiety and nervousness depression disturbance of memory delusions or hallucinations.
+VAL_0362,Depression,72,C_patient_reports,the patient reports: anxiety and nervousness depression disturbance of memory delusions or hallucinations.
+VAL_0362,Depression,72,D_sentence_case,Anxiety and nervousness depression disturbance of memory delusions or hallucinations
+VAL_0367,Dermatitis Due To Sun Exposure,73,A_original,lack of growth irregular appearing scalp skin dryness peeling scaliness or roughness skin rash
+VAL_0367,Dermatitis Due To Sun Exposure,73,B_period,lack of growth irregular appearing scalp skin dryness peeling scaliness or roughness skin rash.
+VAL_0367,Dermatitis Due To Sun Exposure,73,C_patient_reports,the patient reports: lack of growth irregular appearing scalp skin dryness peeling scaliness or roughness skin rash.
+VAL_0367,Dermatitis Due To Sun Exposure,73,D_sentence_case,Lack of growth irregular appearing scalp skin dryness peeling scaliness or roughness skin rash
+VAL_0372,Developmental Disability,74,A_original,depressive or psychotic symptoms hostile behavior restlessness temper problems obsessions and compulsions
+VAL_0372,Developmental Disability,74,B_period,depressive or psychotic symptoms hostile behavior restlessness temper problems obsessions and compulsions.
+VAL_0372,Developmental Disability,74,C_patient_reports,the patient reports: depressive or psychotic symptoms hostile behavior restlessness temper problems obsessions and compulsions.
+VAL_0372,Developmental Disability,74,D_sentence_case,Depressive or psychotic symptoms hostile behavior restlessness temper problems obsessions and compulsions
+VAL_0397,Diabetic Retinopathy,79,A_original,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye
+VAL_0397,Diabetic Retinopathy,79,B_period,symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.
+VAL_0397,Diabetic Retinopathy,79,C_patient_reports,the patient reports: symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye.
+VAL_0397,Diabetic Retinopathy,79,D_sentence_case,Symptoms of eye abnormal movement of eyelid foreign body sensation in eye itchiness of eye
+VAL_0412,Diverticulitis,82,A_original,sharp abdominal pain side pain fever
+VAL_0412,Diverticulitis,82,B_period,sharp abdominal pain side pain fever.
+VAL_0412,Diverticulitis,82,C_patient_reports,the patient reports: sharp abdominal pain side pain fever.
+VAL_0412,Diverticulitis,82,D_sentence_case,Sharp abdominal pain side pain fever
+VAL_0432,Drug Reaction,86,A_original,dizziness throat swelling headache abnormal appearing skin allergic reaction itching of skin skin rash
+VAL_0432,Drug Reaction,86,B_period,dizziness throat swelling headache abnormal appearing skin allergic reaction itching of skin skin rash.
+VAL_0432,Drug Reaction,86,C_patient_reports,the patient reports: dizziness throat swelling headache abnormal appearing skin allergic reaction itching of skin skin rash.
+VAL_0432,Drug Reaction,86,D_sentence_case,Dizziness throat swelling headache abnormal appearing skin allergic reaction itching of skin skin rash
+VAL_0448,Ear Drum Damage,89,A_original,cough nasal congestion ear pain ringing in ear bleeding from ear
+VAL_0448,Ear Drum Damage,89,B_period,cough nasal congestion ear pain ringing in ear bleeding from ear.
+VAL_0448,Ear Drum Damage,89,C_patient_reports,the patient reports: cough nasal congestion ear pain ringing in ear bleeding from ear.
+VAL_0448,Ear Drum Damage,89,D_sentence_case,Cough nasal congestion ear pain ringing in ear bleeding from ear
+VAL_0457,Eating Disorder,91,A_original,depression acne or pimples
+VAL_0457,Eating Disorder,91,B_period,depression acne or pimples.
+VAL_0457,Eating Disorder,91,C_patient_reports,the patient reports: depression acne or pimples.
+VAL_0457,Eating Disorder,91,D_sentence_case,Depression acne or pimples
+VAL_0462,Eczema,92,A_original,acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation
+VAL_0462,Eczema,92,B_period,acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation.
+VAL_0462,Eczema,92,C_patient_reports,the patient reports: acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation.
+VAL_0462,Eczema,92,D_sentence_case,Acne or pimples irregular appearing scalp skin dryness peeling scaliness or roughness skin irritation
+VAL_0467,Envenomation From Spider Or Animal Bite,93,A_original,skin swelling abnormal appearing skin foot or toe swelling allergic reaction fluid retention
+VAL_0467,Envenomation From Spider Or Animal Bite,93,B_period,skin swelling abnormal appearing skin foot or toe swelling allergic reaction fluid retention.
+VAL_0467,Envenomation From Spider Or Animal Bite,93,C_patient_reports,the patient reports: skin swelling abnormal appearing skin foot or toe swelling allergic reaction fluid retention.
+VAL_0467,Envenomation From Spider Or Animal Bite,93,D_sentence_case,Skin swelling abnormal appearing skin foot or toe swelling allergic reaction fluid retention
+VAL_0488,Eustachian Tube Dysfunction (Ear Disorder),97,A_original,sore throat diminished hearing ringing in ear abnormal breathing sounds swollen or red tonsils
+VAL_0488,Eustachian Tube Dysfunction (Ear Disorder),97,B_period,sore throat diminished hearing ringing in ear abnormal breathing sounds swollen or red tonsils.
+VAL_0488,Eustachian Tube Dysfunction (Ear Disorder),97,C_patient_reports,the patient reports: sore throat diminished hearing ringing in ear abnormal breathing sounds swollen or red tonsils.
+VAL_0488,Eustachian Tube Dysfunction (Ear Disorder),97,D_sentence_case,Sore throat diminished hearing ringing in ear abnormal breathing sounds swollen or red tonsils
+VAL_0517,Fracture Of The Facial Bones,103,A_original,abusing alcohol facial pain pain in eye peripheral edema swollen eye redness in or around nose
+VAL_0517,Fracture Of The Facial Bones,103,B_period,abusing alcohol facial pain pain in eye peripheral edema swollen eye redness in or around nose.
+VAL_0517,Fracture Of The Facial Bones,103,C_patient_reports,the patient reports: abusing alcohol facial pain pain in eye peripheral edema swollen eye redness in or around nose.
+VAL_0517,Fracture Of The Facial Bones,103,D_sentence_case,Abusing alcohol facial pain pain in eye peripheral edema swollen eye redness in or around nose
+VAL_0522,Fracture Of The Leg,104,A_original,hip pain knee swelling problems with movement ankle swelling
+VAL_0522,Fracture Of The Leg,104,B_period,hip pain knee swelling problems with movement ankle swelling.
+VAL_0522,Fracture Of The Leg,104,C_patient_reports,the patient reports: hip pain knee swelling problems with movement ankle swelling.
+VAL_0522,Fracture Of The Leg,104,D_sentence_case,Hip pain knee swelling problems with movement ankle swelling
+VAL_0547,Gallstone,109,A_original,sharp chest pain sharp abdominal pain heartburn side pain regurgitation 1
+VAL_0547,Gallstone,109,B_period,sharp chest pain sharp abdominal pain heartburn side pain regurgitation 1.
+VAL_0547,Gallstone,109,C_patient_reports,the patient reports: sharp chest pain sharp abdominal pain heartburn side pain regurgitation 1.
+VAL_0547,Gallstone,109,D_sentence_case,Sharp chest pain sharp abdominal pain heartburn side pain regurgitation 1
+VAL_0562,Gastroduodenal Ulcer,112,A_original,sharp chest pain blood in stool vomiting upper abdominal pain changes in stool appearance
+VAL_0562,Gastroduodenal Ulcer,112,B_period,sharp chest pain blood in stool vomiting upper abdominal pain changes in stool appearance.
+VAL_0562,Gastroduodenal Ulcer,112,C_patient_reports,the patient reports: sharp chest pain blood in stool vomiting upper abdominal pain changes in stool appearance.
+VAL_0562,Gastroduodenal Ulcer,112,D_sentence_case,Sharp chest pain blood in stool vomiting upper abdominal pain changes in stool appearance
+VAL_0587,Gout,117,A_original,wrist pain hand or finger swelling wrist swelling knee pain leg swelling foot or toe swelling ankle swelling
+VAL_0587,Gout,117,B_period,wrist pain hand or finger swelling wrist swelling knee pain leg swelling foot or toe swelling ankle swelling.
+VAL_0587,Gout,117,C_patient_reports,the patient reports: wrist pain hand or finger swelling wrist swelling knee pain leg swelling foot or toe swelling ankle swelling.
+VAL_0587,Gout,117,D_sentence_case,Wrist pain hand or finger swelling wrist swelling knee pain leg swelling foot or toe swelling ankle swelling
+VAL_0592,Gum Disease,118,A_original,toothache facial pain peripheral edema ear pain jaw swelling fever
+VAL_0592,Gum Disease,118,B_period,toothache facial pain peripheral edema ear pain jaw swelling fever.
+VAL_0592,Gum Disease,118,C_patient_reports,the patient reports: toothache facial pain peripheral edema ear pain jaw swelling fever.
+VAL_0592,Gum Disease,118,D_sentence_case,Toothache facial pain peripheral edema ear pain jaw swelling fever
+VAL_0602,Heart Block,120,A_original,palpitations fainting
+VAL_0602,Heart Block,120,B_period,palpitations fainting.
+VAL_0602,Heart Block,120,C_patient_reports,the patient reports: palpitations fainting.
+VAL_0602,Heart Block,120,D_sentence_case,Palpitations fainting
+VAL_0607,Heart Failure,121,A_original,chest tightness palpitations cough weight gain weakness difficulty breathing
+VAL_0607,Heart Failure,121,B_period,chest tightness palpitations cough weight gain weakness difficulty breathing.
+VAL_0607,Heart Failure,121,C_patient_reports,the patient reports: chest tightness palpitations cough weight gain weakness difficulty breathing.
+VAL_0607,Heart Failure,121,D_sentence_case,Chest tightness palpitations cough weight gain weakness difficulty breathing
+VAL_0612,Hemangioma,122,A_original,skin swelling skin lesion lymphedema skin dryness peeling scaliness or roughness
+VAL_0612,Hemangioma,122,B_period,skin swelling skin lesion lymphedema skin dryness peeling scaliness or roughness.
+VAL_0612,Hemangioma,122,C_patient_reports,the patient reports: skin swelling skin lesion lymphedema skin dryness peeling scaliness or roughness.
+VAL_0612,Hemangioma,122,D_sentence_case,Skin swelling skin lesion lymphedema skin dryness peeling scaliness or roughness
+VAL_0617,Hemiplegia,123,A_original,abnormal involuntary movements headache loss of sensation seizures
+VAL_0617,Hemiplegia,123,B_period,abnormal involuntary movements headache loss of sensation seizures.
+VAL_0617,Hemiplegia,123,C_patient_reports,the patient reports: abnormal involuntary movements headache loss of sensation seizures.
+VAL_0617,Hemiplegia,123,D_sentence_case,Abnormal involuntary movements headache loss of sensation seizures
+VAL_0622,Hemorrhoids,124,A_original,blood in stool pain of the anus lower body pain rectal bleeding
+VAL_0622,Hemorrhoids,124,B_period,blood in stool pain of the anus lower body pain rectal bleeding.
+VAL_0622,Hemorrhoids,124,C_patient_reports,the patient reports: blood in stool pain of the anus lower body pain rectal bleeding.
+VAL_0622,Hemorrhoids,124,D_sentence_case,Blood in stool pain of the anus lower body pain rectal bleeding
+VAL_0632,Herpangina,126,A_original,insomnia sore throat vomiting swollen lymph nodes fever skin rash
+VAL_0632,Herpangina,126,B_period,insomnia sore throat vomiting swollen lymph nodes fever skin rash.
+VAL_0632,Herpangina,126,C_patient_reports,the patient reports: insomnia sore throat vomiting swollen lymph nodes fever skin rash.
+VAL_0632,Herpangina,126,D_sentence_case,Insomnia sore throat vomiting swollen lymph nodes fever skin rash
+VAL_0648,Hyperkalemia,129,A_original,depressive or psychotic symptoms sharp chest pain dizziness difficulty in swallowing vomiting nausea
+VAL_0648,Hyperkalemia,129,B_period,depressive or psychotic symptoms sharp chest pain dizziness difficulty in swallowing vomiting nausea.
+VAL_0648,Hyperkalemia,129,C_patient_reports,the patient reports: depressive or psychotic symptoms sharp chest pain dizziness difficulty in swallowing vomiting nausea.
+VAL_0648,Hyperkalemia,129,D_sentence_case,Depressive or psychotic symptoms sharp chest pain dizziness difficulty in swallowing vomiting nausea
+VAL_0672,Hyponatremia,134,A_original,shortness of breath sharp chest pain fainting vomiting nausea weakness
+VAL_0672,Hyponatremia,134,B_period,shortness of breath sharp chest pain fainting vomiting nausea weakness.
+VAL_0672,Hyponatremia,134,C_patient_reports,the patient reports: shortness of breath sharp chest pain fainting vomiting nausea weakness.
+VAL_0672,Hyponatremia,134,D_sentence_case,Shortness of breath sharp chest pain fainting vomiting nausea weakness
+VAL_0682,Idiopathic Absence Of Menstruation,136,A_original,sharp abdominal pain nausea vaginal itching lower abdominal pain pelvic pain pain or soreness of breast long menstrual periods
+VAL_0682,Idiopathic Absence Of Menstruation,136,B_period,sharp abdominal pain nausea vaginal itching lower abdominal pain pelvic pain pain or soreness of breast long menstrual periods.
+VAL_0682,Idiopathic Absence Of Menstruation,136,C_patient_reports,the patient reports: sharp abdominal pain nausea vaginal itching lower abdominal pain pelvic pain pain or soreness of breast long menstrual periods.
+VAL_0682,Idiopathic Absence Of Menstruation,136,D_sentence_case,Sharp abdominal pain nausea vaginal itching lower abdominal pain pelvic pain pain or soreness of breast long menstrual periods
+VAL_0687,Idiopathic Excessive Menstruation,137,A_original,sharp abdominal pain vaginal discharge blood clots during menstrual periods long menstrual periods heavy menstrual flow unpredictable menstruation
+VAL_0687,Idiopathic Excessive Menstruation,137,B_period,sharp abdominal pain vaginal discharge blood clots during menstrual periods long menstrual periods heavy menstrual flow unpredictable menstruation.
+VAL_0687,Idiopathic Excessive Menstruation,137,C_patient_reports,the patient reports: sharp abdominal pain vaginal discharge blood clots during menstrual periods long menstrual periods heavy menstrual flow unpredictable menstruation.
+VAL_0687,Idiopathic Excessive Menstruation,137,D_sentence_case,Sharp abdominal pain vaginal discharge blood clots during menstrual periods long menstrual periods heavy menstrual flow unpredictable menstruation
+VAL_0712,Indigestion,142,A_original,sharp chest pain diarrhea heartburn
+VAL_0712,Indigestion,142,B_period,sharp chest pain diarrhea heartburn.
+VAL_0712,Indigestion,142,C_patient_reports,the patient reports: sharp chest pain diarrhea heartburn.
+VAL_0712,Indigestion,142,D_sentence_case,Sharp chest pain diarrhea heartburn
+VAL_0732,Injury To The Arm,146,A_original,hand or finger pain wrist pain arm pain wrist swelling arm stiffness or tightness arm swelling elbow pain loss of sensation joint pain elbow swelling
+VAL_0732,Injury To The Arm,146,B_period,hand or finger pain wrist pain arm pain wrist swelling arm stiffness or tightness arm swelling elbow pain loss of sensation joint pain elbow swelling.
+VAL_0732,Injury To The Arm,146,C_patient_reports,the patient reports: hand or finger pain wrist pain arm pain wrist swelling arm stiffness or tightness arm swelling elbow pain loss of sensation joint pain elbow swelling.
+VAL_0732,Injury To The Arm,146,D_sentence_case,Hand or finger pain wrist pain arm pain wrist swelling arm stiffness or tightness arm swelling elbow pain loss of sensation joint pain elbow swelling
+VAL_0737,Injury To The Face,147,A_original,diminished hearing headache facial pain neck pain ear pain neck stiffness or tightness nosebleed mouth pain
+VAL_0737,Injury To The Face,147,B_period,diminished hearing headache facial pain neck pain ear pain neck stiffness or tightness nosebleed mouth pain.
+VAL_0737,Injury To The Face,147,C_patient_reports,the patient reports: diminished hearing headache facial pain neck pain ear pain neck stiffness or tightness nosebleed mouth pain.
+VAL_0737,Injury To The Face,147,D_sentence_case,Diminished hearing headache facial pain neck pain ear pain neck stiffness or tightness nosebleed mouth pain
+VAL_0747,Injury To The Shoulder,149,A_original,arm pain bones are painful elbow pain shoulder stiffness or tightness muscle cramps contractures or spasms
+VAL_0747,Injury To The Shoulder,149,B_period,arm pain bones are painful elbow pain shoulder stiffness or tightness muscle cramps contractures or spasms.
+VAL_0747,Injury To The Shoulder,149,C_patient_reports,the patient reports: arm pain bones are painful elbow pain shoulder stiffness or tightness muscle cramps contractures or spasms.
+VAL_0747,Injury To The Shoulder,149,D_sentence_case,Arm pain bones are painful elbow pain shoulder stiffness or tightness muscle cramps contractures or spasms
+VAL_0757,Insect Bite,151,A_original,skin swelling hand or finger swelling abnormal appearing skin skin lesion leg swelling fluid retention itching of skin skin rash
+VAL_0757,Insect Bite,151,B_period,skin swelling hand or finger swelling abnormal appearing skin skin lesion leg swelling fluid retention itching of skin skin rash.
+VAL_0757,Insect Bite,151,C_patient_reports,the patient reports: skin swelling hand or finger swelling abnormal appearing skin skin lesion leg swelling fluid retention itching of skin skin rash.
+VAL_0757,Insect Bite,151,D_sentence_case,Skin swelling hand or finger swelling abnormal appearing skin skin lesion leg swelling fluid retention itching of skin skin rash
+VAL_0767,Intestinal Obstruction,153,A_original,retention of urine vomiting vaginal itching pain of the anus
+VAL_0767,Intestinal Obstruction,153,B_period,retention of urine vomiting vaginal itching pain of the anus.
+VAL_0767,Intestinal Obstruction,153,C_patient_reports,the patient reports: retention of urine vomiting vaginal itching pain of the anus.
+VAL_0767,Intestinal Obstruction,153,D_sentence_case,Retention of urine vomiting vaginal itching pain of the anus
+VAL_0772,Intracerebral Hemorrhage,154,A_original,depressive or psychotic symptoms dizziness vomiting headache diminished vision blindness
+VAL_0772,Intracerebral Hemorrhage,154,B_period,depressive or psychotic symptoms dizziness vomiting headache diminished vision blindness.
+VAL_0772,Intracerebral Hemorrhage,154,C_patient_reports,the patient reports: depressive or psychotic symptoms dizziness vomiting headache diminished vision blindness.
+VAL_0772,Intracerebral Hemorrhage,154,D_sentence_case,Depressive or psychotic symptoms dizziness vomiting headache diminished vision blindness
+VAL_0792,Ischemic Heart Disease,158,A_original,shortness of breath palpitations throat feels tight lymphedema
+VAL_0792,Ischemic Heart Disease,158,B_period,shortness of breath palpitations throat feels tight lymphedema.
+VAL_0792,Ischemic Heart Disease,158,C_patient_reports,the patient reports: shortness of breath palpitations throat feels tight lymphedema.
+VAL_0792,Ischemic Heart Disease,158,D_sentence_case,Shortness of breath palpitations throat feels tight lymphedema
+VAL_0817,Labyrinthitis,163,A_original,dizziness headache loss of sensation
+VAL_0817,Labyrinthitis,163,B_period,dizziness headache loss of sensation.
+VAL_0817,Labyrinthitis,163,C_patient_reports,the patient reports: dizziness headache loss of sensation.
+VAL_0817,Labyrinthitis,163,D_sentence_case,Dizziness headache loss of sensation
+VAL_0827,Lipoma,165,A_original,skin swelling groin mass abnormal appearing skin skin growth neck mass bones are painful arm lump or mass
+VAL_0827,Lipoma,165,B_period,skin swelling groin mass abnormal appearing skin skin growth neck mass bones are painful arm lump or mass.
+VAL_0827,Lipoma,165,C_patient_reports,the patient reports: skin swelling groin mass abnormal appearing skin skin growth neck mass bones are painful arm lump or mass.
+VAL_0827,Lipoma,165,D_sentence_case,Skin swelling groin mass abnormal appearing skin skin growth neck mass bones are painful arm lump or mass
+VAL_0857,Marijuana Abuse,171,A_original,abusing alcohol delusions or hallucinations temper problems low self esteem
+VAL_0857,Marijuana Abuse,171,B_period,abusing alcohol delusions or hallucinations temper problems low self esteem.
+VAL_0857,Marijuana Abuse,171,C_patient_reports,the patient reports: abusing alcohol delusions or hallucinations temper problems low self esteem.
+VAL_0857,Marijuana Abuse,171,D_sentence_case,Abusing alcohol delusions or hallucinations temper problems low self esteem
+VAL_0877,Mononeuritis,175,A_original,leg pain hand or finger pain ankle pain elbow pain shoulder pain
+VAL_0877,Mononeuritis,175,B_period,leg pain hand or finger pain ankle pain elbow pain shoulder pain.
+VAL_0877,Mononeuritis,175,C_patient_reports,the patient reports: leg pain hand or finger pain ankle pain elbow pain shoulder pain.
+VAL_0877,Mononeuritis,175,D_sentence_case,Leg pain hand or finger pain ankle pain elbow pain shoulder pain
+VAL_0907,Noninfectious Gastroenteritis,181,A_original,sharp abdominal pain nausea burning abdominal pain fever chills fluid retention
+VAL_0907,Noninfectious Gastroenteritis,181,B_period,sharp abdominal pain nausea burning abdominal pain fever chills fluid retention.
+VAL_0907,Noninfectious Gastroenteritis,181,C_patient_reports,the patient reports: sharp abdominal pain nausea burning abdominal pain fever chills fluid retention.
+VAL_0907,Noninfectious Gastroenteritis,181,D_sentence_case,Sharp abdominal pain nausea burning abdominal pain fever chills fluid retention
+VAL_0920,Obsessive Compulsive Disorder (Ocd),183,A_original,anxiety and nervousness lack of growth hostile behavior temper problems low self esteem
+VAL_0920,Obsessive Compulsive Disorder (Ocd),183,B_period,anxiety and nervousness lack of growth hostile behavior temper problems low self esteem.
+VAL_0920,Obsessive Compulsive Disorder (Ocd),183,C_patient_reports,the patient reports: anxiety and nervousness lack of growth hostile behavior temper problems low self esteem.
+VAL_0920,Obsessive Compulsive Disorder (Ocd),183,D_sentence_case,Anxiety and nervousness lack of growth hostile behavior temper problems low self esteem
+VAL_0932,Oppositional Disorder,186,A_original,depressive or psychotic symptoms fainting excessive anger temper problems low urine output
+VAL_0932,Oppositional Disorder,186,B_period,depressive or psychotic symptoms fainting excessive anger temper problems low urine output.
+VAL_0932,Oppositional Disorder,186,C_patient_reports,the patient reports: depressive or psychotic symptoms fainting excessive anger temper problems low urine output.
+VAL_0932,Oppositional Disorder,186,D_sentence_case,Depressive or psychotic symptoms fainting excessive anger temper problems low urine output
+VAL_0942,Oral Thrush (Yeast Infection),188,A_original,cough nasal congestion fever skin rash mouth pain
+VAL_0942,Oral Thrush (Yeast Infection),188,B_period,cough nasal congestion fever skin rash mouth pain.
+VAL_0942,Oral Thrush (Yeast Infection),188,C_patient_reports,the patient reports: cough nasal congestion fever skin rash mouth pain.
+VAL_0942,Oral Thrush (Yeast Infection),188,D_sentence_case,Cough nasal congestion fever skin rash mouth pain
+VAL_0947,Osteoarthritis,189,A_original,hand or finger pain back pain ankle pain knee weakness
+VAL_0947,Osteoarthritis,189,B_period,hand or finger pain back pain ankle pain knee weakness.
+VAL_0947,Osteoarthritis,189,C_patient_reports,the patient reports: hand or finger pain back pain ankle pain knee weakness.
+VAL_0947,Osteoarthritis,189,D_sentence_case,Hand or finger pain back pain ankle pain knee weakness
+VAL_0953,Otitis Externa (Swimmer'S Ear),190,A_original,sore throat diminished hearing facial pain itchy ear s fluid in ear fever
+VAL_0953,Otitis Externa (Swimmer'S Ear),190,B_period,sore throat diminished hearing facial pain itchy ear s fluid in ear fever.
+VAL_0953,Otitis Externa (Swimmer'S Ear),190,C_patient_reports,the patient reports: sore throat diminished hearing facial pain itchy ear s fluid in ear fever.
+VAL_0953,Otitis Externa (Swimmer'S Ear),190,D_sentence_case,Sore throat diminished hearing facial pain itchy ear s fluid in ear fever
+VAL_0967,Pain After An Operation,193,A_original,sharp chest pain leg pain back pain neck pain side pain
+VAL_0967,Pain After An Operation,193,B_period,sharp chest pain leg pain back pain neck pain side pain.
+VAL_0967,Pain After An Operation,193,C_patient_reports,the patient reports: sharp chest pain leg pain back pain neck pain side pain.
+VAL_0967,Pain After An Operation,193,D_sentence_case,Sharp chest pain leg pain back pain neck pain side pain
+VAL_0987,Paroxysmal Ventricular Tachycardia,197,A_original,shortness of breath chest tightness fainting increased heart rate fatigue
+VAL_0987,Paroxysmal Ventricular Tachycardia,197,B_period,shortness of breath chest tightness fainting increased heart rate fatigue.
+VAL_0987,Paroxysmal Ventricular Tachycardia,197,C_patient_reports,the patient reports: shortness of breath chest tightness fainting increased heart rate fatigue.
+VAL_0987,Paroxysmal Ventricular Tachycardia,197,D_sentence_case,Shortness of breath chest tightness fainting increased heart rate fatigue
+VAL_0992,Pelvic Inflammatory Disease,198,A_original,suprapubic pain vomiting nausea painful urination burning abdominal pain
+VAL_0992,Pelvic Inflammatory Disease,198,B_period,suprapubic pain vomiting nausea painful urination burning abdominal pain.
+VAL_0992,Pelvic Inflammatory Disease,198,C_patient_reports,the patient reports: suprapubic pain vomiting nausea painful urination burning abdominal pain.
+VAL_0992,Pelvic Inflammatory Disease,198,D_sentence_case,Suprapubic pain vomiting nausea painful urination burning abdominal pain
+VAL_1042,Prostatitis,208,A_original,painful urination impotence
+VAL_1042,Prostatitis,208,B_period,painful urination impotence.
+VAL_1042,Prostatitis,208,C_patient_reports,the patient reports: painful urination impotence.
+VAL_1042,Prostatitis,208,D_sentence_case,Painful urination impotence
+VAL_1057,Pulmonary Congestion,211,A_original,shortness of breath leg swelling weakness fever
+VAL_1057,Pulmonary Congestion,211,B_period,shortness of breath leg swelling weakness fever.
+VAL_1057,Pulmonary Congestion,211,C_patient_reports,the patient reports: shortness of breath leg swelling weakness fever.
+VAL_1057,Pulmonary Congestion,211,D_sentence_case,Shortness of breath leg swelling weakness fever
+VAL_1062,Pulmonary Embolism,212,A_original,shortness of breath chest tightness cough leg pain leg swelling difficulty breathing hemoptysis sweating
+VAL_1062,Pulmonary Embolism,212,B_period,shortness of breath chest tightness cough leg pain leg swelling difficulty breathing hemoptysis sweating.
+VAL_1062,Pulmonary Embolism,212,C_patient_reports,the patient reports: shortness of breath chest tightness cough leg pain leg swelling difficulty breathing hemoptysis sweating.
+VAL_1062,Pulmonary Embolism,212,D_sentence_case,Shortness of breath chest tightness cough leg pain leg swelling difficulty breathing hemoptysis sweating
+VAL_1068,Pulmonary Hypertension,213,A_original,shortness of breath palpitations difficulty breathing fatigue apnea
+VAL_1068,Pulmonary Hypertension,213,B_period,shortness of breath palpitations difficulty breathing fatigue apnea.
+VAL_1068,Pulmonary Hypertension,213,C_patient_reports,the patient reports: shortness of breath palpitations difficulty breathing fatigue apnea.
+VAL_1068,Pulmonary Hypertension,213,D_sentence_case,Shortness of breath palpitations difficulty breathing fatigue apnea
+VAL_1072,Pyelonephritis,214,A_original,suprapubic pain sharp abdominal pain vomiting nausea frequent urination blood in urine back pain side pain
+VAL_1072,Pyelonephritis,214,B_period,suprapubic pain sharp abdominal pain vomiting nausea frequent urination blood in urine back pain side pain.
+VAL_1072,Pyelonephritis,214,C_patient_reports,the patient reports: suprapubic pain sharp abdominal pain vomiting nausea frequent urination blood in urine back pain side pain.
+VAL_1072,Pyelonephritis,214,D_sentence_case,Suprapubic pain sharp abdominal pain vomiting nausea frequent urination blood in urine back pain side pain
+VAL_1093,Rosacea,218,A_original,skin swelling abnormal appearing skin acne or pimples skin growth symptoms of eye skin moles lymphedema
+VAL_1093,Rosacea,218,B_period,skin swelling abnormal appearing skin acne or pimples skin growth symptoms of eye skin moles lymphedema.
+VAL_1093,Rosacea,218,C_patient_reports,the patient reports: skin swelling abnormal appearing skin acne or pimples skin growth symptoms of eye skin moles lymphedema.
+VAL_1093,Rosacea,218,D_sentence_case,Skin swelling abnormal appearing skin acne or pimples skin growth symptoms of eye skin moles lymphedema
+VAL_1097,Schizophrenia,219,A_original,insomnia hostile behavior temper problems fears and phobias low self esteem hysterical behavior
+VAL_1097,Schizophrenia,219,B_period,insomnia hostile behavior temper problems fears and phobias low self esteem hysterical behavior.
+VAL_1097,Schizophrenia,219,C_patient_reports,the patient reports: insomnia hostile behavior temper problems fears and phobias low self esteem hysterical behavior.
+VAL_1097,Schizophrenia,219,D_sentence_case,Insomnia hostile behavior temper problems fears and phobias low self esteem hysterical behavior
+VAL_1102,Sciatica,220,A_original,leg pain low back pain problems with movement loss of sensation leg cramps or spasms lower body pain back cramps or spasms
+VAL_1102,Sciatica,220,B_period,leg pain low back pain problems with movement loss of sensation leg cramps or spasms lower body pain back cramps or spasms.
+VAL_1102,Sciatica,220,C_patient_reports,the patient reports: leg pain low back pain problems with movement loss of sensation leg cramps or spasms lower body pain back cramps or spasms.
+VAL_1102,Sciatica,220,D_sentence_case,Leg pain low back pain problems with movement loss of sensation leg cramps or spasms lower body pain back cramps or spasms
+VAL_1112,Sebaceous Cyst,222,A_original,abnormal appearing skin skin lesion skin moles arm lump or mass
+VAL_1112,Sebaceous Cyst,222,B_period,abnormal appearing skin skin lesion skin moles arm lump or mass.
+VAL_1112,Sebaceous Cyst,222,C_patient_reports,the patient reports: abnormal appearing skin skin lesion skin moles arm lump or mass.
+VAL_1112,Sebaceous Cyst,222,D_sentence_case,Abnormal appearing skin skin lesion skin moles arm lump or mass
+VAL_1152,Skin Cancer,230,A_original,lip swelling abnormal appearing skin skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts
+VAL_1152,Skin Cancer,230,B_period,lip swelling abnormal appearing skin skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts.
+VAL_1152,Skin Cancer,230,C_patient_reports,the patient reports: lip swelling abnormal appearing skin skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts.
+VAL_1152,Skin Cancer,230,D_sentence_case,Lip swelling abnormal appearing skin skin growth irregular appearing scalp skin moles skin dryness peeling scaliness or roughness warts
+VAL_1157,Skin Disorder,231,A_original,skin growth irregular appearing scalp skin moles skin irritation
+VAL_1157,Skin Disorder,231,B_period,skin growth irregular appearing scalp skin moles skin irritation.
+VAL_1157,Skin Disorder,231,C_patient_reports,the patient reports: skin growth irregular appearing scalp skin moles skin irritation.
+VAL_1157,Skin Disorder,231,D_sentence_case,Skin growth irregular appearing scalp skin moles skin irritation
+VAL_1162,Skin Pigmentation Disorder,232,A_original,skin lesion acne or pimples skin growth itching of skin warts skin rash
+VAL_1162,Skin Pigmentation Disorder,232,B_period,skin lesion acne or pimples skin growth itching of skin warts skin rash.
+VAL_1162,Skin Pigmentation Disorder,232,C_patient_reports,the patient reports: skin lesion acne or pimples skin growth itching of skin warts skin rash.
+VAL_1162,Skin Pigmentation Disorder,232,D_sentence_case,Skin lesion acne or pimples skin growth itching of skin warts skin rash
+VAL_1172,Smoking Or Tobacco Addiction,234,A_original,shortness of breath sharp chest pain abusing alcohol headache smoking problems excessive anger hemoptysis hurts to breath
+VAL_1172,Smoking Or Tobacco Addiction,234,B_period,shortness of breath sharp chest pain abusing alcohol headache smoking problems excessive anger hemoptysis hurts to breath.
+VAL_1172,Smoking Or Tobacco Addiction,234,C_patient_reports,the patient reports: shortness of breath sharp chest pain abusing alcohol headache smoking problems excessive anger hemoptysis hurts to breath.
+VAL_1172,Smoking Or Tobacco Addiction,234,D_sentence_case,Shortness of breath sharp chest pain abusing alcohol headache smoking problems excessive anger hemoptysis hurts to breath
+VAL_1177,Social Phobia,235,A_original,depression insomnia abusing alcohol excessive appetite excessive anger delusions or hallucinations fears and phobias
+VAL_1177,Social Phobia,235,B_period,depression insomnia abusing alcohol excessive appetite excessive anger delusions or hallucinations fears and phobias.
+VAL_1177,Social Phobia,235,C_patient_reports,the patient reports: depression insomnia abusing alcohol excessive appetite excessive anger delusions or hallucinations fears and phobias.
+VAL_1177,Social Phobia,235,D_sentence_case,Depression insomnia abusing alcohol excessive appetite excessive anger delusions or hallucinations fears and phobias
+VAL_1187,Spondylitis,237,A_original,hip pain neck pain low back pain side pain lower body pain back mass or lump
+VAL_1187,Spondylitis,237,B_period,hip pain neck pain low back pain side pain lower body pain back mass or lump.
+VAL_1187,Spondylitis,237,C_patient_reports,the patient reports: hip pain neck pain low back pain side pain lower body pain back mass or lump.
+VAL_1187,Spondylitis,237,D_sentence_case,Hip pain neck pain low back pain side pain lower body pain back mass or lump
+VAL_1212,Strep Throat,242,A_original,vomiting headache ear pain chills skin rash
+VAL_1212,Strep Throat,242,B_period,vomiting headache ear pain chills skin rash.
+VAL_1212,Strep Throat,242,C_patient_reports,the patient reports: vomiting headache ear pain chills skin rash.
+VAL_1212,Strep Throat,242,D_sentence_case,Vomiting headache ear pain chills skin rash
+VAL_1217,Stroke,243,A_original,depressive or psychotic symptoms dizziness problems with movement focal weakness slurring words seizures
+VAL_1217,Stroke,243,B_period,depressive or psychotic symptoms dizziness problems with movement focal weakness slurring words seizures.
+VAL_1217,Stroke,243,C_patient_reports,the patient reports: depressive or psychotic symptoms dizziness problems with movement focal weakness slurring words seizures.
+VAL_1217,Stroke,243,D_sentence_case,Depressive or psychotic symptoms dizziness problems with movement focal weakness slurring words seizures
+VAL_1237,Tendinitis,247,A_original,hip pain hand or finger pain wrist pain arm pain knee pain foot or toe pain ankle pain
+VAL_1237,Tendinitis,247,B_period,hip pain hand or finger pain wrist pain arm pain knee pain foot or toe pain ankle pain.
+VAL_1237,Tendinitis,247,C_patient_reports,the patient reports: hip pain hand or finger pain wrist pain arm pain knee pain foot or toe pain ankle pain.
+VAL_1237,Tendinitis,247,D_sentence_case,Hip pain hand or finger pain wrist pain arm pain knee pain foot or toe pain ankle pain
+VAL_1247,Thrombophlebitis,249,A_original,skin swelling leg pain foot or toe pain leg swelling ache all over
+VAL_1247,Thrombophlebitis,249,B_period,skin swelling leg pain foot or toe pain leg swelling ache all over.
+VAL_1247,Thrombophlebitis,249,C_patient_reports,the patient reports: skin swelling leg pain foot or toe pain leg swelling ache all over.
+VAL_1247,Thrombophlebitis,249,D_sentence_case,Skin swelling leg pain foot or toe pain leg swelling ache all over
+VAL_1257,Tooth Abscess,251,A_original,toothache facial pain jaw swelling
+VAL_1257,Tooth Abscess,251,B_period,toothache facial pain jaw swelling.
+VAL_1257,Tooth Abscess,251,C_patient_reports,the patient reports: toothache facial pain jaw swelling.
+VAL_1257,Tooth Abscess,251,D_sentence_case,Toothache facial pain jaw swelling
+VAL_1282,Urge Incontinence,256,A_original,painful urination frequent urination excessive urination at night constipation
+VAL_1282,Urge Incontinence,256,B_period,painful urination frequent urination excessive urination at night constipation.
+VAL_1282,Urge Incontinence,256,C_patient_reports,the patient reports: painful urination frequent urination excessive urination at night constipation.
+VAL_1282,Urge Incontinence,256,D_sentence_case,Painful urination frequent urination excessive urination at night constipation
+VAL_1287,Urinary Tract Infection,257,A_original,suprapubic pain lower abdominal pain blood in urine side pain fever
+VAL_1287,Urinary Tract Infection,257,B_period,suprapubic pain lower abdominal pain blood in urine side pain fever.
+VAL_1287,Urinary Tract Infection,257,C_patient_reports,the patient reports: suprapubic pain lower abdominal pain blood in urine side pain fever.
+VAL_1287,Urinary Tract Infection,257,D_sentence_case,Suprapubic pain lower abdominal pain blood in urine side pain fever
+VAL_1297,Uterine Fibroids,259,A_original,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms
+VAL_1297,Uterine Fibroids,259,B_period,sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.
+VAL_1297,Uterine Fibroids,259,C_patient_reports,the patient reports: sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms.
+VAL_1297,Uterine Fibroids,259,D_sentence_case,Sharp abdominal pain intermenstrual bleeding pelvic pain cramps and spasms
+VAL_1312,Vaginitis,262,A_original,painful urination pain during intercourse lower abdominal pain pain during pregnancy pelvic pain vaginal redness
+VAL_1312,Vaginitis,262,B_period,painful urination pain during intercourse lower abdominal pain pain during pregnancy pelvic pain vaginal redness.
+VAL_1312,Vaginitis,262,C_patient_reports,the patient reports: painful urination pain during intercourse lower abdominal pain pain during pregnancy pelvic pain vaginal redness.
+VAL_1312,Vaginitis,262,D_sentence_case,Painful urination pain during intercourse lower abdominal pain pain during pregnancy pelvic pain vaginal redness
+VAL_1337,Vulvodynia,267,A_original,painful urination burning abdominal pain cramps and spasms
+VAL_1337,Vulvodynia,267,B_period,painful urination burning abdominal pain cramps and spasms.
+VAL_1337,Vulvodynia,267,C_patient_reports,the patient reports: painful urination burning abdominal pain cramps and spasms.
+VAL_1337,Vulvodynia,267,D_sentence_case,Painful urination burning abdominal pain cramps and spasms
+VAL_1342,White Blood Cell Disease,268,A_original,cough sharp abdominal pain nausea chills fatigue
+VAL_1342,White Blood Cell Disease,268,B_period,cough sharp abdominal pain nausea chills fatigue.
+VAL_1342,White Blood Cell Disease,268,C_patient_reports,the patient reports: cough sharp abdominal pain nausea chills fatigue.
+VAL_1342,White Blood Cell Disease,268,D_sentence_case,Cough sharp abdominal pain nausea chills fatigue

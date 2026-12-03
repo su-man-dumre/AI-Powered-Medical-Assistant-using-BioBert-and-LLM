@@ -1,0 +1,2 @@
+records,diseases,period_top1_accuracy,patient_report_top1_accuracy,period_top5_accuracy,patient_report_top5_accuracy,top1_improved,top1_worsened,top1_unchanged,top5_improved,top5_worsened,top5_unchanged,prediction_changes,prediction_agreement_percent,mcnemar_exact_p_value
+1209,253,92.88668320926385,91.232423490488,99.83457402812242,98.9247311827957,14,34,1161,0,11,1198,63,94.78908188585608,0.00551520148550111
