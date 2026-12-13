@@ -424,9 +424,9 @@ function App() {
                       >
 
                         <div className="prediction-heading">
-                          <strong>{prediction.disease}</strong>
-                          <span>{percentage.toFixed(2)}%</span>
-                        </div>
+  <strong>{prediction.disease}</strong>
+  <span>Model score: {percentage.toFixed(2)}%</span>
+</div>
 
                         <div className="score-track">
                           <div

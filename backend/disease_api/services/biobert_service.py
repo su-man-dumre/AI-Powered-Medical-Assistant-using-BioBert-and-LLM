@@ -13,10 +13,12 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 # Project root: D:\majorproject
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
+MODEL_VERSION = "V3"
+
 MODEL_DIR = (
     PROJECT_ROOT
     / "saved_models"
-    / "biobert_disease_classifier_v2"
+    / "biobert_disease_classifier_v3"
 )
 
 LABEL_MAPPING_PATH = MODEL_DIR / "label_mapping.csv"
@@ -39,7 +41,8 @@ DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 class BioBERTService:
 
     def __init__(self):
-        print("Loading BioBERT V2 model...")
+
+        print(f"Loading BioBERT {MODEL_VERSION} model...")
 
         if not MODEL_DIR.exists():
             raise FileNotFoundError(
@@ -51,19 +54,19 @@ class BioBERTService:
                 f"Label mapping not found: {LABEL_MAPPING_PATH}"
             )
 
-        # Load the trained tokenizer locally
+        # Load tokenizer locally
         self.tokenizer = AutoTokenizer.from_pretrained(
             str(MODEL_DIR),
             local_files_only=True
         )
 
-        # Load the trained classification model locally
+        # Load trained classification model locally
         self.model = AutoModelForSequenceClassification.from_pretrained(
             str(MODEL_DIR),
             local_files_only=True
         )
 
-        # Load the authoritative label mapping
+        # Load authoritative label mapping
         mapping_df = pd.read_csv(LABEL_MAPPING_PATH)
 
         required_columns = {"label", "disease"}
@@ -74,14 +77,21 @@ class BioBERTService:
             )
 
         if mapping_df["label"].duplicated().any():
-            raise ValueError("Duplicate label IDs found in label mapping.")
+            raise ValueError(
+                "Duplicate label IDs found in label mapping."
+            )
+
+        if mapping_df["disease"].isna().any():
+            raise ValueError(
+                "Missing disease names found in label mapping."
+            )
 
         self.label_mapping = {
             int(row["label"]): str(row["disease"])
             for _, row in mapping_df.iterrows()
         }
 
-        # Validate mapping against model output dimensions
+        # Validate model output dimensions
         num_model_labels = self.model.config.num_labels
 
         if len(self.label_mapping) != num_model_labels:
@@ -90,6 +100,7 @@ class BioBERTService:
                 f"but model expects {num_model_labels}."
             )
 
+        # Validate continuous label IDs
         expected_ids = set(range(num_model_labels))
 
         if set(self.label_mapping.keys()) != expected_ids:
@@ -101,8 +112,13 @@ class BioBERTService:
         self.model.to(DEVICE)
         self.model.eval()
 
-        print(f"BioBERT V2 loaded successfully on {DEVICE}.")
-        print(f"Number of disease classes: {num_model_labels}")
+        print(
+            f"BioBERT {MODEL_VERSION} loaded successfully on {DEVICE}."
+        )
+
+        print(
+            f"Number of disease classes: {num_model_labels}"
+        )
 
     # --------------------------------------------------
     # PREDICTION
@@ -111,9 +127,13 @@ class BioBERTService:
     def predict(self, symptoms: str, top_k: int = TOP_K):
 
         if not isinstance(symptoms, str) or not symptoms.strip():
-            raise ValueError("Please provide a valid symptom description.")
+            raise ValueError(
+                "Please provide a valid symptom description."
+            )
 
-        if not 1 <= top_k <= len(self.label_mapping):
+        if not isinstance(top_k, int) or not (
+            1 <= top_k <= len(self.label_mapping)
+        ):
             raise ValueError("Invalid top_k value.")
 
         # Tokenize symptom description
@@ -124,14 +144,15 @@ class BioBERTService:
             return_tensors="pt"
         )
 
-        # Move inputs to the same device as the model
+        # Move inputs to model device
         inputs = {
             key: value.to(DEVICE)
             for key, value in inputs.items()
         }
 
-        # Run inference without calculating gradients
+        # Run inference
         with torch.inference_mode():
+
             outputs = self.model(**inputs)
 
             probabilities = torch.softmax(
@@ -145,13 +166,14 @@ class BioBERTService:
                 dim=-1
             )
 
-        # Convert predictions into API-friendly data
+        # Prepare API-friendly predictions
         predictions = []
 
         for label_id, score in zip(
             indices[0].cpu().tolist(),
             scores[0].cpu().tolist()
         ):
+
             predictions.append({
                 "label_id": label_id,
                 "disease": self.label_mapping[label_id],

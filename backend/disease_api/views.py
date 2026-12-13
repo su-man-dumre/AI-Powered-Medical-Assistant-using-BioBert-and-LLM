@@ -167,15 +167,16 @@ class DiseasePredictionView(APIView):
                     status=status.HTTP_200_OK
                 )
 
+            
             # --------------------------------------------------
-            # STEP 4: HISTORICAL OR RESOLVED WARNING SIGNS
+            # STEP 4: SAFETY REVIEW REQUIRED
             # --------------------------------------------------
 
             if safety_review_required:
 
                 logger.warning(
-                    "Historical or resolved emergency warning signs "
-                    "detected. Routine prediction skipped."
+                    "Safety review required. Routine BioBERT "
+                    "prediction skipped."
                 )
 
                 return Response(
@@ -187,30 +188,46 @@ class DiseasePredictionView(APIView):
                         "safety_review_required": True,
                         "prediction_skipped": True,
 
-                        "emergency_level": "review_required",
+                        # Preserve the classification from the
+                        # emergency screening service.
+                        "emergency_level": emergency_result.get(
+                            "emergency_level",
+                            "review"
+                        ),
 
-                        "warning_signs": [],
+                        # Current emergency warnings.
+                        "warning_signs": current_warning_signs,
+
+                        # Current, historical, and resolved
+                        # safety-review findings.
+                        "safety_review_signs": emergency_result.get(
+                            "safety_review_signs",
+                            []
+                        ),
+
                         "historical_warning_signs": historical_warning_signs,
                         "resolved_warning_signs": resolved_warning_signs,
 
-                        "message": emergency_result["message"],
+                        "message": emergency_result.get("message"),
 
                         "extracted_symptoms": [],
                         "model_input": None,
                         "predictions": [],
 
                         "disclaimer": (
-                            "Historical or resolved warning signs "
-                            "should not automatically be considered "
-                            "harmless. This system cannot determine "
-                            "whether the situation is medically safe. "
-                            "Seek professional medical assessment. "
-                            "If symptoms are occurring now or return, "
-                            "seek emergency medical care."
+                            "This automated screening is not a "
+                            "medical diagnosis and cannot determine "
+                            "whether a person is medically safe. "
+                            "Historical or resolved symptoms may "
+                            "still require professional assessment. "
+                            "Seek emergency medical care if symptoms "
+                            "are severe, worsening, or return with "
+                            "emergency warning signs."
                         )
                     },
                     status=status.HTTP_200_OK
                 )
+
 
             # --------------------------------------------------
             # STEP 5: NLP SYMPTOM EXTRACTION
