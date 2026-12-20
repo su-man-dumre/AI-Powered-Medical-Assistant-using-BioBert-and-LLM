@@ -1,0 +1,23 @@
+{
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "max_token_limit": 220,
+    "overlap_tokens": 25,
+    "medlineplus_chunks": 2685,
+    "cdc_chunks": 1585,
+    "total_chunks": 4270,
+    "skipped_cdc_pages": [
+        23,
+        111,
+        179,
+        375,
+        405,
+        419,
+        421,
+        431,
+        445
+    ],
+    "minimum_tokens": 28,
+    "maximum_tokens": 220,
+    "average_tokens": 189.96,
+    "oversized_chunks": 0
+}

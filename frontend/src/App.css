@@ -923,3 +923,142 @@ footer p {
   line-height: 1.7;
   font-weight: 500;
 }
+
+/* =========================================
+   MODE SELECTOR
+========================================= */
+
+.mode-selector {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.mode-button {
+  flex: 1;
+  padding: 14px 18px;
+  border: 1px solid #dedee8;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #555;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mode-button:hover {
+  border-color: #8055d9;
+  color: #8055d9;
+}
+
+.mode-button.active {
+  background: #f2edff;
+  border-color: #8055d9;
+  color: #7042c5;
+}
+
+.mode-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   ANSWER SECTION
+========================================= */
+
+.answer-section {
+  margin-top: 32px;
+}
+
+.medical-answer {
+  margin-top: 16px;
+  padding: 22px;
+  border: 1px solid #e5e1ee;
+  border-radius: 12px;
+  background: #faf9fd;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.medical-explanation-section {
+  margin-top: 28px;
+}
+
+/* =========================================
+   REFERENCE SOURCES
+========================================= */
+
+.sources-section {
+  margin-top: 26px;
+}
+
+.sources-section h3 {
+  margin-bottom: 16px;
+}
+
+.sources-list {
+  display: grid;
+  gap: 12px;
+}
+
+.source-item {
+  padding: 16px;
+  border: 1px solid #e5e1ee;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.source-item strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.source-item p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: #666;
+  overflow-wrap: anywhere;
+}
+
+.source-item a {
+  color: #7042c5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.source-item a:hover {
+  text-decoration: underline;
+}
+
+.source-type {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: #f2edff;
+  color: #7042c5;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .mode-selector {
+    flex-direction: column;
+  }
+
+  .mode-button {
+    width: 100%;
+  }
+
+  .medical-answer {
+    padding: 16px;
+  }
+}

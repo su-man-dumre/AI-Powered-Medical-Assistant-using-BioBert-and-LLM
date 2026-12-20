@@ -1,3 +1,4 @@
+
 import re
 
 import spacy
@@ -22,8 +23,6 @@ class NLPService:
 
         self.matcher = PhraseMatcher(self.nlp.vocab, attr="LOWER")
 
-        # Canonical symptom names. Keep these compatible with the
-        # labels/inputs expected by the existing BioBERT pipeline.
         self.symptom_phrases = [
             "chest pain",
             "chest tightness",
@@ -37,6 +36,12 @@ class NLPService:
             "high temperature",
             "fatigue",
             "tiredness",
+
+            # Additional symptoms
+            "excessive thirst",
+            "increased hunger",
+            "frequent urination",
+
             "dizziness",
             "lightheadedness",
             "nausea",
@@ -61,10 +66,8 @@ class NLPService:
             "rectal bleeding",
         ]
 
-        # Natural-language expressions mapped to canonical concepts.
-        # Avoid mappings that are too vague without supporting context.
         self.symptom_aliases = {
-            # Existing general aliases
+            # General aliases
             "dizzy": "dizziness",
             "feeling dizzy": "dizziness",
             "light-headed": "lightheadedness",
@@ -76,6 +79,36 @@ class NLPService:
             "tired": "fatigue",
             "feeling tired": "fatigue",
             "throwing up": "vomiting",
+
+            # Diabetes-related symptom expressions
+            "thirsty": "excessive thirst",
+            "very thirsty": "excessive thirst",
+            "feeling thirsty": "excessive thirst",
+            "excessively thirsty": "excessive thirst",
+            "always thirsty": "excessive thirst",
+            "increased thirst": "excessive thirst",
+            "extreme thirst": "excessive thirst",
+
+            "hungry": "increased hunger",
+            "very hungry": "increased hunger",
+            "feeling hungry": "increased hunger",
+            "always hungry": "increased hunger",
+            "increased appetite": "increased hunger",
+            "excessive hunger": "increased hunger",
+            "extreme hunger": "increased hunger",
+
+            "urinate frequently": "frequent urination",
+            "urinating frequently": "frequent urination",
+            "frequent urination": "frequent urination",
+            "peeing frequently": "frequent urination",
+            "urinate often": "frequent urination",
+            "urinating often": "frequent urination",
+            "pee frequently": "frequent urination",
+            "peeing a lot": "frequent urination",
+            "urinate a lot": "frequent urination",
+            "urinating a lot": "frequent urination",
+            "passing urine frequently": "frequent urination",
+            "going to the toilet frequently": "frequent urination",
 
             # Cough / respiratory
             "coughing up mucus": "productive cough",
@@ -162,6 +195,7 @@ class NLPService:
         phrases = list(dict.fromkeys(
             self.symptom_phrases + list(self.symptom_aliases.keys())
         ))
+
         patterns = [self.nlp.make_doc(phrase) for phrase in phrases]
         self.matcher.add("SYMPTOM", patterns)
 
@@ -206,8 +240,6 @@ class NLPService:
             "yet", "nevertheless"
         }
 
-        # Indirect expressions are only interpreted when bowel context
-        # is also present in the same user description.
         self.bowel_context_pattern = re.compile(
             r"\b(anus|anal|stool|bowel|rectal|poop|"
             r"bowel movement|passing stool)\b",
@@ -235,12 +267,6 @@ class NLPService:
         }
 
     def normalize_text(self, text):
-        """
-        Normalize common apostrophe/contraction variations.
-
-        spaCy and PhraseMatcher then process one consistent text form.
-        Returned character offsets refer to this normalized text.
-        """
         normalized = text.lower().strip()
         normalized = normalized.replace("’", "'").replace("‘", "'")
 
@@ -294,7 +320,6 @@ class NLPService:
         return normalized
 
     def get_clauses(self, doc):
-        """Split sentences at contrast words and semicolons."""
         clauses = []
 
         for sentence in doc.sents:
@@ -321,7 +346,6 @@ class NLPService:
         return None, 0, 0
 
     def extract_durations(self, text):
-        """Find duration expressions and their character positions."""
         patterns = [
             r"\bfor\s+(?:(?:the\s+)?(?:last|past)\s+)?\d+\s+"
             r"(?:hours?|days?|weeks?|months?|years?)\b",
@@ -344,7 +368,6 @@ class NLPService:
                     "end": match.end(),
                 })
 
-        # Remove duplicate/overlapping duration matches.
         unique = {}
         for item in durations:
             unique[(item["start"], item["end"])] = item
@@ -352,7 +375,6 @@ class NLPService:
         return sorted(unique.values(), key=lambda item: item["start"])
 
     def classify_context(self, doc, start, end, clause_start, clause_end):
-        """Classify context using nearby tokens in the same clause."""
         tokens = list(doc[clause_start:clause_end])
         relative_start = start - clause_start
         relative_end = end - clause_start
@@ -363,24 +385,18 @@ class NLPService:
         preceding = [token.lower_ for token in before[-5:]]
         following = [token.lower_ for token in after[:6]]
 
-        # Check nearby negation. Keep scope local so a negation does not
-        # accidentally negate every later symptom in a long sentence.
         if any(cue in preceding[-3:] for cue in self.negation_cues):
             return "negated"
 
-        # Resolution language immediately after the symptom.
         if any(cue in following[:4] for cue in self.resolution_cues):
             return "resolved"
 
-        # Historical language before or after the symptom.
         if any(cue in preceding[-5:] for cue in self.historical_cues):
             return "historical"
 
         if any(cue in following[:5] for cue in self.historical_cues):
             return "historical"
 
-        # Past-tense "had" means historical only when it is not part
-        # of "have had" / "has had".
         for index, word in enumerate(preceding):
             if word == "had":
                 previous = preceding[index - 1] if index > 0 else None
@@ -414,8 +430,6 @@ class NLPService:
         return severity, frequency
 
     def assign_durations(self, extracted, doc, clauses):
-        """Assign durations to nearby symptoms in the same clause."""
-
         def are_coordinated(first, second):
             gap_text = doc.text[first["end"]:second["start"]]
             allowed_words = (
@@ -451,6 +465,7 @@ class NLPService:
                     if symptom["end"] <= duration_start
                     and symptom["duration"] is None
                 ]
+
                 following = [
                     symptom for symptom in clause_symptoms
                     if symptom["start"] >= duration_end
@@ -478,12 +493,8 @@ class NLPService:
                     symptom["duration"] = duration["text"]
 
     def add_contextual_eye_symptoms(self, normalized_text, doc, clauses, extracted):
-        """
-        Detect eye swelling separately when a sentence describes red
-        eyes that are also swollen. The longer eye-redness phrase may
-        otherwise overlap the swelling expression in PhraseMatcher.
-        """
         pattern = r"\beyes?\b.{0,45}\bswollen\b"
+
         if any(item["symptom"] == "eye swelling" for item in extracted):
             return
 
@@ -524,11 +535,6 @@ class NLPService:
     def add_contextual_bowel_symptoms(
         self, normalized_text, doc, clauses, extracted
     ):
-        """
-        Recognize indirect bowel descriptions only when bowel context
-        is present. This avoids interpreting generic phrases such as
-        'hard to go' without enough context.
-        """
         if not self.bowel_context_pattern.search(normalized_text):
             return
 
@@ -574,6 +580,7 @@ class NLPService:
                     "end": match.end(),
                     "_clause_index": clause_index,
                 })
+
                 existing.add(canonical)
                 break
 
@@ -597,11 +604,11 @@ class NLPService:
         previous_end = -1
 
         for _, start, end in matches:
-            # Prefer the longest match when phrases overlap.
             if start < previous_end:
                 continue
 
             previous_end = end
+
             clause_index, clause_start, clause_end = self.find_clause(
                 start, clauses
             )
@@ -611,11 +618,13 @@ class NLPService:
             status = self.classify_context(
                 doc, start, end, clause_start, clause_end
             )
+
             severity, frequency = self.extract_modifiers(
                 doc, start, end, clause_start
             )
 
             matched_phrase = doc[start:end].text.lower()
+
             canonical = self.symptom_aliases.get(
                 matched_phrase, matched_phrase
             )
@@ -634,25 +643,29 @@ class NLPService:
         self.add_contextual_eye_symptoms(
             normalized_text, doc, clauses, extracted
         )
+
         self.add_contextual_bowel_symptoms(
             normalized_text, doc, clauses, extracted
         )
+
         self.assign_durations(extracted, doc, clauses)
 
-        # Handle a following clause such as:
-        # "I had a headache. It has now gone away."
         for symptom in extracted:
             if symptom["status"] != "historical":
                 continue
 
             next_clause_index = symptom["_clause_index"] + 1
+
             if next_clause_index >= len(clauses):
                 continue
 
             next_start, next_end = clauses[next_clause_index]
             next_text = doc[next_start:next_end].text.lower().strip()
 
-            refers_to_previous = re.match(r"^(it|this|that)\b", next_text)
+            refers_to_previous = re.match(
+                r"^(it|this|that)\b", next_text
+            )
+
             mentions_resolution = any(
                 re.search(r"\b" + re.escape(cue) + r"\b", next_text)
                 for cue in self.resolution_cues
@@ -661,7 +674,6 @@ class NLPService:
             if refers_to_previous and mentions_resolution:
                 symptom["status"] = "resolved"
 
-        # Remove internal processing fields.
         for symptom in extracted:
             symptom.pop("_clause_index", None)
 

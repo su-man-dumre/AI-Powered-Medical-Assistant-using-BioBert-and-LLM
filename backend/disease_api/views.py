@@ -1,5 +1,6 @@
 
 import logging
+import re
 
 from rest_framework.views import APIView
 from rest_framework.response import Response
@@ -9,13 +10,30 @@ from rest_framework import status
 from .services.biobert_service import BioBERTService
 from .services.nlp_service import NLPService
 from .services.emergency_service import EmergencyScreeningService
+from .services.rag_service import RAGService
 
-
-# --------------------------------------------------
-# LOGGING
-# --------------------------------------------------
 
 logger = logging.getLogger(__name__)
+
+
+# --------------------------------------------------
+# PERSONAL HEALTH QUESTION DETECTION
+# --------------------------------------------------
+
+PERSONAL_HEALTH_PATTERN = re.compile(
+    r"\b(?:"
+    r"i have|i've got|i am experiencing|i'm experiencing|"
+    r"i feel|i am feeling|i'm feeling|"
+    r"i've been|i think i'm having|"
+    r"if i have|if i am experiencing|"
+    r"my symptoms|my chest|my breathing|my pain|"
+    r"my condition|my health|"
+    r"my child|my father|my mother|my dad|my mom|"
+    r"my husband|my wife|my son|my daughter|"
+    r"my friend|my family member"
+    r")\b",
+    re.IGNORECASE
+)
 
 
 # --------------------------------------------------
@@ -25,6 +43,7 @@ logger = logging.getLogger(__name__)
 biobert_service = None
 nlp_service = None
 emergency_service = None
+rag_service = None
 
 
 def get_biobert_service():
@@ -54,6 +73,15 @@ def get_emergency_service():
     return emergency_service
 
 
+def get_rag_service():
+    global rag_service
+
+    if rag_service is None:
+        rag_service = RAGService()
+
+    return rag_service
+
+
 # --------------------------------------------------
 # DISEASE PREDICTION API
 # --------------------------------------------------
@@ -68,14 +96,33 @@ class DiseasePredictionView(APIView):
         # STEP 1: INPUT VALIDATION
         # --------------------------------------------------
 
-        symptoms = request.data.get("symptoms")
+        mode = request.data.get("mode", "symptom")
 
-        if not isinstance(symptoms, str) or not symptoms.strip():
-
+        if mode not in {"symptom", "question"}:
             return Response(
                 {
                     "success": False,
-                    "error": "Please provide a valid symptom description.",
+                    "error": "Invalid mode. Use 'symptom' or 'question'.",
+                    "predictions": []
+                },
+                status=status.HTTP_400_BAD_REQUEST
+            )
+
+        symptoms = (
+            request.data.get("symptoms")
+            or request.data.get("question")
+            or request.data.get("text")
+        )
+
+        if not isinstance(symptoms, str) or not symptoms.strip():
+            return Response(
+                {
+                    "success": False,
+                    "error": (
+                        "Please provide a valid symptom description."
+                        if mode == "symptom"
+                        else "Please provide a valid question."
+                    ),
                     "predictions": []
                 },
                 status=status.HTTP_400_BAD_REQUEST
@@ -84,14 +131,10 @@ class DiseasePredictionView(APIView):
         symptoms = symptoms.strip()
 
         if len(symptoms) > 5000:
-
             return Response(
                 {
                     "success": False,
-                    "error": (
-                        "Symptom description is too long. "
-                        "Maximum 5000 characters."
-                    ),
+                    "error": "Input is too long. Maximum 5000 characters.",
                     "predictions": []
                 },
                 status=status.HTTP_400_BAD_REQUEST
@@ -100,11 +143,177 @@ class DiseasePredictionView(APIView):
         try:
 
             # --------------------------------------------------
-            # STEP 2: EMERGENCY SCREENING
+            # QUESTION MODE: DIRECT RAG
+            # --------------------------------------------------
+
+            if mode == "question":
+
+                is_personal_health_report = bool(
+                    PERSONAL_HEALTH_PATTERN.search(symptoms)
+                )
+
+                # ----------------------------------------------
+                # STEP 2: SAFETY SCREENING FOR PERSONAL REPORTS
+                # ----------------------------------------------
+
+                if is_personal_health_report:
+
+                    emergency = get_emergency_service()
+                    emergency_result = emergency.screen(symptoms)
+
+                    if (
+                        emergency_result["emergency_detected"]
+                        or emergency_result.get("safety_review_required")
+                    ):
+
+                        is_emergency = emergency_result[
+                            "emergency_detected"
+                        ]
+
+                        logger.warning(
+                            "Personal health question requires safety "
+                            "screening. Routine answer generation skipped."
+                        )
+
+                        return Response(
+                            {
+                                "success": True,
+                                "mode": "question",
+                                "original_text": symptoms,
+
+                                "emergency_detected": is_emergency,
+                                "safety_review_required": emergency_result.get(
+                                    "safety_review_required", False
+                                ),
+                                "prediction_skipped": True,
+
+                                "emergency_level": emergency_result.get(
+                                    "emergency_level"
+                                ),
+
+                                "warning_signs": emergency_result.get(
+                                    "warning_signs", []
+                                ),
+
+                                "safety_review_signs": emergency_result.get(
+                                    "safety_review_signs", []
+                                ),
+
+                                "historical_warning_signs": emergency_result.get(
+                                    "historical_warning_signs", []
+                                ),
+
+                                "resolved_warning_signs": emergency_result.get(
+                                    "resolved_warning_signs", []
+                                ),
+
+                                "message": emergency_result.get("message"),
+
+                                "predictions": [],
+                                "answer": None,
+                                "medical_explanation": None,
+                                "medical_sources": [],
+
+                                "disclaimer": (
+                                    "This automated screening is not a "
+                                    "medical diagnosis and cannot determine "
+                                    "whether a person is medically safe. "
+                                    "Seek immediate medical attention for "
+                                    "emergency warning signs. Historical or "
+                                    "resolved symptoms may also require "
+                                    "professional assessment."
+                                )
+                            },
+                            status=status.HTTP_200_OK
+                        )
+
+                # ----------------------------------------------
+                # STEP 3: SELECT KNOWLEDGE SOURCE TYPE
+                # ----------------------------------------------
+
+                answer_type = (
+                    "medical"
+                    if is_personal_health_report
+                    else "general"
+                )
+
+                # ----------------------------------------------
+                # STEP 4: RETRIEVE AND GENERATE ANSWER
+                # ----------------------------------------------
+
+                try:
+
+                    rag = get_rag_service()
+
+                    rag_result = rag.answer_question(
+                        symptoms,
+                        answer_type=answer_type
+                    )
+
+                    answer = rag_result.get("answer")
+                    sources = rag_result.get("sources", [])
+
+                    rag_status = (
+                        "success"
+                        if rag_result.get("evidence_found")
+                        else "no_relevant_evidence"
+                    )
+
+                except Exception:
+
+                    logger.exception(
+                        "RAG question-answering failed."
+                    )
+
+                    answer = (
+                        "Unable to generate an answer right now. "
+                        "Please try again."
+                    )
+
+                    sources = []
+                    rag_status = "unavailable"
+
+                # ----------------------------------------------
+                # STEP 5: QUESTION MODE RESPONSE
+                # ----------------------------------------------
+
+                return Response(
+                    {
+                        "success": True,
+                        "mode": "question",
+                        "original_text": symptoms,
+
+                        "prediction_skipped": True,
+                        "emergency_detected": False,
+                        "safety_review_required": False,
+
+                        "predictions": [],
+
+                        "answer": answer,
+                        "medical_explanation": answer,
+                        "medical_sources": sources,
+                        "rag_status": rag_status,
+
+                        "disclaimer": (
+                            "This answer is educational information "
+                            "generated from retrieved reference material. "
+                            "User-provided documents may be incomplete or "
+                            "unverified. It is not a medical diagnosis or "
+                            "a substitute for professional medical advice."
+                        )
+                    },
+                    status=status.HTTP_200_OK
+                )
+
+            # --------------------------------------------------
+            # SYMPTOM MODE: EXISTING BIOBERT + RAG WORKFLOW
+            # --------------------------------------------------
+
+            # --------------------------------------------------
+            # STEP 6: EMERGENCY SCREENING
             # --------------------------------------------------
 
             emergency = get_emergency_service()
-
             emergency_result = emergency.screen(symptoms)
 
             current_warning_signs = emergency_result.get(
@@ -120,12 +329,11 @@ class DiseasePredictionView(APIView):
             )
 
             safety_review_required = emergency_result.get(
-                "safety_review_required",
-                False
+                "safety_review_required", False
             )
 
             # --------------------------------------------------
-            # STEP 3: CURRENT EMERGENCY
+            # STEP 7: CURRENT EMERGENCY
             # --------------------------------------------------
 
             if emergency_result["emergency_detected"]:
@@ -167,9 +375,8 @@ class DiseasePredictionView(APIView):
                     status=status.HTTP_200_OK
                 )
 
-            
             # --------------------------------------------------
-            # STEP 4: SAFETY REVIEW REQUIRED
+            # STEP 8: SAFETY REVIEW REQUIRED
             # --------------------------------------------------
 
             if safety_review_required:
@@ -188,18 +395,13 @@ class DiseasePredictionView(APIView):
                         "safety_review_required": True,
                         "prediction_skipped": True,
 
-                        # Preserve the classification from the
-                        # emergency screening service.
                         "emergency_level": emergency_result.get(
                             "emergency_level",
                             "review"
                         ),
 
-                        # Current emergency warnings.
                         "warning_signs": current_warning_signs,
 
-                        # Current, historical, and resolved
-                        # safety-review findings.
                         "safety_review_signs": emergency_result.get(
                             "safety_review_signs",
                             []
@@ -228,19 +430,14 @@ class DiseasePredictionView(APIView):
                     status=status.HTTP_200_OK
                 )
 
-
             # --------------------------------------------------
-            # STEP 5: NLP SYMPTOM EXTRACTION
+            # STEP 9: NLP SYMPTOM EXTRACTION
             # --------------------------------------------------
 
             nlp = get_nlp_service()
-
             nlp_result = nlp.extract_symptoms(symptoms)
 
             extracted_symptoms = nlp_result.get("symptoms", [])
-
-            # Only present and conditional symptoms are eligible
-            # for routine BioBERT prediction.
 
             usable_symptoms = [
                 item["symptom"]
@@ -249,14 +446,12 @@ class DiseasePredictionView(APIView):
                 and item.get("symptom")
             ]
 
-            # Remove duplicates while preserving order.
-
             normalized_symptoms = list(
                 dict.fromkeys(usable_symptoms)
             )
 
             # --------------------------------------------------
-            # STEP 6: NO CURRENT SYMPTOMS
+            # STEP 10: NO CURRENT SYMPTOMS
             # --------------------------------------------------
 
             if not normalized_symptoms:
@@ -290,13 +485,13 @@ class DiseasePredictionView(APIView):
                 )
 
             # --------------------------------------------------
-            # STEP 7: PREPARE BIOBERT INPUT
+            # STEP 11: PREPARE BIOBERT INPUT
             # --------------------------------------------------
 
             model_input = " ".join(normalized_symptoms)
 
             # --------------------------------------------------
-            # STEP 8: BIOBERT V2 PREDICTION
+            # STEP 12: BIOBERT PREDICTION
             # --------------------------------------------------
 
             service = get_biobert_service()
@@ -307,7 +502,7 @@ class DiseasePredictionView(APIView):
             )
 
             # --------------------------------------------------
-            # STEP 9: HANDLE EMPTY PREDICTIONS
+            # STEP 13: HANDLE EMPTY PREDICTIONS
             # --------------------------------------------------
 
             if not predictions:
@@ -338,7 +533,51 @@ class DiseasePredictionView(APIView):
                 )
 
             # --------------------------------------------------
-            # STEP 10: SUCCESS RESPONSE
+            # STEP 14: RAG MEDICAL EXPLANATION
+            # --------------------------------------------------
+
+            medical_explanation = None
+            medical_sources = []
+            rag_status = "unavailable"
+
+            try:
+
+                rag = get_rag_service()
+
+                rag_query = (
+                    "Explain general medical information relevant "
+                    "to these reported symptoms: "
+                    f"{model_input}. "
+                    "Discuss relevant information found in the "
+                    "medical evidence without making a diagnosis."
+                )
+
+                rag_result = rag.answer_question(
+                    rag_query,
+                    answer_type="medical"
+                )
+
+                medical_explanation = rag_result.get("answer")
+                medical_sources = rag_result.get("sources", [])
+
+                if rag_result.get("evidence_found"):
+                    rag_status = "success"
+                else:
+                    rag_status = "no_relevant_evidence"
+
+            except Exception:
+
+                logger.exception(
+                    "RAG explanation generation failed. "
+                    "Returning BioBERT predictions without explanation."
+                )
+
+                medical_explanation = None
+                medical_sources = []
+                rag_status = "unavailable"
+
+            # --------------------------------------------------
+            # STEP 15: SYMPTOM MODE SUCCESS RESPONSE
             # --------------------------------------------------
 
             return Response(
@@ -355,19 +594,26 @@ class DiseasePredictionView(APIView):
 
                     "predictions": predictions,
 
+                    "medical_explanation": medical_explanation,
+                    "medical_sources": medical_sources,
+                    "rag_status": rag_status,
+
                     "disclaimer": (
                         "These are preliminary AI-generated predictions, "
                         "not a medical diagnosis. Model scores are not "
                         "calibrated probabilities of having a disease. "
-                        "Consult a qualified healthcare professional "
-                        "for medical advice."
+                        "The medical explanation is educational and "
+                        "based on retrieved reference material; it does "
+                        "not confirm any predicted condition. Consult a "
+                        "qualified healthcare professional for medical "
+                        "advice."
                     )
                 },
                 status=status.HTTP_200_OK
             )
 
         # --------------------------------------------------
-        # STEP 11: VALIDATION ERRORS
+        # STEP 16: VALIDATION ERRORS
         # --------------------------------------------------
 
         except ValueError as error:
@@ -387,13 +633,13 @@ class DiseasePredictionView(APIView):
             )
 
         # --------------------------------------------------
-        # STEP 12: UNEXPECTED ERRORS
+        # STEP 17: UNEXPECTED ERRORS
         # --------------------------------------------------
 
         except Exception:
 
             logger.exception(
-                "Unexpected error during disease prediction."
+                "Unexpected error during request processing."
             )
 
             return Response(
@@ -401,7 +647,7 @@ class DiseasePredictionView(APIView):
                     "success": False,
                     "error": (
                         "An internal error occurred while "
-                        "generating predictions. Please try again."
+                        "processing your request. Please try again."
                     ),
                     "predictions": []
                 },
