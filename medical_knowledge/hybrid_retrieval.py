@@ -45,7 +45,7 @@ INTENT_WEIGHT = 0.25
 
 # Multiplier for articles about another question type (e.g. a
 # "How to Prevent ..." page when the user asks about symptoms).
-TITLE_MISMATCH_PENALTY = 0.6
+TITLE_MISMATCH_PENALTY = 0.25
 
 
 # ==================================================
@@ -275,14 +275,72 @@ def document_key(metadata, chunk_id):
 
 document_chunks = {}
 
-for chunk_id, document, metadata in zip(chunk_ids, documents, metadatas):
-
+for chunk_id, document, metadata in zip(
+    chunk_ids, documents, metadatas
+):
     document_chunks.setdefault(
         document_key(metadata, chunk_id), []
     ).append((chunk_id, document, metadata))
 
 for chunks in document_chunks.values():
     chunks.sort(key=lambda chunk: chunk[2].get("chunk_index", 0))
+
+
+# ==================================================
+# NEIGHBORING CHUNK RECONSTRUCTION
+# ==================================================
+
+
+def reconstruct_document_context(chunks, selected_chunk_id):
+    """
+    Reconstruct a selected chunk with its immediate neighbors.
+    Remove duplicated overlapping text using character matching.
+    """
+
+    selected_index = next(
+        (
+            index
+            for index, chunk in enumerate(chunks)
+            if chunk[0] == selected_chunk_id
+        ),
+        None
+    )
+
+    if selected_index is None:
+        return ""
+
+    start = max(0, selected_index - 1)
+    end = min(len(chunks), selected_index + 2)
+
+    selected_chunks = chunks[start:end]
+
+    combined_text = ""
+
+    for _, document, _ in selected_chunks:
+
+        document = document.strip()
+
+        if not combined_text:
+            combined_text = document
+            continue
+
+        max_overlap = min(
+            len(combined_text),
+            len(document),
+            1000
+        )
+
+        overlap = 0
+
+        for size in range(max_overlap, 0, -1):
+            if combined_text[-size:] == document[:size]:
+                overlap = size
+                break
+
+        combined_text += document[overlap:]
+
+    return combined_text.strip()
+
 
 
 # ==================================================
@@ -303,14 +361,13 @@ def best_answer_chunk(chunks, intents, matched_id):
 
 def intent_aware_reranking(results, intents, query):
 
-    # Best retrieved chunk for each article (results are in RRF order).
     candidates = {}
 
     for result in results:
         key = document_key(result["metadata"], result["id"])
         candidates.setdefault(key, result)
 
-    # Never miss an article whose title is exactly the disease asked about.
+    # Include articles whose titles exactly match the query.
     for key, chunks in document_chunks.items():
 
         chunk_id, document, metadata = chunks[0]
@@ -318,6 +375,7 @@ def intent_aware_reranking(results, intents, query):
         if key not in candidates and calculate_topic_relevance(
             query, metadata.get("title", "")
         ) == 1.0:
+
             candidates[key] = {
                 "id": chunk_id,
                 "document": document,
@@ -326,7 +384,8 @@ def intent_aware_reranking(results, intents, query):
             }
 
     max_rrf = max(
-        (result["rrf_score"] for result in results), default=0.0
+        (result["rrf_score"] for result in results),
+        default=0.0
     ) or 1.0
 
     reranked = []
@@ -335,19 +394,27 @@ def intent_aware_reranking(results, intents, query):
 
         title = result["metadata"].get("title", "")
         chunks = document_chunks[key]
-        full_text = " ".join(chunk[1] for chunk in chunks)
 
         chunk_id, document, metadata = best_answer_chunk(
-            chunks, intents, result["id"]
+            chunks,
+            intents,
+            result["id"]
         )
 
-        topic = calculate_topic_relevance(query, title, full_text)
-        intent = calculate_intent_score(document, intents)
+        topic = calculate_topic_relevance(
+            query, title, document
+        )
+
+        intent = calculate_intent_score(
+            document, intents
+        )
 
         final_score = (
             RETRIEVAL_WEIGHT * result["rrf_score"] / max_rrf
             + TOPIC_WEIGHT * topic
-            + INTENT_WEIGHT * (intent if topic >= 0.25 else 0.0)
+            + INTENT_WEIGHT * (
+                intent if topic >= 0.25 else 0.0
+            )
         )
 
         if title_mismatch(title, intents):
@@ -355,17 +422,23 @@ def intent_aware_reranking(results, intents, query):
 
         updated_result = result.copy()
 
-        # Show the answering chunk; drop scores of the chunk it replaced.
+        # Reconstruct the selected chunk with neighboring context.
+        reconstructed_text = reconstruct_document_context(
+            chunks, chunk_id
+        )
+
         if chunk_id != result["id"]:
             for name in (
-                "similarity", "bm25_score",
-                "title_bm25_score", "content_bm25_score"
+                "similarity",
+                "bm25_score",
+                "title_bm25_score",
+                "content_bm25_score"
             ):
                 updated_result.pop(name, None)
 
         updated_result.update({
             "id": chunk_id,
-            "document": document,
+            "document": reconstructed_text,
             "metadata": metadata,
             "topic_relevance": topic,
             "intent_score": intent,
@@ -374,9 +447,11 @@ def intent_aware_reranking(results, intents, query):
 
         reranked.append(updated_result)
 
-    # Relevance filter: if any title matches the disease, drop
-    # candidates that do not mention it at all.
-    if any(result["topic_relevance"] >= 0.5 for result in reranked):
+    # Keep the existing topic relevance filter.
+    if any(
+        result["topic_relevance"] >= 0.5
+        for result in reranked
+    ):
         reranked = [
             result for result in reranked
             if result["topic_relevance"] > 0
@@ -388,6 +463,7 @@ def intent_aware_reranking(results, intents, query):
     )
 
     return reranked[:TOP_K_FINAL]
+
 
 
 # ==================================================

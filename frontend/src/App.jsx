@@ -4,6 +4,35 @@ import './App.css'
 
 const API_URL = 'http://127.0.0.1:8000/api/predict/'
 
+// Convert backend disease names and internal model labels
+// into user-friendly display names.
+const DISEASE_LABELS = {
+  flu: 'Influenza (Flu)',
+  flumodel: 'Influenza (Flu)',
+  influenza: 'Influenza (Flu)',
+  influenzamodel: 'Influenza (Flu)',
+  dengue: 'Dengue',
+  denguemodel: 'Dengue',
+  'viral fever': 'Viral Fever',
+  'viral fevermodel': 'Viral Fever',
+  chikungunya: 'Chikungunya',
+  chikungunyamodel: 'Chikungunya',
+  malaria: 'Malaria',
+  malariamodel: 'Malaria',
+}
+
+const getDiseaseDisplayName = (disease) => {
+  const name = String(disease || '').trim()
+
+  if (!name) return 'Unknown condition'
+
+  return (
+    DISEASE_LABELS[name.toLowerCase()] ||
+    name.replace(/model$/i, '').trim() ||
+    'Unknown condition'
+  )
+}
+
 function App() {
   const [mode, setMode] = useState('symptom')
   const [symptoms, setSymptoms] = useState('')
@@ -61,7 +90,9 @@ function App() {
   const analyzeSymptoms = async (event) => {
     event.preventDefault()
 
-    if (!symptoms.trim()) {
+    const input = symptoms.trim()
+
+    if (!input) {
       setError(
         isQuestionMode
           ? 'Please enter your question first.'
@@ -70,27 +101,39 @@ function App() {
       return
     }
 
+    if (loading) return
+
     setLoading(true)
     clearResults()
 
     try {
+      const payload = isQuestionMode
+        ? { mode: 'question', question: input }
+        : { mode: 'symptom', symptoms: input }
+
       const response = await fetch(API_URL, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({
-          mode,
-          symptoms: symptoms.trim(),
-        }),
+        body: JSON.stringify(payload),
       })
 
-      const data = await response.json()
+      const responseText = await response.text()
 
-      // --------------------------------------------------
-      // 1. HANDLE CURRENT EMERGENCY
-      // --------------------------------------------------
+      let data
 
+      try {
+        data = JSON.parse(responseText)
+      } catch {
+        throw new Error(
+          response.ok
+            ? 'The server returned an invalid response.'
+            : `Server error (${response.status}). Please check Django.`
+        )
+      }
+
+      // CURRENT EMERGENCY
       if (data.emergency_detected) {
         setEmergencyDetected(true)
 
@@ -98,24 +141,27 @@ function App() {
           data.message || 'Potential emergency warning signs detected.'
         )
 
-        setWarningSigns(data.warning_signs || [])
+        setWarningSigns(
+          Array.isArray(data.warning_signs) ? data.warning_signs : []
+        )
 
         setHistoricalWarningSigns(
-          data.historical_warning_signs || []
+          Array.isArray(data.historical_warning_signs)
+            ? data.historical_warning_signs
+            : []
         )
 
         setResolvedWarningSigns(
-          data.resolved_warning_signs || []
+          Array.isArray(data.resolved_warning_signs)
+            ? data.resolved_warning_signs
+            : []
         )
 
         setDisclaimer(data.disclaimer || '')
         return
       }
 
-      // --------------------------------------------------
-      // 2. HANDLE SAFETY REVIEW
-      // --------------------------------------------------
-
+      // HISTORICAL / RESOLVED SAFETY REVIEW
       if (data.safety_review_required) {
         setSafetyReviewRequired(true)
 
@@ -124,42 +170,39 @@ function App() {
           'A historical or resolved serious warning sign was identified.'
         )
 
-        setWarningSigns(data.warning_signs || [])
+        setWarningSigns(
+          Array.isArray(data.warning_signs) ? data.warning_signs : []
+        )
 
         setHistoricalWarningSigns(
-          data.historical_warning_signs || []
+          Array.isArray(data.historical_warning_signs)
+            ? data.historical_warning_signs
+            : []
         )
 
         setResolvedWarningSigns(
-          data.resolved_warning_signs || []
+          Array.isArray(data.resolved_warning_signs)
+            ? data.resolved_warning_signs
+            : []
         )
 
         setDisclaimer(data.disclaimer || '')
         return
       }
 
-      // --------------------------------------------------
-      // 3. HANDLE API ERRORS
-      // --------------------------------------------------
-
+      // API ERRORS
       if (!response.ok || !data.success) {
         setError(
           data.error ||
           data.detail ||
-          'Unable to process your request.'
+          `Unable to process your request (HTTP ${response.status}).`
         )
         return
       }
 
-      // --------------------------------------------------
-      // 4. QUESTION MODE RESULTS
-      // --------------------------------------------------
-
+      // QUESTION MODE
       if (isQuestionMode) {
-        const answer =
-          data.answer ||
-          data.medical_explanation ||
-          ''
+        const answer = data.answer || data.medical_explanation || ''
 
         setMedicalExplanation(answer)
 
@@ -173,21 +216,18 @@ function App() {
         setDisclaimer(data.disclaimer || '')
 
         if (!answer) {
-          setError(
-            'No answer was generated. Please try another question.'
-          )
+          setError('No answer was generated. Please try another question.')
         }
 
         return
       }
 
-      // --------------------------------------------------
-      // 5. SYMPTOM MODE RESULTS
-      // --------------------------------------------------
-
-      if (Array.isArray(data.extracted_symptoms)) {
-        setExtractedSymptoms(data.extracted_symptoms)
-      }
+      // SYMPTOM MODE
+      setExtractedSymptoms(
+        Array.isArray(data.extracted_symptoms)
+          ? data.extracted_symptoms
+          : []
+      )
 
       const predictionResults = Array.isArray(data.predictions)
         ? data.predictions
@@ -204,7 +244,6 @@ function App() {
       )
 
       setRagStatus(data.rag_status || '')
-
       setDisclaimer(data.disclaimer || '')
 
       if (!predictionResults.length) {
@@ -218,10 +257,10 @@ function App() {
 
       if (err instanceof TypeError) {
         setError(
-          'Unable to connect to the server. Please make sure the Django backend is running.'
+          'Unable to connect to the server. Make sure the Django backend is running.'
         )
       } else {
-        setError('Something went wrong. Please try again.')
+        setError(err.message || 'Something went wrong. Please try again.')
       }
 
     } finally {
@@ -229,45 +268,54 @@ function App() {
     }
   }
 
-  // --------------------------------------------------
-  // SOURCE DISPLAY
-  // --------------------------------------------------
-
+  // REFERENCE SOURCES
   const renderSources = () => {
     if (!medicalSources.length) return null
 
+    const uniqueSources = medicalSources.filter((source, index, array) => {
+      const sourceKey = [
+        source.title,
+        source.source,
+        source.url,
+        source.page_number,
+      ].join('|')
+
+      return (
+        array.findIndex((item) => {
+          const itemKey = [
+            item.title,
+            item.source,
+            item.url,
+            item.page_number,
+          ].join('|')
+
+          return itemKey === sourceKey
+        }) === index
+      )
+    })
+
     return (
       <div className="sources-section">
-
         <h3>Reference Sources</h3>
 
         <div className="sources-list">
-
-          {medicalSources.map((source, index) => (
-
+          {uniqueSources.map((source, index) => (
             <div
               className="source-item"
               key={source.chunk_id || `${source.title}-${index}`}
             >
-
               <strong>
                 {source.title || 'Untitled document'}
               </strong>
 
-              <p>
-                {source.source || 'Unknown source'}
-              </p>
+              <p>{source.source || 'Unknown source'}</p>
 
-              {source.filename && (
-                <p>
-                  Document: {source.filename}
-                </p>
+              {source.pdf_filename && (
+                <p>Document: {source.pdf_filename}</p>
               )}
 
               {source.page_number != null && (
-                <p>
-                  Page: {source.page_number}
-                </p>
+                <p>Page: {source.page_number}</p>
               )}
 
               {source.document_type && (
@@ -287,13 +335,61 @@ function App() {
                   </a>
                 </p>
               )}
-
             </div>
-
           ))}
-
         </div>
 
+        <p className="source-disclaimer">
+          These are retrieved reference documents provided for educational
+          information. Their inclusion does not mean every source directly
+          supports every statement in the generated explanation.
+        </p>
+      </div>
+    )
+  }
+
+  // RAG STATUS
+  const renderRagStatus = () => {
+    if (ragStatus === 'no_relevant_evidence') {
+      return (
+        <p className="status-message">
+          No sufficiently relevant reference material was found
+          in the available knowledge base.
+        </p>
+      )
+    }
+
+    if (ragStatus === 'unavailable') {
+      return (
+        <p className="error-message" role="alert">
+          The reference-answering service is currently unavailable.
+          Please try again.
+        </p>
+      )
+    }
+
+    return null
+  }
+
+  // WARNING SIGN DISPLAY
+  const renderWarningSigns = (signs, title) => {
+    if (!signs.length) return null
+
+    return (
+      <div className="warning-signs">
+        <strong>{title}</strong>
+
+        <ul>
+          {signs.map((sign, index) => (
+            <li key={`${sign.type}-${index}`}>
+              <strong>
+                {(sign.type || 'warning').replaceAll('_', ' ')}
+              </strong>
+              {' — '}
+              {sign.matched_text}
+            </li>
+          ))}
+        </ul>
       </div>
     )
   }
@@ -302,9 +398,7 @@ function App() {
     <div className="app">
 
       {/* NAVBAR */}
-
       <header className="navbar">
-
         <div className="brand">
           <span className="brand-icon">✚</span>
 
@@ -321,17 +415,13 @@ function App() {
         <a href="#checker" className="nav-button">
           Get Started
         </a>
-
       </header>
 
       <main id="home">
 
-        {/* HERO SECTION */}
-
+        {/* HERO */}
         <section className="hero-section">
-
           <div className="hero-content">
-
             <span className="eyebrow">
               AI-POWERED HEALTHCARE ASSISTANT
             </span>
@@ -355,13 +445,10 @@ function App() {
               <span>✓</span>
               Educational insights, not a medical diagnosis
             </div>
-
           </div>
 
           <div className="hero-visual">
-
             <div className="medical-card">
-
               <div className="medical-icon">✚</div>
 
               <h3>Your health matters.</h3>
@@ -375,44 +462,33 @@ function App() {
                 <span>MedExplainAI</span>
                 <span>AI Assistant</span>
               </div>
-
             </div>
 
             <div className="floating-badge">
               ✦ AI-assisted insights
             </div>
-
           </div>
-
         </section>
 
-        {/* MAIN CHECKER SECTION */}
-
+        {/* MAIN CHECKER */}
         <section className="checker-section" id="checker">
-
           <div className="section-heading">
-
             <span className="eyebrow">
               HEALTH INFORMATION ASSISTANT
             </span>
 
-            <h2>
-              What would you like to know?
-            </h2>
+            <h2>What would you like to know?</h2>
 
             <p>
               Analyze symptoms or ask a question about health
               and your available reference documents.
             </p>
-
           </div>
 
           <form className="symptom-card" onSubmit={analyzeSymptoms}>
 
             {/* MODE SELECTOR */}
-
             <div className="mode-selector">
-
               <button
                 type="button"
                 className={`mode-button ${
@@ -438,30 +514,25 @@ function App() {
                 <span>✦</span>
                 Ask a Question
               </button>
-
             </div>
 
-            {/* INPUT LABEL */}
-
+            {/* INPUT */}
             <label htmlFor="symptoms">
               {isQuestionMode
                 ? 'Enter your question'
                 : 'Describe your symptoms'}
             </label>
 
-            {/* TEXT INPUT */}
-
             <textarea
               id="symptoms"
               value={symptoms}
               onChange={(event) => {
                 setSymptoms(event.target.value)
-
                 if (error) setError('')
               }}
               placeholder={
                 isQuestionMode
-                  ? 'For example: What is the objective of the AI Powered Medical Assistant project?'
+                  ? 'For example: What are the common causes of fever and headache?'
                   : 'For example: I have a headache, fever, and muscle pain...'
               }
               rows={5}
@@ -470,106 +541,63 @@ function App() {
             />
 
             <div className="input-footer">
-
               <span>
                 {isQuestionMode
                   ? 'Ask clearly to get a relevant answer.'
                   : 'Be as descriptive as possible.'}
               </span>
 
-              <span>
-                {symptoms.length}/5000 characters
-              </span>
-
+              <span>{symptoms.length}/5000 characters</span>
             </div>
 
-            {/* SUBMIT BUTTON */}
-
+            {/* SUBMIT */}
             <button
               type="submit"
               className="primary-button analyze-button"
               disabled={loading || !symptoms.trim()}
             >
               {loading
-                ? (
-                    isQuestionMode
-                      ? 'Finding your answer...'
-                      : 'Analyzing symptoms...'
-                  )
-                : (
-                    isQuestionMode
-                      ? 'Get Answer →'
-                      : 'Analyze Symptoms →'
-                  )}
+                ? isQuestionMode
+                  ? 'Finding your answer...'
+                  : 'Analyzing symptoms...'
+                : isQuestionMode
+                  ? 'Get Answer →'
+                  : 'Analyze Symptoms →'}
             </button>
 
             {loading && (
-              <p className="status-message">
+              <p className="status-message" role="status">
                 {isQuestionMode
                   ? 'Searching reference documents and generating your answer. Please wait...'
                   : 'Analyzing your symptoms. Please wait...'}
               </p>
             )}
 
-            {/* ERROR MESSAGE */}
-
+            {/* ERROR */}
             {error && (
               <p className="error-message" role="alert">
                 {error}
               </p>
             )}
 
-            {/* CURRENT EMERGENCY WARNING */}
-
+            {/* CURRENT EMERGENCY */}
             {emergencyDetected && (
-
               <div className="emergency-panel" role="alert">
-
                 <div className="emergency-heading">
-
                   <span className="emergency-icon">⚠</span>
 
                   <div>
-
                     <span className="emergency-label">
                       URGENT MEDICAL WARNING
                     </span>
 
                     <h3>Potential Emergency Detected</h3>
-
                   </div>
-
                 </div>
 
                 <p>{emergencyMessage}</p>
 
-                {warningSigns.length > 0 && (
-
-                  <div className="warning-signs">
-
-                    <strong>Detected warning signs:</strong>
-
-                    <ul>
-                      {warningSigns.map((sign, index) => (
-
-                        <li key={`${sign.type}-${index}`}>
-
-                          <strong>
-                            {(sign.type || 'warning').replaceAll('_', ' ')}
-                          </strong>
-
-                          {' — '}
-
-                          {sign.matched_text}
-
-                        </li>
-
-                      ))}
-                    </ul>
-
-                  </div>
-
-                )}
+                {renderWarningSigns(warningSigns, 'Detected warning signs:')}
 
                 <div className="emergency-action-note">
                   Do not rely on an AI prediction or wait for further
@@ -582,117 +610,36 @@ function App() {
                     {disclaimer}
                   </p>
                 )}
-
               </div>
-
             )}
 
             {/* HISTORICAL / RESOLVED SAFETY REVIEW */}
-
             {safetyReviewRequired && (
-
               <div className="safety-review-panel" role="alert">
-
                 <div className="safety-review-heading">
-
                   <span className="safety-review-icon">⚠</span>
 
                   <div>
-
                     <span className="safety-review-label">
                       MEDICAL SAFETY REVIEW
                     </span>
 
                     <h3>Previous Serious Warning Sign Identified</h3>
-
                   </div>
-
                 </div>
 
                 <p>{emergencyMessage}</p>
 
-                {warningSigns.length > 0 && (
+                {renderWarningSigns(warningSigns, 'Detected warning signs:')}
 
-                  <div className="warning-signs">
-
-                    <strong>Detected warning signs:</strong>
-
-                    <ul>
-                      {warningSigns.map((sign, index) => (
-
-                        <li key={`${sign.type}-${index}`}>
-
-                          <strong>
-                            {(sign.type || 'warning').replaceAll('_', ' ')}
-                          </strong>
-
-                          {' — '}
-
-                          {sign.matched_text}
-
-                        </li>
-
-                      ))}
-                    </ul>
-
-                  </div>
-
+                {renderWarningSigns(
+                  historicalWarningSigns,
+                  'Historical warning signs:'
                 )}
 
-                {historicalWarningSigns.length > 0 && (
-
-                  <div className="warning-signs">
-
-                    <strong>Historical warning signs:</strong>
-
-                    <ul>
-                      {historicalWarningSigns.map((sign, index) => (
-
-                        <li key={`${sign.type}-${index}`}>
-
-                          <strong>
-                            {(sign.type || 'warning').replaceAll('_', ' ')}
-                          </strong>
-
-                          {' — '}
-
-                          {sign.matched_text}
-
-                        </li>
-
-                      ))}
-                    </ul>
-
-                  </div>
-
-                )}
-
-                {resolvedWarningSigns.length > 0 && (
-
-                  <div className="warning-signs">
-
-                    <strong>Resolved warning signs:</strong>
-
-                    <ul>
-                      {resolvedWarningSigns.map((sign, index) => (
-
-                        <li key={`${sign.type}-${index}`}>
-
-                          <strong>
-                            {(sign.type || 'warning').replaceAll('_', ' ')}
-                          </strong>
-
-                          {' — '}
-
-                          {sign.matched_text}
-
-                        </li>
-
-                      ))}
-                    </ul>
-
-                  </div>
-
+                {renderWarningSigns(
+                  resolvedWarningSigns,
+                  'Resolved warning signs:'
                 )}
 
                 <div className="safety-review-action">
@@ -708,44 +655,22 @@ function App() {
                     {disclaimer}
                   </p>
                 )}
-
               </div>
-
             )}
 
             {/* QUESTION MODE ANSWER */}
-
             {!emergencyDetected &&
               !safetyReviewRequired &&
               isQuestionMode &&
               medicalExplanation && (
-
                 <div className="results-section answer-section">
-
                   <h3>Answer</h3>
 
                   <div className="medical-answer">
                     {medicalExplanation}
                   </div>
 
-                  {ragStatus === 'no_relevant_evidence' && (
-
-                    <p className="status-message">
-                      No sufficiently relevant reference material
-                      was found in the available knowledge base.
-                    </p>
-
-                  )}
-
-                  {ragStatus === 'unavailable' && (
-
-                    <p className="error-message">
-                      The reference-answering service is currently
-                      unavailable. Please try again.
-                    </p>
-
-                  )}
-
+                  {renderRagStatus()}
                   {renderSources()}
 
                   {disclaimer && (
@@ -753,50 +678,47 @@ function App() {
                       {disclaimer}
                     </div>
                   )}
-
                 </div>
+              )}
 
+            {/* QUESTION MODE STATUS */}
+            {!emergencyDetected &&
+              !safetyReviewRequired &&
+              isQuestionMode &&
+              !medicalExplanation &&
+              ragStatus && (
+                <div className="results-section">
+                  {renderRagStatus()}
+                </div>
               )}
 
             {/* RECOGNIZED SYMPTOMS */}
-
             {!isQuestionMode &&
               !emergencyDetected &&
               !safetyReviewRequired &&
               extractedSymptoms.length > 0 && (
-
                 <div className="extracted-section">
-
                   <h3>Recognized Symptoms</h3>
 
                   <div className="symptom-tags">
-
                     {extractedSymptoms.map((item, index) => (
-
                       <span
                         className="symptom-tag"
                         key={`${item.symptom}-${index}`}
                       >
                         {item.symptom} ({item.status})
                       </span>
-
                     ))}
-
                   </div>
-
                 </div>
-
               )}
 
-            {/* NORMAL PREDICTION RESULTS */}
-
+            {/* SYMPTOM MODE RESULTS */}
             {!isQuestionMode &&
               !emergencyDetected &&
               !safetyReviewRequired &&
               predictions.length > 0 && (
-
                 <div className="results-section">
-
                   <h3>Preliminary Prediction Results</h3>
 
                   <p className="results-intro">
@@ -805,7 +727,6 @@ function App() {
                   </p>
 
                   {predictions.map((prediction, index) => {
-
                     const score = Number(prediction.score) || 0
 
                     const percentage = Math.max(
@@ -813,47 +734,51 @@ function App() {
                       Math.min(score * 100, 100)
                     )
 
-                    return (
+                    const diseaseName = getDiseaseDisplayName(
+                      prediction.disease
+                    )
 
+                    return (
                       <div
                         className="prediction-item"
                         key={prediction.label_id ?? index}
                       >
+                       <div className="prediction-heading">
+                         <strong className="prediction-disease">
+                            {diseaseName}
+                         </strong>
 
-                        <div className="prediction-heading">
-
-                          <strong>{prediction.disease}</strong>
-
-                          <span>
+                         <span className="prediction-score">
                             Model score: {percentage.toFixed(2)}%
-                          </span>
-
-                        </div>
-
-                        <div className="score-track">
-
+                         </span>
+                       </div>
+                        <div
+                          className="score-track"
+                          role="progressbar"
+                          aria-label={`${diseaseName} model score`}
+                          aria-valuemin={0}
+                          aria-valuemax={100}
+                          aria-valuenow={Number(percentage.toFixed(2))}
+                        >
                           <div
                             className="score-fill"
                             style={{ width: `${percentage}%` }}
                           />
-
                         </div>
-
                       </div>
-
                     )
                   })}
 
                   <p className="score-note">
-                    Scores represent the model's softmax outputs.
-                    They are not calibrated probabilities or confirmed
-                    likelihoods of disease.
+                    These percentages represent the model's relative
+                    softmax scores for the entered symptoms. They are
+                    not calibrated probabilities or confirmed
+                    likelihoods of having these conditions. They must
+                    not be interpreted as a medical diagnosis.
                   </p>
 
                   {medicalExplanation && (
-
                     <div className="medical-explanation-section">
-
                       <h3>Medical Explanation</h3>
 
                       <div className="medical-answer">
@@ -861,31 +786,24 @@ function App() {
                       </div>
 
                       {renderSources()}
-
                     </div>
-
                   )}
 
-                  {disclaimer && (
+                  {renderRagStatus()}
 
+                  {disclaimer && (
                     <div className="result-disclaimer">
                       {disclaimer}
                     </div>
-
                   )}
-
                 </div>
-
               )}
 
           </form>
-
         </section>
 
         {/* MEDICAL DISCLAIMER */}
-
         <section className="disclaimer" id="about">
-
           <strong>Important medical disclaimer</strong>
 
           <p>
@@ -896,23 +814,17 @@ function App() {
             symptoms. Seek urgent medical attention for severe or
             rapidly worsening symptoms.
           </p>
-
         </section>
-
       </main>
 
       {/* FOOTER */}
-
       <footer>
-
         <div className="brand">
-
           <span className="brand-icon">✚</span>
 
           <span>
             MedExplain<span className="brand-ai">AI</span>
           </span>
-
         </div>
 
         <p>
@@ -920,9 +832,7 @@ function App() {
         </p>
 
         <span>© 2026 MedExplainAI</span>
-
       </footer>
-
     </div>
   )
 }

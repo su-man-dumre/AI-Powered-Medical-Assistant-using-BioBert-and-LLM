@@ -1,0 +1,608 @@
+[
+  {
+    "question": "What symptoms may indicate that someone has diabetes?",
+    "expected": [
+      "Diabetes"
+    ]
+  },
+  {
+    "question": "Why does diabetes develop?",
+    "expected": [
+      "Diabetes"
+    ]
+  },
+  {
+    "question": "What tests do doctors use to diagnose diabetes?",
+    "expected": [
+      "Diabetes"
+    ]
+  },
+  {
+    "question": "How can diabetes be treated and managed?",
+    "expected": [
+      "Diabetes",
+      "Diabetes Medicines"
+    ]
+  },
+  {
+    "question": "What can people do to reduce their risk of developing diabetes?",
+    "expected": [
+      "Diabetes",
+      "How to Prevent Diabetes"
+    ]
+  },
+  {
+    "question": "What are the common signs and symptoms of high blood pressure?",
+    "expected": [
+      "High Blood Pressure"
+    ]
+  },
+  {
+    "question": "What factors can cause a person to develop high blood pressure?",
+    "expected": [
+      "High Blood Pressure"
+    ]
+  },
+  {
+    "question": "How do healthcare professionals check for high blood pressure?",
+    "expected": [
+      "High Blood Pressure"
+    ]
+  },
+  {
+    "question": "What treatments are used to control high blood pressure?",
+    "expected": [
+      "High Blood Pressure"
+    ]
+  },
+  {
+    "question": "How can high blood pressure be prevented?",
+    "expected": [
+      "High Blood Pressure",
+      "How to Prevent High Blood Pressure"
+    ]
+  },
+  {
+    "question": "What symptoms are associated with asthma?",
+    "expected": [
+      "Asthma"
+    ]
+  },
+  {
+    "question": "What causes asthma, and what can trigger an asthma attack?",
+    "expected": [
+      "Asthma"
+    ]
+  },
+  {
+    "question": "How is asthma diagnosed?",
+    "expected": [
+      "Asthma"
+    ]
+  },
+  {
+    "question": "What treatments help people control asthma?",
+    "expected": [
+      "Asthma"
+    ]
+  },
+  {
+    "question": "Can asthma attacks be prevented, and how?",
+    "expected": [
+      "Asthma"
+    ]
+  },
+  {
+    "question": "What are the warning signs of tuberculosis?",
+    "expected": [
+      "Tuberculosis"
+    ]
+  },
+  {
+    "question": "How does tuberculosis develop and spread?",
+    "expected": [
+      "Tuberculosis"
+    ]
+  },
+  {
+    "question": "Which tests are used to diagnose tuberculosis?",
+    "expected": [
+      "Tuberculosis"
+    ]
+  },
+  {
+    "question": "How is tuberculosis treated?",
+    "expected": [
+      "Tuberculosis"
+    ]
+  },
+  {
+    "question": "What measures help prevent tuberculosis infection?",
+    "expected": [
+      "Tuberculosis"
+    ]
+  },
+  {
+    "question": "What symptoms can occur with pneumonia?",
+    "expected": [
+      "Pneumonia"
+    ]
+  },
+  {
+    "question": "What infections or other factors cause pneumonia?",
+    "expected": [
+      "Pneumonia"
+    ]
+  },
+  {
+    "question": "How do doctors diagnose pneumonia?",
+    "expected": [
+      "Pneumonia"
+    ]
+  },
+  {
+    "question": "What treatment is recommended for pneumonia?",
+    "expected": [
+      "Pneumonia"
+    ]
+  },
+  {
+    "question": "How can someone lower their risk of getting pneumonia?",
+    "expected": [
+      "Pneumonia"
+    ]
+  },
+  {
+    "question": "What symptoms can signal that someone is having a stroke?",
+    "expected": [
+      "Stroke"
+    ]
+  },
+  {
+    "question": "What are the main causes and risk factors for stroke?",
+    "expected": [
+      "Stroke"
+    ]
+  },
+  {
+    "question": "How is a stroke diagnosed?",
+    "expected": [
+      "Stroke"
+    ]
+  },
+  {
+    "question": "What treatments are available after a stroke?",
+    "expected": [
+      "Stroke"
+    ]
+  },
+  {
+    "question": "What steps can reduce the risk of having a stroke?",
+    "expected": [
+      "Stroke"
+    ]
+  },
+  {
+    "question": "What are the symptoms of a heart attack?",
+    "expected": [
+      "Heart Attack"
+    ]
+  },
+  {
+    "question": "What causes a heart attack?",
+    "expected": [
+      "Heart Attack"
+    ]
+  },
+  {
+    "question": "How is a heart attack diagnosed?",
+    "expected": [
+      "Heart Attack"
+    ]
+  },
+  {
+    "question": "How is a heart attack treated?",
+    "expected": [
+      "Heart Attack"
+    ]
+  },
+  {
+    "question": "How can people reduce their risk of a heart attack?",
+    "expected": [
+      "Heart Attack"
+    ]
+  },
+  {
+    "question": "What symptoms are commonly seen in COPD?",
+    "expected": [
+      "COPD"
+    ]
+  },
+  {
+    "question": "What causes chronic obstructive pulmonary disease?",
+    "expected": [
+      "COPD"
+    ]
+  },
+  {
+    "question": "How do doctors diagnose COPD?",
+    "expected": [
+      "COPD"
+    ]
+  },
+  {
+    "question": "What treatments can help manage COPD?",
+    "expected": [
+      "COPD"
+    ]
+  },
+  {
+    "question": "How can COPD be prevented or its risk reduced?",
+    "expected": [
+      "COPD"
+    ]
+  },
+  {
+    "question": "What symptoms may be associated with heart disease?",
+    "expected": [
+      "Heart Diseases"
+    ]
+  },
+  {
+    "question": "What causes heart disease and increases its risk?",
+    "expected": [
+      "Heart Diseases"
+    ]
+  },
+  {
+    "question": "What tests can help diagnose heart disease?",
+    "expected": [
+      "Heart Diseases",
+      "Heart Health Tests"
+    ]
+  },
+  {
+    "question": "What treatments are used for heart disease?",
+    "expected": [
+      "Heart Diseases"
+    ]
+  },
+  {
+    "question": "What lifestyle changes can help prevent heart disease?",
+    "expected": [
+      "Heart Diseases",
+      "How to Prevent Heart Disease"
+    ]
+  },
+  {
+    "question": "What symptoms can occur in people with COVID-19?",
+    "expected": [
+      "COVID-19 (Coronavirus Disease 2019)"
+    ]
+  },
+  {
+    "question": "How is COVID-19 caused and transmitted?",
+    "expected": [
+      "COVID-19 (Coronavirus Disease 2019)"
+    ]
+  },
+  {
+    "question": "How is COVID-19 diagnosed?",
+    "expected": [
+      "COVID-19 (Coronavirus Disease 2019)",
+      "COVID-19 Testing"
+    ]
+  },
+  {
+    "question": "What treatments may be used for COVID-19?",
+    "expected": [
+      "COVID-19 (Coronavirus Disease 2019)"
+    ]
+  },
+  {
+    "question": "How can people reduce the spread and risk of COVID-19?",
+    "expected": [
+      "COVID-19 (Coronavirus Disease 2019)"
+    ]
+  },
+  {
+    "question": "What are the symptoms of malaria?",
+    "expected": [
+      "Malaria"
+    ]
+  },
+  {
+    "question": "What causes malaria, and how is it transmitted?",
+    "expected": [
+      "Malaria"
+    ]
+  },
+  {
+    "question": "How do healthcare providers diagnose malaria?",
+    "expected": [
+      "Malaria"
+    ]
+  },
+  {
+    "question": "What medicines are used to treat malaria?",
+    "expected": [
+      "Malaria"
+    ]
+  },
+  {
+    "question": "How can malaria infection be prevented?",
+    "expected": [
+      "Malaria"
+    ]
+  },
+  {
+    "question": "What symptoms are typical of measles?",
+    "expected": [
+      "Measles"
+    ]
+  },
+  {
+    "question": "What causes measles and how does it spread?",
+    "expected": [
+      "Measles"
+    ]
+  },
+  {
+    "question": "How is measles diagnosed?",
+    "expected": [
+      "Measles"
+    ]
+  },
+  {
+    "question": "How is measles treated?",
+    "expected": [
+      "Measles"
+    ]
+  },
+  {
+    "question": "What is the best way to prevent measles?",
+    "expected": [
+      "Measles"
+    ]
+  },
+  {
+    "question": "What symptoms can suggest dengue fever?",
+    "expected": [
+      "Dengue"
+    ]
+  },
+  {
+    "question": "How do people get infected with dengue?",
+    "expected": [
+      "Dengue"
+    ]
+  },
+  {
+    "question": "Which tests are used to diagnose dengue?",
+    "expected": [
+      "Dengue"
+    ]
+  },
+  {
+    "question": "How is dengue managed and treated?",
+    "expected": [
+      "Dengue"
+    ]
+  },
+  {
+    "question": "How can dengue infection be prevented?",
+    "expected": [
+      "Dengue"
+    ]
+  },
+  {
+    "question": "What are the common symptoms of migraine?",
+    "expected": [
+      "Migraine"
+    ]
+  },
+  {
+    "question": "What factors can trigger or contribute to migraine?",
+    "expected": [
+      "Migraine"
+    ]
+  },
+  {
+    "question": "How is migraine diagnosed?",
+    "expected": [
+      "Migraine"
+    ]
+  },
+  {
+    "question": "What treatments can relieve or prevent migraine attacks?",
+    "expected": [
+      "Migraine"
+    ]
+  },
+  {
+    "question": "Can migraine attacks be prevented through lifestyle changes?",
+    "expected": [
+      "Migraine"
+    ]
+  },
+  {
+    "question": "What symptoms may occur when a person has anemia?",
+    "expected": [
+      "Anemia"
+    ]
+  },
+  {
+    "question": "What are the common causes of anemia?",
+    "expected": [
+      "Anemia"
+    ]
+  },
+  {
+    "question": "How do doctors test for anemia?",
+    "expected": [
+      "Anemia"
+    ]
+  },
+  {
+    "question": "How is anemia treated?",
+    "expected": [
+      "Anemia"
+    ]
+  },
+  {
+    "question": "Can anemia be prevented, and what measures help?",
+    "expected": [
+      "Anemia"
+    ]
+  },
+  {
+    "question": "What symptoms can indicate heart failure?",
+    "expected": [
+      "Heart Failure"
+    ]
+  },
+  {
+    "question": "What conditions can cause heart failure?",
+    "expected": [
+      "Heart Failure"
+    ]
+  },
+  {
+    "question": "How is heart failure diagnosed?",
+    "expected": [
+      "Heart Failure"
+    ]
+  },
+  {
+    "question": "What treatments are available for heart failure?",
+    "expected": [
+      "Heart Failure"
+    ]
+  },
+  {
+    "question": "Can heart failure be prevented or its risk reduced?",
+    "expected": [
+      "Heart Failure"
+    ]
+  },
+  {
+    "question": "What symptoms may develop with chronic kidney disease?",
+    "expected": [
+      "Chronic Kidney Disease"
+    ]
+  },
+  {
+    "question": "What are the main causes of chronic kidney disease?",
+    "expected": [
+      "Chronic Kidney Disease"
+    ]
+  },
+  {
+    "question": "How is chronic kidney disease diagnosed?",
+    "expected": [
+      "Chronic Kidney Disease"
+    ]
+  },
+  {
+    "question": "What treatments are used for chronic kidney disease?",
+    "expected": [
+      "Chronic Kidney Disease"
+    ]
+  },
+  {
+    "question": "How can people lower their risk of chronic kidney disease?",
+    "expected": [
+      "Chronic Kidney Disease"
+    ]
+  },
+  {
+    "question": "What symptoms or signs can occur during epilepsy?",
+    "expected": [
+      "Epilepsy"
+    ]
+  },
+  {
+    "question": "What causes epilepsy?",
+    "expected": [
+      "Epilepsy"
+    ]
+  },
+  {
+    "question": "How is epilepsy diagnosed?",
+    "expected": [
+      "Epilepsy"
+    ]
+  },
+  {
+    "question": "What treatments help control epilepsy?",
+    "expected": [
+      "Epilepsy"
+    ]
+  },
+  {
+    "question": "Can epilepsy be prevented?",
+    "expected": [
+      "Epilepsy"
+    ]
+  },
+  {
+    "question": "What are the symptoms of rheumatoid arthritis?",
+    "expected": [
+      "Rheumatoid Arthritis"
+    ]
+  },
+  {
+    "question": "What causes rheumatoid arthritis?",
+    "expected": [
+      "Rheumatoid Arthritis"
+    ]
+  },
+  {
+    "question": "How do doctors diagnose rheumatoid arthritis?",
+    "expected": [
+      "Rheumatoid Arthritis"
+    ]
+  },
+  {
+    "question": "What treatments are available for rheumatoid arthritis?",
+    "expected": [
+      "Rheumatoid Arthritis"
+    ]
+  },
+  {
+    "question": "Can rheumatoid arthritis be prevented?",
+    "expected": [
+      "Rheumatoid Arthritis"
+    ]
+  },
+  {
+    "question": "What symptoms can be signs of depression?",
+    "expected": [
+      "Depression"
+    ]
+  },
+  {
+    "question": "What factors can contribute to depression?",
+    "expected": [
+      "Depression"
+    ]
+  },
+  {
+    "question": "How is depression diagnosed?",
+    "expected": [
+      "Depression"
+    ]
+  },
+  {
+    "question": "What treatments are available for depression?",
+    "expected": [
+      "Depression"
+    ]
+  },
+  {
+    "question": "Can depression be prevented, or can its risk be reduced?",
+    "expected": [
+      "Depression"
+    ]
+  }
+]

@@ -95,6 +95,20 @@ class EmergencyScreeningService:
         # --------------------------------------------------
 
         self.safety_review_patterns = {
+            "headache_after_head_injury": [
+                # Headache occurring after a blow, hit, trauma, or injury
+                # to the head requires prompt medical assessment.
+                r"\bheadache\b.{0,80}\b(?:head injury|head trauma|"
+                r"blow to (?:the )?head|hit (?:to|on) (?:the )?head)\b",
+                r"\b(?:head injury|head trauma|blow to (?:the )?head|"
+                r"hit (?:to|on) (?:the )?head)\b.{0,80}\bheadache\b",
+            ],
+            "headache_with_additional_warning_signs": [
+                r"\bheadache\b.{0,80}\b(?:stiff neck|confusion|"
+                r"loss of consciousness|fainted|passed out)\b",
+                r"\b(?:stiff neck|confusion|loss of consciousness|"
+                r"fainted|passed out)\b.{0,80}\bheadache\b",
+            ],
             "chest_discomfort_review": [
                 r"\bchest pain\b",
                 r"\bpain in (?:my |the )?chest\b",
@@ -627,15 +641,40 @@ class EmergencyScreeningService:
 
             emergency_level = "review"
 
-            message = (
-                "Chest discomfort or pain was reported. This can have "
-                "different causes and cannot be assessed safely by "
-                "this AI system. Arrange prompt medical assessment. "
-                "If it is severe, sudden, worsening, or occurs with "
-                "breathing difficulty, sweating, faintness, or pain "
-                "spreading to the arm, jaw, or back, seek emergency "
-                "medical care immediately."
-            )
+            current_review_types = {
+                item["type"] for item in current_review
+            }
+
+            if "headache_after_head_injury" in current_review_types:
+                message = (
+                    "A headache following a head injury was reported. "
+                    "This requires prompt medical assessment. Do not "
+                    "rely on the AI disease predictions or wait for an "
+                    "AI-generated explanation. Seek medical help right "
+                    "away. If there is loss of consciousness, a seizure, "
+                    "worsening confusion, severe or worsening symptoms, "
+                    "or difficulty waking, seek emergency medical care."
+                )
+
+            elif "headache_with_additional_warning_signs" in current_review_types:
+                message = (
+                    "A headache together with an additional warning sign "
+                    "was reported. This cannot be safely assessed by this "
+                    "AI system. Seek prompt medical assessment. If there "
+                    "is loss of consciousness, a seizure, severe confusion, "
+                    "or difficulty waking, seek emergency medical care."
+                )
+
+            else:
+                message = (
+                    "Chest discomfort or pain was reported. This can have "
+                    "different causes and cannot be assessed safely by "
+                    "this AI system. Arrange prompt medical assessment. "
+                    "If it is severe, sudden, worsening, or occurs with "
+                    "breathing difficulty, sweating, faintness, or pain "
+                    "spreading to the arm, jaw, or back, seek emergency "
+                    "medical care immediately."
+                )
 
         # --------------------------------------------------
         # PRIORITY 3: HISTORICAL OR RESOLVED SIGNS

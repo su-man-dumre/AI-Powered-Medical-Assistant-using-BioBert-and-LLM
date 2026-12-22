@@ -1,32 +1,38 @@
 
 """
-Measure retrieval quality: Precision@5, Recall@5 and MRR.
+Evaluate medical RAG retrieval quality.
 
-Usage:
-    python evaluate.py
-        Evaluate original Dataset A.
+Supports:
+- Binary relevance: existing "expected" dataset format
+- Graded relevance: new "relevance" dataset format
 
-    python evaluate.py hybrid_retrieval eval_questions_v2.json
-        Evaluate Dataset B.
-
-    python evaluate.py hybrid_retrieval_old eval_questions.json
-        Compare with the original retrieval system.
+Metrics:
+- Precision@5
+- Recall@5
+- MRR
+- nDCG@5
 """
 
 import contextlib
 import importlib
 import io
 import json
+import math
 import sys
 from pathlib import Path
 
 K = 5
 
 
+def dcg(relevances):
+    return sum(
+        (2 ** score - 1) / math.log2(rank + 1)
+        for rank, score in enumerate(relevances, 1)
+    )
+
+
 def main():
-
     name = sys.argv[1] if len(sys.argv) > 1 else "hybrid_retrieval"
-
     dataset_name = (
         sys.argv[2] if len(sys.argv) > 2 else "eval_questions.json"
     )
@@ -48,73 +54,100 @@ def main():
         for m in retrieval.metadatas
     }
 
-    precision = recall = reciprocal = 0.0
+    precision = recall = reciprocal = ndcg = 0.0
     used = 0
     missing = set()
     failures = []
 
     for item in questions:
 
-        expected = {
-            title.lower()
-            for title in item["expected"]
+        if "relevance" in item:
+            relevance = {
+                title.lower(): int(score)
+                for title, score in item["relevance"].items()
+            }
+        else:
+            relevance = {
+                title.lower(): 2
+                for title in item.get("expected", [])
+            }
+
+        missing |= set(relevance) - known
+
+        relevance = {
+            title: score
+            for title, score in relevance.items()
+            if title in known
         }
 
-        missing |= expected - known
-        expected &= known
-
-        if not expected:
+        if not any(score > 0 for score in relevance.values()):
             continue
 
         with contextlib.redirect_stdout(io.StringIO()):
-            final = retrieval.hybrid_search(
-                item["question"]
-            )[3]
+            final = retrieval.hybrid_search(item["question"])[3]
 
         titles = [
             r["metadata"].get("title", "").lower()
             for r in final[:K]
         ]
 
-        hits = [
-            title in expected
+        scores = [
+            relevance.get(title, 0)
             for title in titles
         ]
 
+        relevant_titles = {
+            title for title, score in relevance.items()
+            if score > 0
+        }
+
         used += 1
-        precision += sum(hits) / K
+
+        precision += sum(score > 0 for score in scores) / K
+
+        retrieved_relevant = set(titles) & relevant_titles
 
         recall += (
-            len(expected & set(titles)) / len(expected)
+            len(retrieved_relevant) / len(relevant_titles)
         )
 
-        if True in hits:
-            reciprocal += 1 / (hits.index(True) + 1)
+        first_relevant = next(
+            (i for i, score in enumerate(scores, 1) if score > 0),
+            None
+        )
 
-        if not hits or not hits[0]:
-            failures.append(
-                (item["question"], titles[:3])
-            )
+        if first_relevant:
+            reciprocal += 1 / first_relevant
+
+        ideal = sorted(relevance.values(), reverse=True)[:K]
+
+        actual_dcg = dcg(scores)
+        ideal_dcg = dcg(ideal)
+
+        if ideal_dcg > 0:
+            ndcg += actual_dcg / ideal_dcg
+
+        if not scores or scores[0] == 0:
+            failures.append((item["question"], titles[:3]))
 
     if missing:
         print(
-            "Labels not found in your corpus (fix these):",
+            "\nLabels not found in corpus:",
             sorted(missing)
         )
 
     if not used:
-        print(
-            "No question has a label that exists in the corpus."
-        )
+        print("No questions could be evaluated.")
         return
 
     print(f"\nRetrieval system: {name}")
     print(f"Dataset: {dataset_name}")
-    print(f"\n{name}: {used} of {len(questions)} questions scored")
+    print(f"Questions scored: {used}/{len(questions)}")
 
-    print(f"Precision@{K}: {precision / used:.3f}")
+    print(f"\nPrecision@{K}: {precision / used:.3f}")
     print(f"Recall@{K}:    {recall / used:.3f}")
-    print(f"MRR:          {reciprocal / used:.3f}")
+    print(f"MRR:           {reciprocal / used:.3f}")
+    print(f"nDCG@{K}:       {ndcg / used:.3f}")
 
     print(f"\nWrong top result ({len(failures)}):")
 

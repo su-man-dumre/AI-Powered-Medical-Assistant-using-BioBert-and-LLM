@@ -544,13 +544,11 @@ class DiseasePredictionView(APIView):
 
                 rag = get_rag_service()
 
-                rag_query = (
-                    "Explain general medical information relevant "
-                    "to these reported symptoms: "
-                    f"{model_input}. "
-                    "Discuss relevant information found in the "
-                    "medical evidence without making a diagnosis."
-                )
+                # Search using only the normalized symptoms.
+                # Prompt instructions belong inside RAGService, not in
+                # the retrieval query, otherwise generic prompt words can
+                # pollute lexical retrieval.
+                rag_query = model_input
 
                 rag_result = rag.answer_question(
                     rag_query,

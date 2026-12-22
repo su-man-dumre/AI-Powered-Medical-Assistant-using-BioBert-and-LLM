@@ -1,4 +1,4 @@
-
+﻿
 """Disease-specificity and intent-section matching (pure Python, no models)."""
 
 import re
@@ -8,6 +8,7 @@ CANONICAL_PHRASES = {
     "high blood pressure": "hypertension",
     "diabetes mellitus": "diabetes",
     "diabetic": "diabetes",
+    "chronic obstructive pulmonary disease": "copd",
     "myocardial infarction": "heart attack",
     "cerebrovascular accident": "stroke",
     "renal failure": "kidney failure",
@@ -90,9 +91,9 @@ TITLE_INTENT_CUES = {
     "symptoms": r"symptoms|warning signs",
     "causes": r"causes|risk factors",
     "complications": r"complications",
-    "diagnosis": r"diagnosis|tests?|screening",
+    "diagnosis": r"diagnosis|tests?|testing|screening",
     "treatment": r"treatments?|medicines?|how to treat",
-    "prevention": r"prevent\w*",
+   "prevention": r"prevent\w*|vaccines?|immunization|immunisation",
 }
 
 
@@ -190,10 +191,19 @@ def intent_score(document, intents):
 
 
 def title_mismatch(title, intents):
-    """True if the title announces a different question type than asked."""
+    """Detect when an article title focuses on a different question intent."""
+
+    title = normalize(title)
+
     announced = {
-        intent for intent, cue in TITLE_INTENT_CUES.items()
-        if re.search(rf"\b({cue})\b", title.lower())
+        intent
+        for intent, cue in TITLE_INTENT_CUES.items()
+        if re.search(rf"\b({cue})\b", title)
     }
 
-    return bool(intents and announced and not announced & set(intents))
+    return bool(
+        intents
+        and announced
+        and not announced.intersection(intents)
+    )
+
