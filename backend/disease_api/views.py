@@ -86,6 +86,30 @@ CRISIS_DISCLAIMER = (
 )
 
 
+# Parts of a description that deny a symptom, such as "no fever".
+DENIED_PART_PATTERN = re.compile(
+    r"^\s*(?:(?:and|but)\s+)?(?:i\s+)?(?:(?:have|had|am having)\s+no|"
+    r"(?:do not|don't|dont) have|not having|no|without)\b",
+    re.IGNORECASE
+)
+
+
+def prepare_model_input(text):
+    """
+    Give BioBERT the user's own words, as it was trained on full
+    descriptions, leaving out parts that deny a symptom.
+    """
+
+    parts = re.split(r"(?<=[.;!?,])\s+|\s+(?=but\b|without\b)", text)
+
+    kept = [
+        part for part in parts
+        if not DENIED_PART_PATTERN.search(part)
+    ]
+
+    return " ".join(kept).strip(" ,;") or text
+
+
 # --------------------------------------------------
 # SERVICE INSTANCES
 # --------------------------------------------------
@@ -495,7 +519,7 @@ class DiseasePredictionView(APIView):
             # STEP 11: PREPARE BIOBERT INPUT
             # --------------------------------------------------
 
-            model_input = " ".join(normalized_symptoms)
+            model_input = prepare_model_input(symptoms)
 
             # --------------------------------------------------
             # STEP 12: BIOBERT PREDICTION

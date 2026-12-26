@@ -1,0 +1,68 @@
+{
+  "leakage": {
+    "test_rows": 13348,
+    "test_rows_seen_by_v2_training": 10620,
+    "test_rows_in_v3_train_or_val": 0
+  },
+  "V2_unseen_shared_diseases": {
+    "rows": 2551,
+    "classes_in_rows": 261,
+    "accuracy": 0.8455507644061152,
+    "macro_precision": 0.9056119608972364,
+    "macro_recall": 0.9261727018116239,
+    "macro_f1": 0.8955268257316835,
+    "top5_accuracy": 0.942375539004312,
+    "mean_top1_score": 0.9069612622261047,
+    "calibration_error": 0.06720570131978629
+  },
+  "V3_unseen_shared_diseases": {
+    "rows": 2551,
+    "classes_in_rows": 261,
+    "accuracy": 0.9400235201881615,
+    "macro_precision": 0.9430149292221572,
+    "macro_recall": 0.9496602137059549,
+    "macro_f1": 0.9395850847480266,
+    "top5_accuracy": 0.9964719717757742,
+    "mean_top1_score": 0.9781293869018555,
+    "calibration_error": 0.03869563251768823
+  },
+  "V3_all_test": {
+    "rows": 13348,
+    "classes_in_rows": 273,
+    "accuracy": 0.9457596643691939,
+    "macro_precision": 0.9408280459338213,
+    "macro_recall": 0.9477362125428853,
+    "macro_f1": 0.9429378427596725,
+    "top5_accuracy": 0.9971531315552892,
+    "mean_top1_score": 0.9762923717498779,
+    "calibration_error": 0.030617207783847324
+  },
+  "V3_unseen_all_diseases": {
+    "rows": 2728,
+    "classes_in_rows": 264,
+    "accuracy": 0.9358504398826979,
+    "macro_precision": 0.9410336186972892,
+    "macro_recall": 0.9488179335488849,
+    "macro_f1": 0.9382989361711597,
+    "top5_accuracy": 0.9967008797653959,
+    "mean_top1_score": 0.9752596616744995,
+    "calibration_error": 0.039960727712844084
+  },
+  "app_check": {
+    "same_top5": "20/20",
+    "scores_valid": true
+  },
+  "app_input": {
+    "sampled_rows": 1000,
+    "rows_with_no_recognized_symptom": 99,
+    "rows": 901,
+    "classes_in_rows": 237,
+    "accuracy": 0.3018867924528302,
+    "macro_precision": 0.24418642829812878,
+    "macro_recall": 0.28330152032683675,
+    "macro_f1": 0.22602429880673514,
+    "top5_accuracy": 0.5260821309655938,
+    "mean_top1_score": 0.6777125000953674,
+    "calibration_error": 0.3758257638154496
+  }
+}

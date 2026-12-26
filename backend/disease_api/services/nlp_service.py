@@ -1,4 +1,3 @@
-
 import re
 
 import spacy
@@ -575,6 +574,25 @@ class NLPService:
             key=lambda item: item["start"],
         )
 
+    def is_ongoing_time(self, words, index):
+        """
+        True when a time word tells when a current symptom began.
+        """
+
+        if words[index] not in {"yesterday", "last", "ago"}:
+            return False
+
+        earlier = words[max(0, index - 5):index]
+
+        if {"since", "started", "began"} & set(earlier):
+            return True
+
+        # "for the last two days", "over the last week"
+        return (
+            words[index] == "last"
+            and bool({"for", "over"} & set(earlier[-2:]))
+        )
+
     # --------------------------------------------------
     # CONTEXT CLASSIFICATION
     # --------------------------------------------------
@@ -620,28 +638,42 @@ class NLPService:
             return "resolved"
 
         # 3. Historical symptoms
+        #
+        # "since yesterday", "for the last two days" and
+        # "started yesterday" describe symptoms that are still going on.
+        words = [token.lower_ for token in tokens]
+        past_words = [
+            "" if self.is_ongoing_time(words, index) else word
+            for index, word in enumerate(words)
+        ]
+
         if any(
-            cue in preceding[-5:]
+            cue in past_words[:relative_start][-5:]
             for cue in self.historical_cues
         ):
             return "historical"
 
         if any(
-            cue in following[:5]
+            cue in past_words[relative_end:][:5]
             for cue in self.historical_cues
         ):
             return "historical"
 
-        for index, word in enumerate(preceding):
-            if word == "had":
-                previous = (
-                    preceding[index - 1]
-                    if index > 0
-                    else None
-                )
+        # "I had fever" is past, but "I have had a cough and fever"
+        # and "I had a cold and now have fever" are current.
+        first_in_window = max(0, relative_start - 6)
 
-                if previous not in {"have", "has"}:
-                    return "historical"
+        for index in range(first_in_window, relative_start):
+            if words[index] != "had":
+                continue
+
+            around = (
+                words[max(0, index - 3):index]
+                + words[index + 1:relative_start]
+            )
+
+            if not {"have", "has", "now"} & set(around):
+                return "historical"
 
         # 4. Uncertain symptoms
         if any(
@@ -665,8 +697,15 @@ class NLPService:
         # headache -> present
         # fever -> conditional
 
+        # "burning when I pee" says where it hurts, not "if".
+        condition_words = re.sub(
+            r"\bwhen i (?:pee|urinate|pass|go)\b",
+            "",
+            " ".join(preceding[-6:]),
+        ).split()
+
         if any(
-            cue in preceding[-6:]
+            cue in condition_words
             for cue in self.conditional_cues
         ):
             return "conditional"

@@ -63,3 +63,25 @@ class OllamaTests(SimpleTestCase):
             ).json()
         self.assertEqual(len(data["predictions"]), 1)
         self.assertEqual(data["explanation_status"], "unavailable")
+
+    def test_biobert_receives_the_full_description(self):
+        nlp, biobert = MagicMock(), MagicMock()
+        nlp.extract_symptoms.return_value = {
+            "symptoms": [{"symptom": "cough", "status": "present"}]
+        }
+        biobert.predict.return_value = [
+            {"label_id": 1, "disease": "Example", "score": 0.5}
+        ]
+        text = "I have had a dry cough for two weeks, no fever"
+        with patch("disease_api.views.get_nlp_service", return_value=nlp), \
+                patch("disease_api.views.get_biobert_service",
+                      return_value=biobert), \
+                patch(URLOPEN, side_effect=TimeoutError):
+            APIClient().post(
+                "/api/predict/",
+                {"mode": "symptom", "symptoms": text},
+                format="json",
+            )
+        biobert.predict.assert_called_once_with(
+            "I have had a dry cough for two weeks", top_k=5
+        )
