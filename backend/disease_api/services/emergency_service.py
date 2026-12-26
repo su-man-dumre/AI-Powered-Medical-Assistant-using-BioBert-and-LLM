@@ -23,7 +23,7 @@ class EmergencyScreeningService:
         # --------------------------------------------------
 
         self.emergency_patterns = {
-            "possible_heart_attack": [
+            "chest_pain_warning_sign": [
                 r"\bsevere chest pain\b",
                 r"\bcrushing chest pain\b",
                 r"\bsevere chest pressure\b",
@@ -42,11 +42,19 @@ class EmergencyScreeningService:
             ],
 
             "severe_breathing_difficulty": [
-                r"\b(severe|extreme|sudden)\s+(difficulty breathing|shortness of breath|breathlessness)\b",
+                r"\b(difficulty breathing|trouble breathing|shortness of breath|short of breath|breathless(?:ness)?|hard to breathe|difficult to breathe)\b",
                 r"\b(cannot|unable to|can not)\s+breathe\b",
                 r"\bstruggling to breathe\b",
                 r"\bgasping for air\b",
                 r"\bnot able to breathe\b",
+                r"\bstopped breathing\b",
+                r"\bnot breathing\b",
+            ],
+
+            "sudden_severe_headache": [
+                r"\bsudden(?: and)? severe headache\b",
+                r"\bsevere sudden headache\b",
+                r"\bworst headache of my life\b",
             ],
 
             "possible_stroke": [
@@ -57,6 +65,20 @@ class EmergencyScreeningService:
                 r"\bsudden loss of speech\b",
                 r"\bsudden confusion\b",
                 r"\bsudden vision loss\b",
+
+                # Everyday wording of face, arm and speech signs
+                r"\b(?:face|mouth)\b.{0,25}\b(?:droop\w*|sagging|crooked|twisted)\b",
+                r"\bdrooping (?:face|mouth)\b",
+                r"\b(?:speech|words?)\b.{0,25}\bslurr\w*",
+                r"\bslurring (?:my |his |her )?(?:words|speech)\b",
+                r"\b(?:cannot|unable to) speak\b",
+                r"\bsudden (?:trouble|difficulty) (?:speaking|talking|seeing|walking)\b",
+                r"\b(?:cannot|unable to) (?:move|lift|raise|feel) (?:my |his |her |the )?(?:one |left |right )?(?:arm|leg|hand|side|face)\b",
+                r"\bsudden(?:ly)? (?:numbness|weakness|numb|weak)\b",
+                r"\b(?:one|left|right) (?:arm|leg|hand|side)\b.{0,25}\b(?:numb|weak|paraly[sz]ed)\b",
+                r"\b(?:numb|numbness|weak|weakness) (?:in|on) (?:my |his |her |the )?(?:one|left|right) (?:arm|leg|hand|side)\b",
+                r"\bworst headache\b",
+                r"\bheadache\b.{0,20}\bworst (?:of|in) my life\b",
             ],
 
             "loss_of_consciousness": [
@@ -79,6 +101,8 @@ class EmergencyScreeningService:
                 r"\bbleeding heavily\b",
                 r"\bbleeding that will not stop\b",
                 r"\bblood loss that will not stop\b",
+                r"\bcannot stop (?:the )?bleeding\b",
+                r"\bbleeding (?:will|does) not stop\b",
             ],
 
             "severe_allergic_reaction": [
@@ -128,6 +152,29 @@ class EmergencyScreeningService:
         }
 
         # --------------------------------------------------
+        # 2b. SELF-HARM / SUICIDE RISK PATTERNS
+        # --------------------------------------------------
+        # These are never filtered as historical or resolved.
+
+        self.self_harm_patterns = [
+            r"\bsuicid(?:e|al)\b",
+            r"\b(?:kill(?:ing)?|hurt(?:ing)?|harm(?:ing)?|cut(?:ting)?) (?:myself|himself|herself|themselves)\b",
+            r"\bself[- ]harm(?:ing)?\b",
+            r"\b(?:end(?:ing)?|tak(?:e|ing)) (?:my|his|her|their) (?:own )?life\b",
+            r"\b(?:want|wants|wanted|wish|going) to die\b",
+            r"\bwish (?:i|he|she) (?:was|were) dead\b",
+            r"\bbetter off (?:dead|without me)\b",
+            r"\b(?:do not|does not) want to (?:live|be alive|wake up)\b",
+            r"\bno (?:reason|point) (?:to|in) liv(?:e|ing)\b",
+        ]
+
+        # Only a negation directly before the phrase cancels it,
+        # for example "I do not want to die" or "I am not suicidal".
+        self.self_harm_negation_pattern = re.compile(
+            r"\b(?:do not|does not|did not|never|not|no)\s+(?:\w+\s+)?$"
+        )
+
+        # --------------------------------------------------
         # 3. CONTEXT PATTERNS
         # --------------------------------------------------
 
@@ -140,10 +187,24 @@ class EmergencyScreeningService:
             r"\bdo not\b",
             r"\bdoes not\b",
             r"\bdid not\b",
-            r"\bcannot\b",
-            r"\bcan not\b",
             r"\bfree of\b",
         ]
+
+        # A negation only counts when nothing but these words sits
+        # between it and the symptom. "No chest pain" is negated,
+        # "I do not know why I have chest pain" is not.
+        self.negation_fillers = {
+            "a", "an", "the", "any", "my", "of", "have", "has", "had",
+            "having", "been", "feel", "feeling", "felt", "experience",
+            "experiencing", "experienced", "get", "getting", "got",
+            "signs", "sign", "symptoms", "severe", "sudden", "real",
+        }
+
+        # Words showing a symptom is still going on, even when a
+        # past time is also mentioned ("since last night").
+        self.ongoing_pattern = re.compile(
+            r"\b(?:since|still|started|began|right now|getting worse)\b"
+        )
 
         self.historical_patterns = [
             r"\bpreviously\b",
@@ -193,7 +254,8 @@ class EmergencyScreeningService:
         # --------------------------------------------------
 
         self.clause_boundary_pattern = re.compile(
-            r"[.!?;]|\b(?:but|however|although|though|yet)\b",
+            r"[.!?;]|\b(?:but|however|although|though|yet)\b|"
+            r"(?:,|\band\b)(?=\s+(?:i|my)\b)",
             re.IGNORECASE,
         )
 
@@ -409,6 +471,16 @@ class EmergencyScreeningService:
             return "resolved"
 
         # --------------------------------------------------
+        # ONGOING
+        # --------------------------------------------------
+
+        if (
+            self.ongoing_pattern.search(f"{clause_before} {clause_after}")
+            or re.search(r"\bstill\b", sentence_after)
+        ):
+            return "current"
+
+        # --------------------------------------------------
         # HISTORICAL
         # --------------------------------------------------
 
@@ -432,15 +504,40 @@ class EmergencyScreeningService:
         # NEGATED
         # --------------------------------------------------
 
-        if self._cue_within_words(
-            self.negation_patterns,
-            clause_before,
-            True,
-            max_words=6,
-        ):
+        if self._is_negated(clause_before):
             return "negated"
 
         return "current"
+
+    def _is_negated(self, clause_before):
+
+        for pattern in self.negation_patterns:
+
+            for match in re.finditer(pattern, clause_before):
+
+                words = re.findall(r"[a-z']+", clause_before[match.end():])
+
+                if all(word in self.negation_fillers for word in words):
+                    return True
+
+                # Lists such as "no fever or chest pain"
+                if len(words) <= 6 and words[-1] in {"or", "nor"}:
+                    return True
+
+        return False
+
+    def _find_self_harm(self, text):
+
+        for pattern in self.self_harm_patterns:
+
+            for match in re.finditer(pattern, text):
+
+                before = text[:match.start()]
+
+                if not self.self_harm_negation_pattern.search(before):
+                    return match.group(0)
+
+        return None
 
     # --------------------------------------------------
     # 11. MATCH COLLECTION
@@ -525,6 +622,30 @@ class EmergencyScreeningService:
             "message": None,
         }
 
+    def _crisis_result(self, matched_text):
+
+        result = self._empty_result()
+
+        result.update({
+            "emergency_detected": True,
+            "emergency_level": "crisis",
+            "warning_signs": [
+                {"type": "self_harm_risk", "matched_text": matched_text}
+            ],
+            "message": (
+                "It sounds like you, or someone close to you, may be in "
+                "a lot of pain right now. You do not have to face this "
+                "alone. Please call the National Suicide Prevention "
+                "Helpline on 1166, or TPO Nepal on 16600102005. If there "
+                "is immediate danger, call an ambulance on 102 or the "
+                "police on 100, or go to the nearest hospital emergency "
+                "department. If you can, tell someone you trust and ask "
+                "them to stay with you."
+            ),
+        })
+
+        return result
+
     # --------------------------------------------------
     # 13. MAIN SCREENING FUNCTION
     # --------------------------------------------------
@@ -535,6 +656,11 @@ class EmergencyScreeningService:
             return self._empty_result()
 
         normalized = self.normalize_text(text)
+
+        self_harm_text = self._find_self_harm(normalized)
+
+        if self_harm_text:
+            return self._crisis_result(self_harm_text)
 
         emergency_matches = self._collect_matches(
             normalized,

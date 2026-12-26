@@ -1,9 +1,8 @@
-
 import { useState } from 'react'
 import './App.css'
 
 const API_URL = 'http://127.0.0.1:8000/api/predict/'
-
+const OLLAMA_API_URL = 'http://127.0.0.1:8000/api/ollama-test/'
 // Convert backend disease names and internal model labels
 // into user-friendly display names.
 const DISEASE_LABELS = {
@@ -33,7 +32,9 @@ const getDiseaseDisplayName = (disease) => {
   )
 }
 
-function App() {
+const toList = (value) => (Array.isArray(value) ? value : [])
+
+const App = () => {
   const [mode, setMode] = useState('symptom')
   const [symptoms, setSymptoms] = useState('')
 
@@ -41,8 +42,7 @@ function App() {
   const [extractedSymptoms, setExtractedSymptoms] = useState([])
 
   const [medicalExplanation, setMedicalExplanation] = useState('')
-  const [medicalSources, setMedicalSources] = useState([])
-  const [ragStatus, setRagStatus] = useState('')
+  const [explanationStatus, setExplanationStatus] = useState('')
 
   const [disclaimer, setDisclaimer] = useState('')
   const [emergencyMessage, setEmergencyMessage] = useState('')
@@ -53,19 +53,21 @@ function App() {
 
   const [emergencyDetected, setEmergencyDetected] = useState(false)
   const [safetyReviewRequired, setSafetyReviewRequired] = useState(false)
+  const [isPastOnly, setIsPastOnly] = useState(false)
+  const [crisisDetected, setCrisisDetected] = useState(false)
 
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
+  const [ollamaResult, setOllamaResult] = useState(null)
   const isQuestionMode = mode === 'question'
-
+  const isOllamaMode = mode === 'ollama';
   const clearResults = () => {
     setPredictions([])
     setExtractedSymptoms([])
-
+    setOllamaResult(null);
     setMedicalExplanation('')
-    setMedicalSources([])
-    setRagStatus('')
+    setExplanationStatus('')
 
     setDisclaimer('')
     setEmergencyMessage('')
@@ -76,6 +78,8 @@ function App() {
 
     setEmergencyDetected(false)
     setSafetyReviewRequired(false)
+    setIsPastOnly(false)
+    setCrisisDetected(false)
 
     setError('')
   }
@@ -87,7 +91,7 @@ function App() {
     clearResults()
   }
 
-  const analyzeSymptoms = async (event) => {
+    const analyzeSymptoms = async (event) => {
     event.preventDefault()
 
     const input = symptoms.trim()
@@ -107,11 +111,20 @@ function App() {
     clearResults()
 
     try {
-      const payload = isQuestionMode
-        ? { mode: 'question', question: input }
-        : { mode: 'symptom', symptoms: input }
+      // Select API endpoint based on current mode
+      const endpoint = isOllamaMode
+        ? OLLAMA_API_URL
+        : API_URL
 
-      const response = await fetch(API_URL, {
+      // Prepare request payload
+      const payload = isOllamaMode
+        ? { symptoms: input }
+        : isQuestionMode
+          ? { mode: 'question', question: input }
+          : { mode: 'symptom', symptoms: input }
+
+      // Send API request
+      const response = await fetch(endpoint, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -119,6 +132,7 @@ function App() {
         body: JSON.stringify(payload),
       })
 
+      // Read server response
       const responseText = await response.text()
 
       let data
@@ -133,58 +147,69 @@ function App() {
         )
       }
 
-      // CURRENT EMERGENCY
-      if (data.emergency_detected) {
-        setEmergencyDetected(true)
+      // =========================================
+      // INDEPENDENT OLLAMA MODE
+      // =========================================
 
-        setEmergencyMessage(
-          data.message || 'Potential emergency warning signs detected.'
-        )
+      // Safety warnings fall through to the warning panels below.
+      if (
+        isOllamaMode &&
+        !data.emergency_detected &&
+        !data.safety_review_required
+      ) {
+        if (!response.ok || !data.success) {
+          setError(
+            data.error ||
+            data.detail ||
+            `Ollama request failed (HTTP ${response.status}).`
+          )
+          return
+        }
 
-        setWarningSigns(
-          Array.isArray(data.warning_signs) ? data.warning_signs : []
-        )
-
-        setHistoricalWarningSigns(
-          Array.isArray(data.historical_warning_signs)
-            ? data.historical_warning_signs
-            : []
-        )
-
-        setResolvedWarningSigns(
-          Array.isArray(data.resolved_warning_signs)
-            ? data.resolved_warning_signs
-            : []
-        )
-
-        setDisclaimer(data.disclaimer || '')
+        setOllamaResult(data)
         return
       }
 
-      // HISTORICAL / RESOLVED SAFETY REVIEW
+      // CURRENT EMERGENCY
+      if (data.emergency_detected) {
+        setEmergencyDetected(true)
+        setCrisisDetected(data.emergency_level === 'crisis')
+
+        setEmergencyMessage(
+          data.message || data.summary ||
+          'Potential emergency warning signs detected.'
+        )
+
+        setWarningSigns(toList(data.warning_signs))
+        setHistoricalWarningSigns(toList(data.historical_warning_signs))
+        setResolvedWarningSigns(toList(data.resolved_warning_signs))
+
+        setDisclaimer(data.disclaimer || data.limitations || '')
+        return
+      }
+
+      // SAFETY REVIEW (CURRENT, HISTORICAL OR RESOLVED)
       if (data.safety_review_required) {
         setSafetyReviewRequired(true)
 
+        const historical = toList(data.historical_warning_signs)
+        const resolved = toList(data.resolved_warning_signs)
+        const pastCount = historical.length + resolved.length
+
+        // Past only when every review sign is historical or resolved.
+        setIsPastOnly(
+          pastCount > 0 &&
+          pastCount === toList(data.safety_review_signs).length
+        )
+
         setEmergencyMessage(
-          data.message ||
-          'A historical or resolved serious warning sign was identified.'
+          data.message || data.summary ||
+          'A warning sign that needs medical assessment was identified.'
         )
 
-        setWarningSigns(
-          Array.isArray(data.warning_signs) ? data.warning_signs : []
-        )
-
-        setHistoricalWarningSigns(
-          Array.isArray(data.historical_warning_signs)
-            ? data.historical_warning_signs
-            : []
-        )
-
-        setResolvedWarningSigns(
-          Array.isArray(data.resolved_warning_signs)
-            ? data.resolved_warning_signs
-            : []
-        )
+        setWarningSigns(toList(data.warning_signs))
+        setHistoricalWarningSigns(historical)
+        setResolvedWarningSigns(resolved)
 
         setDisclaimer(data.disclaimer || '')
         return
@@ -205,14 +230,7 @@ function App() {
         const answer = data.answer || data.medical_explanation || ''
 
         setMedicalExplanation(answer)
-
-        setMedicalSources(
-          Array.isArray(data.medical_sources)
-            ? data.medical_sources
-            : []
-        )
-
-        setRagStatus(data.rag_status || '')
+        setExplanationStatus(data.explanation_status || '')
         setDisclaimer(data.disclaimer || '')
 
         if (!answer) {
@@ -223,27 +241,13 @@ function App() {
       }
 
       // SYMPTOM MODE
-      setExtractedSymptoms(
-        Array.isArray(data.extracted_symptoms)
-          ? data.extracted_symptoms
-          : []
-      )
+      setExtractedSymptoms(toList(data.extracted_symptoms))
 
-      const predictionResults = Array.isArray(data.predictions)
-        ? data.predictions
-        : []
+      const predictionResults = toList(data.predictions)
 
       setPredictions(predictionResults)
-
       setMedicalExplanation(data.medical_explanation || '')
-
-      setMedicalSources(
-        Array.isArray(data.medical_sources)
-          ? data.medical_sources
-          : []
-      )
-
-      setRagStatus(data.rag_status || '')
+      setExplanationStatus(data.explanation_status || '')
       setDisclaimer(data.disclaimer || '')
 
       if (!predictionResults.length) {
@@ -268,107 +272,15 @@ function App() {
     }
   }
 
-  // REFERENCE SOURCES
-  const renderSources = () => {
-    if (!medicalSources.length) return null
-
-    const uniqueSources = medicalSources.filter((source, index, array) => {
-      const sourceKey = [
-        source.title,
-        source.source,
-        source.url,
-        source.page_number,
-      ].join('|')
-
-      return (
-        array.findIndex((item) => {
-          const itemKey = [
-            item.title,
-            item.source,
-            item.url,
-            item.page_number,
-          ].join('|')
-
-          return itemKey === sourceKey
-        }) === index
-      )
-    })
+  // EXPLANATION STATUS
+  const renderExplanationStatus = () => {
+    if (explanationStatus !== 'unavailable') return null
 
     return (
-      <div className="sources-section">
-        <h3>Reference Sources</h3>
-
-        <div className="sources-list">
-          {uniqueSources.map((source, index) => (
-            <div
-              className="source-item"
-              key={source.chunk_id || `${source.title}-${index}`}
-            >
-              <strong>
-                {source.title || 'Untitled document'}
-              </strong>
-
-              <p>{source.source || 'Unknown source'}</p>
-
-              {source.pdf_filename && (
-                <p>Document: {source.pdf_filename}</p>
-              )}
-
-              {source.page_number != null && (
-                <p>Page: {source.page_number}</p>
-              )}
-
-              {source.document_type && (
-                <span className="source-type">
-                  {source.document_type.replaceAll('_', ' ')}
-                </span>
-              )}
-
-              {source.url && (
-                <p>
-                  <a
-                    href={source.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    View original source →
-                  </a>
-                </p>
-              )}
-            </div>
-          ))}
-        </div>
-
-        <p className="source-disclaimer">
-          These are retrieved reference documents provided for educational
-          information. Their inclusion does not mean every source directly
-          supports every statement in the generated explanation.
-        </p>
-      </div>
+      <p className="error-message" role="alert">
+        The AI explanation is unavailable. Make sure Ollama is running.
+      </p>
     )
-  }
-
-  // RAG STATUS
-  const renderRagStatus = () => {
-    if (ragStatus === 'no_relevant_evidence') {
-      return (
-        <p className="status-message">
-          No sufficiently relevant reference material was found
-          in the available knowledge base.
-        </p>
-      )
-    }
-
-    if (ragStatus === 'unavailable') {
-      return (
-        <p className="error-message" role="alert">
-          The reference-answering service is currently unavailable.
-          Please try again.
-        </p>
-      )
-    }
-
-    return null
   }
 
   // WARNING SIGN DISPLAY
@@ -433,8 +345,8 @@ function App() {
 
             <p>
               Explore preliminary AI-generated health insights,
-              understand medical information, and learn from
-              relevant reference documents.
+              and understand medical information in simple
+              language.
             </p>
 
             <a href="#checker" className="primary-button">
@@ -480,48 +392,69 @@ function App() {
             <h2>What would you like to know?</h2>
 
             <p>
-              Analyze symptoms or ask a question about health
-              and your available reference documents.
+              Analyze symptoms or ask a question about health.
             </p>
           </div>
 
           <form className="symptom-card" onSubmit={analyzeSymptoms}>
 
-            {/* MODE SELECTOR */}
-            <div className="mode-selector">
-              <button
-                type="button"
-                className={`mode-button ${
-                  mode === 'symptom' ? 'active' : ''
-                }`}
-                onClick={() => handleModeChange('symptom')}
-                disabled={loading}
-                aria-pressed={mode === 'symptom'}
-              >
-                <span>✚</span>
-                Symptom Analysis
-              </button>
+            
+{/* MODE SELECTOR */}
+<div className="mode-selector">
 
-              <button
-                type="button"
-                className={`mode-button ${
-                  mode === 'question' ? 'active' : ''
-                }`}
-                onClick={() => handleModeChange('question')}
-                disabled={loading}
-                aria-pressed={mode === 'question'}
-              >
-                <span>✦</span>
-                Ask a Question
-              </button>
-            </div>
+  {/* SYMPTOM ANALYSIS */}
+  <button
+    type="button"
+    className={`mode-button ${
+      mode === 'symptom' ? 'active' : ''
+    }`}
+    onClick={() => handleModeChange('symptom')}
+    disabled={loading}
+    aria-pressed={mode === 'symptom'}
+  >
+    <span>✚</span>
+    Symptom Analysis
+  </button>
+
+  {/* ASK A QUESTION */}
+  <button
+    type="button"
+    className={`mode-button ${
+      mode === 'question' ? 'active' : ''
+    }`}
+    onClick={() => handleModeChange('question')}
+    disabled={loading}
+    aria-pressed={mode === 'question'}
+  >
+    <span>✦</span>
+    Ask a Question
+  </button>
+
+  {/* OLLAMA AI EXPLANATION */}
+  <button
+    type="button"
+    className={`mode-button ${
+      mode === 'ollama' ? 'active' : ''
+    }`}
+    onClick={() => handleModeChange('ollama')}
+    disabled={loading}
+    aria-pressed={mode === 'ollama'}
+  >
+    <span>✦</span>
+    Ollama AI Explanation
+  </button>
+
+</div>
+
 
             {/* INPUT */}
-            <label htmlFor="symptoms">
-              {isQuestionMode
-                ? 'Enter your question'
-                : 'Describe your symptoms'}
-            </label>
+           <label htmlFor="symptoms">
+  {isQuestionMode
+    ? 'Enter your question'
+    : isOllamaMode
+      ? 'Enter symptoms for Ollama explanation'
+      : 'Describe your symptoms'}
+</label>
 
             <textarea
               id="symptoms"
@@ -530,25 +463,29 @@ function App() {
                 setSymptoms(event.target.value)
                 if (error) setError('')
               }}
-              placeholder={
-                isQuestionMode
-                  ? 'For example: What are the common causes of fever and headache?'
-                  : 'For example: I have a headache, fever, and muscle pain...'
-              }
+             placeholder={
+  isQuestionMode
+    ? 'For example: What are the common causes of fever and headache?'
+    : isOllamaMode
+      ? 'For example: I have fever, headache, and body pain...'
+      : 'For example: I have a headache, fever, and muscle pain...'
+}
               rows={5}
               maxLength={5000}
               required
             />
 
             <div className="input-footer">
-              <span>
-                {isQuestionMode
-                  ? 'Ask clearly to get a relevant answer.'
-                  : 'Be as descriptive as possible.'}
-              </span>
+  <span>
+    {isQuestionMode
+      ? 'Ask clearly to get a relevant answer.'
+      : isOllamaMode
+        ? 'Describe the symptoms you want Ollama to explain.'
+        : 'Be as descriptive as possible.'}
+  </span>
 
-              <span>{symptoms.length}/5000 characters</span>
-            </div>
+  <span>{symptoms.length}/5000 characters</span>
+</div>
 
             {/* SUBMIT */}
             <button
@@ -557,19 +494,25 @@ function App() {
               disabled={loading || !symptoms.trim()}
             >
               {loading
-                ? isQuestionMode
-                  ? 'Finding your answer...'
-                  : 'Analyzing symptoms...'
-                : isQuestionMode
-                  ? 'Get Answer →'
-                  : 'Analyze Symptoms →'}
+  ? isOllamaMode
+    ? 'Generating explanation...'
+    : isQuestionMode
+      ? 'Finding your answer...'
+      : 'Analyzing symptoms...'
+  : isOllamaMode
+    ? 'Generate AI Explanation →'
+    : isQuestionMode
+      ? 'Get Answer →'
+      : 'Analyze Symptoms →'}
             </button>
 
             {loading && (
               <p className="status-message" role="status">
-                {isQuestionMode
-                  ? 'Searching reference documents and generating your answer. Please wait...'
-                  : 'Analyzing your symptoms. Please wait...'}
+                {isOllamaMode
+  ? 'Ollama is generating your explanation using the local AI model. Please wait...'
+  : isQuestionMode
+    ? 'Generating your answer. Please wait...'
+    : 'Analyzing your symptoms. Please wait...'}
               </p>
             )}
 
@@ -588,22 +531,30 @@ function App() {
 
                   <div>
                     <span className="emergency-label">
-                      URGENT MEDICAL WARNING
+                      {crisisDetected ? 'SUPPORT IS AVAILABLE' : 'URGENT MEDICAL WARNING'}
                     </span>
 
-                    <h3>Potential Emergency Detected</h3>
+                    <h3>
+                      {crisisDetected
+                        ? 'Please talk to someone now'
+                        : 'Potential Emergency Detected'}
+                    </h3>
                   </div>
                 </div>
 
                 <p>{emergencyMessage}</p>
 
-                {renderWarningSigns(warningSigns, 'Detected warning signs:')}
+                {!crisisDetected && (
+                  <>
+                    {renderWarningSigns(warningSigns, 'Detected warning signs:')}
 
-                <div className="emergency-action-note">
-                  Do not rely on an AI prediction or wait for further
-                  analysis. Seek emergency medical care immediately
-                  or contact local emergency services.
-                </div>
+                    <div className="emergency-action-note">
+                      Do not rely on an AI prediction or wait for further
+                      analysis. Seek emergency medical care immediately
+                      or contact local emergency services.
+                    </div>
+                  </>
+                )}
 
                 {disclaimer && (
                   <p className="emergency-disclaimer">
@@ -613,7 +564,7 @@ function App() {
               </div>
             )}
 
-            {/* HISTORICAL / RESOLVED SAFETY REVIEW */}
+            {/* SAFETY REVIEW */}
             {safetyReviewRequired && (
               <div className="safety-review-panel" role="alert">
                 <div className="safety-review-heading">
@@ -624,7 +575,11 @@ function App() {
                       MEDICAL SAFETY REVIEW
                     </span>
 
-                    <h3>Previous Serious Warning Sign Identified</h3>
+                    <h3>
+                      {isPastOnly
+                        ? 'Previous Serious Warning Sign Identified'
+                        : 'Seek Medical Assessment Promptly'}
+                    </h3>
                   </div>
                 </div>
 
@@ -642,13 +597,15 @@ function App() {
                   'Resolved warning signs:'
                 )}
 
-                <div className="safety-review-action">
-                  A past or resolved warning sign does not establish
-                  that your condition is medically safe. Consider prompt
-                  assessment by a qualified healthcare professional.
-                  If symptoms are occurring now or return, seek emergency
-                  medical care immediately.
-                </div>
+                {isPastOnly && (
+                  <div className="safety-review-action">
+                    A past or resolved warning sign does not establish
+                    that your condition is medically safe. Consider prompt
+                    assessment by a qualified healthcare professional.
+                    If symptoms are occurring now or return, seek emergency
+                    medical care immediately.
+                  </div>
+                )}
 
                 {disclaimer && (
                   <p className="emergency-disclaimer">
@@ -670,8 +627,7 @@ function App() {
                     {medicalExplanation}
                   </div>
 
-                  {renderRagStatus()}
-                  {renderSources()}
+                  {renderExplanationStatus()}
 
                   {disclaimer && (
                     <div className="result-disclaimer">
@@ -686,17 +642,75 @@ function App() {
               !safetyReviewRequired &&
               isQuestionMode &&
               !medicalExplanation &&
-              ragStatus && (
+              explanationStatus && (
                 <div className="results-section">
-                  {renderRagStatus()}
+                  {renderExplanationStatus()}
                 </div>
               )}
+{/* =========================================
+    OLLAMA AI RESULTS
+========================================= */}
 
+{isOllamaMode && ollamaResult && (
+  <div className="results-section ollama-results">
+
+    <div className="ollama-result-header">
+      <div>
+        <span className="ollama-label">
+          LOCAL AI MODEL
+        </span>
+
+        <h3>AI-Generated Explanation</h3>
+      </div>
+
+      <span className="ollama-model">
+        {ollamaResult.model || 'Ollama'}
+      </span>
+    </div>
+
+    {/* SUMMARY */}
+    <div className="ollama-result-card">
+      <h4>Summary</h4>
+
+      <p>
+        {ollamaResult.summary ||
+          'No summary was generated.'}
+      </p>
+    </div>
+
+    {/* GENERAL INFORMATION */}
+    <div className="ollama-result-card">
+      <h4>General Information</h4>
+
+      <p>
+        {ollamaResult.general_information ||
+          'No general information was generated.'}
+      </p>
+    </div>
+
+    {/* IMPORTANT LIMITATIONS */}
+    <div className="result-disclaimer">
+      <strong>Important Limitations</strong>
+
+      <p>
+        {ollamaResult.limitations ||
+          'This AI-generated information is not a medical diagnosis.'}
+      </p>
+    </div>
+
+    <p className="ollama-footer-note">
+      Generated locally using {ollamaResult.model || 'Ollama'}.
+      This output is experimental and has not been clinically validated.
+    </p>
+
+  </div>
+)}
             {/* RECOGNIZED SYMPTOMS */}
             {!isQuestionMode &&
-              !emergencyDetected &&
-              !safetyReviewRequired &&
-              extractedSymptoms.length > 0 && (
+  !isOllamaMode &&
+  !emergencyDetected &&
+  !safetyReviewRequired &&
+  extractedSymptoms.length > 0 && (
                 <div className="extracted-section">
                   <h3>Recognized Symptoms</h3>
 
@@ -714,10 +728,11 @@ function App() {
               )}
 
             {/* SYMPTOM MODE RESULTS */}
-            {!isQuestionMode &&
-              !emergencyDetected &&
-              !safetyReviewRequired &&
-              predictions.length > 0 && (
+           {!isQuestionMode &&
+  !isOllamaMode &&
+  !emergencyDetected &&
+  !safetyReviewRequired &&
+  predictions.length > 0 && (
                 <div className="results-section">
                   <h3>Preliminary Prediction Results</h3>
 
@@ -743,15 +758,16 @@ function App() {
                         className="prediction-item"
                         key={prediction.label_id ?? index}
                       >
-                       <div className="prediction-heading">
-                         <strong className="prediction-disease">
+                        <div className="prediction-heading">
+                          <strong className="prediction-disease">
                             {diseaseName}
-                         </strong>
+                          </strong>
 
-                         <span className="prediction-score">
+                          <span className="prediction-score">
                             Model score: {percentage.toFixed(2)}%
-                         </span>
-                       </div>
+                          </span>
+                        </div>
+
                         <div
                           className="score-track"
                           role="progressbar"
@@ -784,12 +800,10 @@ function App() {
                       <div className="medical-answer">
                         {medicalExplanation}
                       </div>
-
-                      {renderSources()}
                     </div>
                   )}
 
-                  {renderRagStatus()}
+                  {renderExplanationStatus()}
 
                   {disclaimer && (
                     <div className="result-disclaimer">

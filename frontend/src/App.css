@@ -1423,3 +1423,82 @@ body {
     font-size: 19px;
   }
 }
+/* =========================================
+   OLLAMA AI EXPLANATION
+========================================= */
+
+.ollama-results {
+  padding-top: 28px;
+  border-top: 1px solid #e5eee8;
+}
+
+.ollama-result-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.ollama-label {
+  color: #16866c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.ollama-result-header h3 {
+  margin-top: 7px;
+  color: #183d37;
+  font-size: 22px;
+}
+
+.ollama-model {
+  padding: 8px 13px;
+  border: 1px solid #b8ddca;
+  border-radius: 20px;
+  background: #eff8f3;
+  color: #176b48;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ollama-result-card {
+  margin-bottom: 16px;
+  padding: 21px;
+  background: #f8fbf9;
+  border: 1px solid #e3ece6;
+  border-radius: 12px;
+}
+
+.ollama-result-card h4 {
+  margin-bottom: 12px;
+  color: #183d37;
+  font-size: 16px;
+}
+
+.ollama-result-card p {
+  color: #52665e;
+  font-size: 14px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.ollama-footer-note {
+  margin-top: 16px;
+  color: #82918b;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  .ollama-result-header h3 {
+    font-size: 19px;
+  }
+
+  .ollama-result-card {
+    padding: 16px;
+  }
+}

@@ -23,6 +23,10 @@ class NLPService:
 
         self.matcher = PhraseMatcher(self.nlp.vocab, attr="LOWER")
 
+        # --------------------------------------------------
+        # SYMPTOM PHRASES
+        # --------------------------------------------------
+
         self.symptom_phrases = [
             "chest pain",
             "chest tightness",
@@ -37,7 +41,6 @@ class NLPService:
             "fatigue",
             "tiredness",
 
-            # Additional symptoms
             "excessive thirst",
             "increased hunger",
             "frequent urination",
@@ -53,6 +56,8 @@ class NLPService:
             "loss of smell",
             "joint pain",
             "muscle pain",
+            "body aches",
+            "body ache",
             "leg pain",
             "skin rash",
             "loss of sensation",
@@ -65,6 +70,10 @@ class NLPService:
             "anal pain",
             "rectal bleeding",
         ]
+
+        # --------------------------------------------------
+        # SYMPTOM ALIASES
+        # --------------------------------------------------
 
         self.symptom_aliases = {
             # General aliases
@@ -157,7 +166,13 @@ class NLPService:
             "my sinuses are blocked": "nasal congestion",
             "sinus blockage": "nasal congestion",
 
-            # Muscles
+            # Muscles and body aches
+            "body aches": "muscle pain",
+            "body ache": "muscle pain",
+            "generalized body aches": "muscle pain",
+            "generalised body aches": "muscle pain",
+            "whole body aches": "muscle pain",
+            "aching all over": "muscle pain",
             "sore muscles": "muscle pain",
             "muscles are sore": "muscle pain",
             "my muscles are sore": "muscle pain",
@@ -192,58 +207,184 @@ class NLPService:
             "blood when passing stool": "rectal bleeding",
         }
 
+        # --------------------------------------------------
+        # COMMON SYMPTOMS
+        # --------------------------------------------------
+
+        common_symptoms = {
+            "weight loss": ["losing weight", "lost weight"],
+            "weight gain": ["gaining weight", "gained weight"],
+
+            "palpitations": [
+                "racing heart",
+                "heart racing",
+                "heart is racing",
+                "pounding heart",
+            ],
+
+            "sweating": ["sweaty", "night sweats"],
+
+            "tremor": [
+                "shaky hands",
+                "shaking hands",
+                "hands shake",
+                "hands are shaking",
+                "trembling",
+            ],
+
+            "diarrhea": [
+                "diarrhoea",
+                "loose stools",
+                "watery stools",
+            ],
+
+            "runny nose": ["running nose"],
+            "sneezing": ["sneeze", "sneezes"],
+            "chills": ["shivering", "feeling chills"],
+
+            "loss of appetite": [
+                "no appetite",
+                "not hungry",
+            ],
+
+            "blurred vision": ["blurry vision"],
+            "itching": ["itchy", "itchy skin"],
+            "skin rash": ["rash"],
+            "swelling": ["swollen"],
+            "weakness": ["feeling weak"],
+
+            "painful urination": [
+                "burns when i pee",
+                "burning when i pee",
+                "pain when urinating",
+            ],
+
+            # Do not automatically map chest burning to heartburn.
+            "heartburn": ["acid reflux"],
+
+            "insomnia": [
+                "cannot sleep",
+                "trouble sleeping",
+            ],
+
+            "dry skin": [],
+            "wheezing": ["wheeze"],
+        }
+
+        for standard, variants in common_symptoms.items():
+            for phrase in [standard, *variants]:
+                self.symptom_aliases[phrase] = standard
+
         phrases = list(dict.fromkeys(
             self.symptom_phrases + list(self.symptom_aliases.keys())
         ))
 
-        patterns = [self.nlp.make_doc(phrase) for phrase in phrases]
+        patterns = [
+            self.nlp.make_doc(phrase)
+            for phrase in phrases
+        ]
+
         self.matcher.add("SYMPTOM", patterns)
 
+        # --------------------------------------------------
+        # CONTEXT CUES
+        # --------------------------------------------------
+
         self.negation_cues = {
-            "not", "never", "no", "without", "denies", "denied",
-            "neither"
+            "not",
+            "never",
+            "no",
+            "without",
+            "denies",
+            "denied",
+            "neither",
         }
 
         self.historical_cues = {
-            "previously", "formerly", "earlier", "before",
-            "yesterday", "last", "ago", "used"
+            "previously",
+            "formerly",
+            "earlier",
+            "before",
+            "yesterday",
+            "last",
+            "ago",
+            "used",
         }
 
         self.uncertainty_cues = {
-            "might", "may", "maybe", "possibly", "perhaps",
-            "could", "suspect"
+            "might",
+            "may",
+            "maybe",
+            "possibly",
+            "perhaps",
+            "could",
+            "suspect",
         }
 
         self.resolution_cues = {
-            "gone", "resolved", "disappeared", "stopped",
-            "subsided", "ended", "cleared"
+            "gone",
+            "resolved",
+            "disappeared",
+            "stopped",
+            "subsided",
+            "ended",
+            "cleared",
         }
 
+        # These indicate hypothetical or future conditions when
+        # they occur before the symptom phrase.
+        #
+        # "after", "before", "during", and "while" are deliberately
+        # excluded because they can describe ordinary timing.
         self.conditional_cues = {
-            "when", "whenever", "during", "while", "after",
-            "before", "if"
+            "if",
+            "when",
+            "whenever",
+            "unless",
         }
 
         self.severity_words = {
-            "severe", "mild", "moderate", "intense", "extreme",
-            "slight", "bad", "terrible"
+            "severe",
+            "mild",
+            "moderate",
+            "intense",
+            "extreme",
+            "slight",
+            "bad",
+            "terrible",
         }
 
         self.frequency_words = {
-            "occasionally", "occasional", "frequently", "frequent",
-            "sometimes", "constantly", "regularly",
-            "intermittently", "rarely", "often", "always"
+            "occasionally",
+            "occasional",
+            "frequently",
+            "frequent",
+            "sometimes",
+            "constantly",
+            "regularly",
+            "intermittently",
+            "rarely",
+            "often",
+            "always",
         }
 
         self.clause_breaks = {
-            "but", "however", "although", "though",
-            "yet", "nevertheless"
+            "but",
+            "however",
+            "although",
+            "though",
+            "yet",
+            "nevertheless",
         }
+
+        # --------------------------------------------------
+        # CONTEXTUAL BOWEL SYMPTOMS
+        # --------------------------------------------------
 
         self.bowel_context_pattern = re.compile(
             r"\b(anus|anal|stool|bowel|rectal|poop|"
             r"bowel movement|passing stool)\b",
-            re.IGNORECASE
+            re.IGNORECASE,
         )
 
         self.contextual_bowel_patterns = {
@@ -253,12 +394,14 @@ class NLPService:
                 r"\bdifficult to go\b",
                 r"\bhaving trouble going\b",
             ],
+
             "painful bowel movement": [
                 r"\bit hurts when i do\b",
                 r"\bit hurts when i go\b",
                 r"\bit is painful when i go\b",
                 r"\bpain when i go\b",
             ],
+
             "rectal bleeding": [
                 r"\bbleeding when i go\b",
                 r"\bblood when i go\b",
@@ -266,58 +409,97 @@ class NLPService:
             ],
         }
 
+    # --------------------------------------------------
+    # TEXT NORMALIZATION
+    # --------------------------------------------------
+
     def normalize_text(self, text):
         normalized = text.lower().strip()
-        normalized = normalized.replace("’", "'").replace("‘", "'")
+
+        normalized = normalized.replace(
+            "’", "'"
+        ).replace(
+            "‘", "'"
+        )
 
         replacements = [
             (r"\bi\s+ve\b", "i have"),
             (r"\bi've\b", "i have"),
             (r"\bi\s+m\b", "i am"),
             (r"\bi'm\b", "i am"),
+
             (r"\bit\s+s\b", "it is"),
             (r"\bit's\s+been\b", "it has been"),
             (r"\bit's\b", "it is"),
+
             (r"\bthere\s+s\b", "there is"),
             (r"\bthere's\b", "there is"),
+
             (r"\bthey\s+re\b", "they are"),
             (r"\bthey're\b", "they are"),
+
             (r"\bwe\s+re\b", "we are"),
             (r"\bwe're\b", "we are"),
+
             (r"\byou\s+re\b", "you are"),
             (r"\byou're\b", "you are"),
+
             (r"\bcan\s+t\b", "cannot"),
             (r"\bcan't\b", "cannot"),
             (r"\bcant\b", "cannot"),
+
             (r"\bdon\s+t\b", "do not"),
             (r"\bdon't\b", "do not"),
+
             (r"\bdoesn\s+t\b", "does not"),
             (r"\bdoesn't\b", "does not"),
+
             (r"\bdidn\s+t\b", "did not"),
             (r"\bdidn't\b", "did not"),
+
             (r"\bisn\s+t\b", "is not"),
             (r"\bisn't\b", "is not"),
+
             (r"\baren\s+t\b", "are not"),
             (r"\baren't\b", "are not"),
+
             (r"\bwasn\s+t\b", "was not"),
             (r"\bwasn't\b", "was not"),
+
             (r"\bweren\s+t\b", "were not"),
             (r"\bweren't\b", "were not"),
+
             (r"\bhaven\s+t\b", "have not"),
             (r"\bhaven't\b", "have not"),
+
             (r"\bhasn\s+t\b", "has not"),
             (r"\bhasn't\b", "has not"),
+
             (r"\bhadn\s+t\b", "had not"),
             (r"\bhadn't\b", "had not"),
+
             (r"\bwon\s+t\b", "will not"),
             (r"\bwon't\b", "will not"),
         ]
 
         for pattern, replacement in replacements:
-            normalized = re.sub(pattern, replacement, normalized)
+            normalized = re.sub(
+                pattern,
+                replacement,
+                normalized,
+            )
 
-        normalized = re.sub(r"\s+", " ", normalized)
+        normalized = re.sub(
+            r"\s+",
+            " ",
+            normalized,
+        )
+
         return normalized
+
+    # --------------------------------------------------
+    # CLAUSE DETECTION
+    # --------------------------------------------------
 
     def get_clauses(self, doc):
         clauses = []
@@ -332,6 +514,7 @@ class NLPService:
                 ):
                     if start < token.i:
                         clauses.append((start, token.i))
+
                     start = token.i + 1
 
             if start < sentence.end:
@@ -343,25 +526,39 @@ class NLPService:
         for clause_index, (start, end) in enumerate(clauses):
             if start <= token_index < end:
                 return clause_index, start, end
+
         return None, 0, 0
+
+    # --------------------------------------------------
+    # DURATION EXTRACTION
+    # --------------------------------------------------
 
     def extract_durations(self, text):
         patterns = [
             r"\bfor\s+(?:(?:the\s+)?(?:last|past)\s+)?\d+\s+"
             r"(?:hours?|days?|weeks?|months?|years?)\b",
+
             r"\bsince\s+(?:yesterday|today|last\s+"
             r"(?:week|month|year|night)|"
             r"monday|tuesday|wednesday|thursday|"
             r"friday|saturday|sunday)\b",
+
             r"\b(?:started|began)\s+(?:yesterday|today)\b",
+
             r"\b(?:yesterday|today|last\s+"
             r"(?:night|week|month|year))\b",
+
             r"\b\d+\s+(?:hours?|days?|weeks?|months?|years?)\s+ago\b",
         ]
 
         durations = []
+
         for pattern in patterns:
-            for match in re.finditer(pattern, text, re.IGNORECASE):
+            for match in re.finditer(
+                pattern,
+                text,
+                re.IGNORECASE,
+            ):
                 durations.append({
                     "text": match.group(0),
                     "start": match.start(),
@@ -369,156 +566,321 @@ class NLPService:
                 })
 
         unique = {}
+
         for item in durations:
             unique[(item["start"], item["end"])] = item
 
-        return sorted(unique.values(), key=lambda item: item["start"])
+        return sorted(
+            unique.values(),
+            key=lambda item: item["start"],
+        )
 
-    def classify_context(self, doc, start, end, clause_start, clause_end):
+    # --------------------------------------------------
+    # CONTEXT CLASSIFICATION
+    # --------------------------------------------------
+
+    def classify_context(
+        self,
+        doc,
+        start,
+        end,
+        clause_start,
+        clause_end,
+    ):
         tokens = list(doc[clause_start:clause_end])
+
         relative_start = start - clause_start
         relative_end = end - clause_start
 
         before = tokens[:relative_start]
         after = tokens[relative_end:]
 
-        preceding = [token.lower_ for token in before[-5:]]
-        following = [token.lower_ for token in after[:6]]
+        preceding = [
+            token.lower_
+            for token in before[-6:]
+        ]
 
-        if any(cue in preceding[-3:] for cue in self.negation_cues):
+        following = [
+            token.lower_
+            for token in after[:6]
+        ]
+
+        # 1. Negated symptoms
+        if any(
+            cue in preceding[-4:]
+            for cue in self.negation_cues
+        ):
             return "negated"
 
-        if any(cue in following[:4] for cue in self.resolution_cues):
+        # 2. Resolved symptoms
+        if any(
+            cue in following[:4]
+            for cue in self.resolution_cues
+        ):
             return "resolved"
 
-        if any(cue in preceding[-5:] for cue in self.historical_cues):
+        # 3. Historical symptoms
+        if any(
+            cue in preceding[-5:]
+            for cue in self.historical_cues
+        ):
             return "historical"
 
-        if any(cue in following[:5] for cue in self.historical_cues):
+        if any(
+            cue in following[:5]
+            for cue in self.historical_cues
+        ):
             return "historical"
 
         for index, word in enumerate(preceding):
             if word == "had":
-                previous = preceding[index - 1] if index > 0 else None
+                previous = (
+                    preceding[index - 1]
+                    if index > 0
+                    else None
+                )
+
                 if previous not in {"have", "has"}:
                     return "historical"
 
-        if any(cue in preceding[-4:] for cue in self.uncertainty_cues):
+        # 4. Uncertain symptoms
+        if any(
+            cue in preceding[-4:]
+            for cue in self.uncertainty_cues
+        ):
             return "uncertain"
 
-        if any(cue in following[:5] for cue in self.conditional_cues):
+        # 5. Conditional symptoms
+        #
+        # Important:
+        # Check cues BEFORE the symptom only.
+        #
+        # Example:
+        # "I have headache and if I develop fever"
+        #
+        # Headache has no conditional cue before it.
+        # Fever has "if" before it.
+        #
+        # Therefore:
+        # headache -> present
+        # fever -> conditional
+
+        if any(
+            cue in preceding[-6:]
+            for cue in self.conditional_cues
+        ):
             return "conditional"
 
+        # 6. Default status
         return "present"
 
-    def extract_modifiers(self, doc, start, end, clause_start):
-        before = [token.lower_ for token in doc[clause_start:start]]
+    # --------------------------------------------------
+    # SEVERITY AND FREQUENCY
+    # --------------------------------------------------
+
+    def extract_modifiers(
+        self,
+        doc,
+        start,
+        end,
+        clause_start,
+    ):
+        before = [
+            token.lower_
+            for token in doc[clause_start:start]
+        ]
+
         recent_words = before[-3:]
 
         severity = next(
-            (word for word in reversed(recent_words)
-             if word in self.severity_words),
+            (
+                word
+                for word in reversed(recent_words)
+                if word in self.severity_words
+            ),
             None,
         )
 
         frequency = next(
-            (word for word in reversed(recent_words)
-             if word in self.frequency_words),
+            (
+                word
+                for word in reversed(recent_words)
+                if word in self.frequency_words
+            ),
             None,
         )
 
         return severity, frequency
 
+    # --------------------------------------------------
+    # DURATION ASSIGNMENT
+    # --------------------------------------------------
+
     def assign_durations(self, extracted, doc, clauses):
+
         def are_coordinated(first, second):
-            gap_text = doc.text[first["end"]:second["start"]]
+            gap_text = doc.text[
+                first["end"]:second["start"]
+            ]
+
             allowed_words = (
                 self.severity_words
                 | self.frequency_words
                 | {"and", "or", ","}
             )
-            words = re.findall(r"[a-z']+", gap_text.lower())
-            return all(word in allowed_words for word in words)
 
-        for clause_index, (clause_start, clause_end) in enumerate(clauses):
-            clause_text = doc[clause_start:clause_end].text
+            words = re.findall(
+                r"[a-z']+",
+                gap_text.lower(),
+            )
+
+            return all(
+                word in allowed_words
+                for word in words
+            )
+
+        for clause_index, (
+            clause_start,
+            clause_end,
+        ) in enumerate(clauses):
+
+            clause_text = doc[
+                clause_start:clause_end
+            ].text
+
             if not clause_text:
                 continue
 
-            clause_char_start = doc[clause_start].idx
-            durations = self.extract_durations(clause_text)
+            clause_char_start = doc[
+                clause_start
+            ].idx
+
+            durations = self.extract_durations(
+                clause_text
+            )
 
             clause_symptoms = sorted(
                 [
-                    symptom for symptom in extracted
+                    symptom
+                    for symptom in extracted
                     if symptom["_clause_index"] == clause_index
                 ],
                 key=lambda symptom: symptom["start"],
             )
 
             for duration in durations:
-                duration_start = clause_char_start + duration["start"]
-                duration_end = clause_char_start + duration["end"]
+
+                duration_start = (
+                    clause_char_start + duration["start"]
+                )
+
+                duration_end = (
+                    clause_char_start + duration["end"]
+                )
 
                 preceding = [
-                    symptom for symptom in clause_symptoms
+                    symptom
+                    for symptom in clause_symptoms
                     if symptom["end"] <= duration_start
                     and symptom["duration"] is None
                 ]
 
                 following = [
-                    symptom for symptom in clause_symptoms
+                    symptom
+                    for symptom in clause_symptoms
                     if symptom["start"] >= duration_end
                     and symptom["duration"] is None
                 ]
 
                 if preceding:
+
                     group = [preceding[-1]]
+
                     for symptom in reversed(preceding[:-1]):
-                        if are_coordinated(symptom, group[0]):
+                        if are_coordinated(
+                            symptom,
+                            group[0],
+                        ):
                             group.insert(0, symptom)
                         else:
                             break
+
                 elif following:
+
                     group = [following[0]]
+
                     for symptom in following[1:]:
-                        if are_coordinated(group[-1], symptom):
+                        if are_coordinated(
+                            group[-1],
+                            symptom,
+                        ):
                             group.append(symptom)
                         else:
                             break
+
                 else:
                     continue
 
                 for symptom in group:
                     symptom["duration"] = duration["text"]
 
-    def add_contextual_eye_symptoms(self, normalized_text, doc, clauses, extracted):
+    # --------------------------------------------------
+    # CONTEXTUAL EYE SYMPTOMS
+    # --------------------------------------------------
+
+    def add_contextual_eye_symptoms(
+        self,
+        normalized_text,
+        doc,
+        clauses,
+        extracted,
+    ):
         pattern = r"\beyes?\b.{0,45}\bswollen\b"
 
-        if any(item["symptom"] == "eye swelling" for item in extracted):
+        if any(
+            item["symptom"] == "eye swelling"
+            for item in extracted
+        ):
             return
 
-        match = re.search(pattern, normalized_text, re.IGNORECASE)
+        match = re.search(
+            pattern,
+            normalized_text,
+            re.IGNORECASE,
+        )
+
         if not match:
             return
 
         span = doc.char_span(
-            match.start(), match.end(), alignment_mode="expand"
+            match.start(),
+            match.end(),
+            alignment_mode="expand",
         )
+
         if span is None:
             return
 
-        clause_index, clause_start, clause_end = self.find_clause(
-            span.start, clauses
+        clause_index, clause_start, clause_end = (
+            self.find_clause(span.start, clauses)
         )
+
         if clause_index is None:
             return
 
         status = self.classify_context(
-            doc, span.start, span.end, clause_start, clause_end
+            doc,
+            span.start,
+            span.end,
+            clause_start,
+            clause_end,
         )
+
         severity, frequency = self.extract_modifiers(
-            doc, span.start, span.end, clause_start
+            doc,
+            span.start,
+            span.end,
+            clause_start,
         )
 
         extracted.append({
@@ -532,20 +894,42 @@ class NLPService:
             "_clause_index": clause_index,
         })
 
+    # --------------------------------------------------
+    # CONTEXTUAL BOWEL SYMPTOMS
+    # --------------------------------------------------
+
     def add_contextual_bowel_symptoms(
-        self, normalized_text, doc, clauses, extracted
+        self,
+        normalized_text,
+        doc,
+        clauses,
+        extracted,
     ):
-        if not self.bowel_context_pattern.search(normalized_text):
+        if not self.bowel_context_pattern.search(
+            normalized_text
+        ):
             return
 
-        existing = {item["symptom"] for item in extracted}
+        existing = {
+            item["symptom"]
+            for item in extracted
+        }
 
-        for canonical, patterns in self.contextual_bowel_patterns.items():
+        for canonical, patterns in (
+            self.contextual_bowel_patterns.items()
+        ):
+
             if canonical in existing:
                 continue
 
             for pattern in patterns:
-                match = re.search(pattern, normalized_text, re.IGNORECASE)
+
+                match = re.search(
+                    pattern,
+                    normalized_text,
+                    re.IGNORECASE,
+                )
+
                 if not match:
                     continue
 
@@ -554,20 +938,32 @@ class NLPService:
                     match.end(),
                     alignment_mode="expand",
                 )
+
                 if span is None:
                     continue
 
-                clause_index, clause_start, clause_end = self.find_clause(
-                    span.start, clauses
+                clause_index, clause_start, clause_end = (
+                    self.find_clause(span.start, clauses)
                 )
+
                 if clause_index is None:
                     continue
 
                 status = self.classify_context(
-                    doc, span.start, span.end, clause_start, clause_end
+                    doc,
+                    span.start,
+                    span.end,
+                    clause_start,
+                    clause_end,
                 )
-                severity, frequency = self.extract_modifiers(
-                    doc, span.start, span.end, clause_start
+
+                severity, frequency = (
+                    self.extract_modifiers(
+                        doc,
+                        span.start,
+                        span.end,
+                        clause_start,
+                    )
                 )
 
                 extracted.append({
@@ -584,12 +980,21 @@ class NLPService:
                 existing.add(canonical)
                 break
 
+    # --------------------------------------------------
+    # MAIN SYMPTOM EXTRACTION
+    # --------------------------------------------------
+
     def extract_symptoms(self, text):
+
         if not isinstance(text, str) or not text.strip():
-            raise ValueError("Please provide a valid symptom description.")
+            raise ValueError(
+                "Please provide a valid symptom description."
+            )
 
         normalized_text = self.normalize_text(text)
+
         doc = self.nlp(normalized_text)
+
         clauses = self.get_clauses(doc)
 
         matches = sorted(
@@ -604,29 +1009,39 @@ class NLPService:
         previous_end = -1
 
         for _, start, end in matches:
+
             if start < previous_end:
                 continue
 
             previous_end = end
 
-            clause_index, clause_start, clause_end = self.find_clause(
-                start, clauses
+            clause_index, clause_start, clause_end = (
+                self.find_clause(start, clauses)
             )
+
             if clause_index is None:
                 continue
 
             status = self.classify_context(
-                doc, start, end, clause_start, clause_end
+                doc,
+                start,
+                end,
+                clause_start,
+                clause_end,
             )
 
             severity, frequency = self.extract_modifiers(
-                doc, start, end, clause_start
+                doc,
+                start,
+                end,
+                clause_start,
             )
 
             matched_phrase = doc[start:end].text.lower()
 
             canonical = self.symptom_aliases.get(
-                matched_phrase, matched_phrase
+                matched_phrase,
+                matched_phrase,
             )
 
             extracted.append({
@@ -636,44 +1051,81 @@ class NLPService:
                 "frequency": frequency,
                 "duration": None,
                 "start": doc[start].idx,
-                "end": doc[end - 1].idx + len(doc[end - 1].text),
+                "end": (
+                    doc[end - 1].idx
+                    + len(doc[end - 1].text)
+                ),
                 "_clause_index": clause_index,
             })
 
+        # Additional contextual extraction
         self.add_contextual_eye_symptoms(
-            normalized_text, doc, clauses, extracted
+            normalized_text,
+            doc,
+            clauses,
+            extracted,
         )
 
         self.add_contextual_bowel_symptoms(
-            normalized_text, doc, clauses, extracted
+            normalized_text,
+            doc,
+            clauses,
+            extracted,
         )
 
-        self.assign_durations(extracted, doc, clauses)
+        # Assign durations
+        self.assign_durations(
+            extracted,
+            doc,
+            clauses,
+        )
+
+        # --------------------------------------------------
+        # RESOLUTION ACROSS CLAUSES
+        # --------------------------------------------------
 
         for symptom in extracted:
+
             if symptom["status"] != "historical":
                 continue
 
-            next_clause_index = symptom["_clause_index"] + 1
+            next_clause_index = (
+                symptom["_clause_index"] + 1
+            )
 
             if next_clause_index >= len(clauses):
                 continue
 
-            next_start, next_end = clauses[next_clause_index]
-            next_text = doc[next_start:next_end].text.lower().strip()
+            next_start, next_end = clauses[
+                next_clause_index
+            ]
+
+            next_text = (
+                doc[next_start:next_end]
+                .text.lower()
+                .strip()
+            )
 
             refers_to_previous = re.match(
-                r"^(it|this|that)\b", next_text
+                r"^(it|this|that)\b",
+                next_text,
             )
 
             mentions_resolution = any(
-                re.search(r"\b" + re.escape(cue) + r"\b", next_text)
+                re.search(
+                    r"\b" + re.escape(cue) + r"\b",
+                    next_text,
+                )
                 for cue in self.resolution_cues
             )
 
-            if refers_to_previous and mentions_resolution:
+            if (
+                refers_to_previous
+                and mentions_resolution
+            ):
                 symptom["status"] = "resolved"
 
+        # Remove internal processing fields
         for symptom in extracted:
             symptom.pop("_clause_index", None)
 
