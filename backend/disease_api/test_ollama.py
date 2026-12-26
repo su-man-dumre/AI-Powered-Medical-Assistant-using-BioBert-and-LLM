@@ -85,3 +85,21 @@ class OllamaTests(SimpleTestCase):
         biobert.predict.assert_called_once_with(
             "I have had a dry cough for two weeks", top_k=5
         )
+
+    def test_condition_names_are_sent_without_scores(self):
+        reply = fake_reply(json.dumps({
+            "summary": "You report a rash.",
+            "general_information": "Drug Reaction can cause a rash. "
+                                   "You have Dengue. You may need tests.",
+            "limitations": "This is not a diagnosis.",
+        }))
+        with patch(URLOPEN, return_value=reply) as urlopen:
+            result = OllamaService().explain_symptoms(
+                "I have a rash", conditions=["Drug Reaction", "Dengue"]
+            )
+        sent = json.loads(urlopen.call_args[0][0].data)
+        self.assertIn("Drug Reaction; Dengue", sent["messages"][1]["content"])
+        self.assertEqual(
+            result["general_information"],
+            "Drug Reaction can cause a rash. You may need tests.",
+        )

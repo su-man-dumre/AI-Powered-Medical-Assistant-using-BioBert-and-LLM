@@ -568,7 +568,10 @@ class DiseasePredictionView(APIView):
             # --------------------------------------------------
 
             # Predictions are still returned if Ollama is unavailable.
-            explanation = OllamaService().explain_symptoms(symptoms)
+            explanation = OllamaService().explain_symptoms(
+                symptoms,
+                conditions=[item["disease"] for item in predictions[:3]]
+            )
 
             medical_explanation = None
 

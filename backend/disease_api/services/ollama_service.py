@@ -41,9 +41,33 @@ NO_SAFE_TEXT = (
 )
 
 
-def remove_unsafe_sentences(text):
-    sentences = re.split(r"(?<=[.!?])\s+|\n+", text.strip())
-    kept = [s for s in sentences if s and not UNSAFE_PATTERN.search(s)]
+def remove_unsafe_sentences(text, conditions=()):
+    """
+    Drop sentences that give treatment advice or tell the user that
+    they have one of the predicted conditions.
+    """
+
+    names = "|".join(re.escape(name) for name in conditions)
+    kept = []
+
+    for sentence in re.split(r"(?<=[.!?])\s+|\n+", text.strip()):
+        checked = sentence
+
+        if names:
+            claim = (
+                r"\byou (?:(?:likely|probably|definitely|clearly) )?"
+                r"(?:have|are suffering from) (?:a |an )?(?:" + names + r")"
+            )
+
+            if re.search(claim, sentence, re.IGNORECASE):
+                continue
+
+            # A condition name such as "Drug Reaction" is not advice.
+            checked = re.sub(names, "", sentence, flags=re.IGNORECASE)
+
+        if sentence and not UNSAFE_PATTERN.search(checked):
+            kept.append(sentence)
+
     return " ".join(kept).strip() or NO_SAFE_TEXT
 
 
@@ -51,7 +75,7 @@ class OllamaService:
     """
     Independent Ollama service for educational symptom explanations.
 
-    This service does not use RAG, ChromaDB, BM25, or BioBERT.
+    It can be given the condition names ranked by BioBERT.
     It does not diagnose conditions or recommend treatment.
     """
 
@@ -60,12 +84,13 @@ class OllamaService:
         self.model = settings.OLLAMA_MODEL
         self.timeout = settings.OLLAMA_TIMEOUT_SECONDS
 
-    def explain_symptoms(self, symptoms):
+    def explain_symptoms(self, symptoms, conditions=()):
         """
         Generate a short educational explanation of reported symptoms.
 
         Args:
             symptoms (str | list): Symptoms reported by the user.
+            conditions (list): Condition names ranked by the classifier.
 
         Returns:
             dict: Structured response with success status.
@@ -157,6 +182,18 @@ Explain these reported symptoms in simple language:
 Return the required JSON object only.
 """
 
+        # Scores are not sent: they are not likelihoods of disease.
+        if conditions:
+            user_prompt += f"""
+A separate computer model listed these conditions as possible matches.
+The list may be wrong: {"; ".join(conditions)}.
+
+In "general_information", say in one or two sentences what each listed
+condition is and which symptoms it usually causes. Present them only as
+possibilities that a doctor would need to check. Never say or suggest
+that the user has any of them, and do not say which is most likely.
+"""
+
         payload = {
             "model": self.model,
             "stream": False,
@@ -173,7 +210,8 @@ Return the required JSON object only.
             ],
             "options": {
                 "temperature": 0.1,
-                "num_predict": 300,
+                # Extra room when conditions have to be described too.
+                "num_predict": 600 if conditions else 300,
             },
         }
 
@@ -216,9 +254,11 @@ Return the required JSON object only.
             return {
                 "success": True,
                 "model": self.model,
-                "summary": remove_unsafe_sentences(parsed["summary"]),
+                "summary": remove_unsafe_sentences(
+                    parsed["summary"], conditions
+                ),
                 "general_information": remove_unsafe_sentences(
-                    parsed["general_information"]
+                    parsed["general_information"], conditions
                 ),
                 "limitations": parsed["limitations"].strip(),
             }
