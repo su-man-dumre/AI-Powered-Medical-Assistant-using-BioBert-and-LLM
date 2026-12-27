@@ -10,6 +10,7 @@ from .services.biobert_service import BioBERTService
 from .services.nlp_service import NLPService
 from .services.emergency_service import EmergencyScreeningService
 from .services.ollama_service import OllamaService
+from .services.self_care import get_self_care
 
 logger = logging.getLogger(__name__)
 
@@ -657,6 +658,7 @@ class DiseasePredictionView(APIView):
                         "success" if medical_explanation else "unavailable"
                     ),
                     "follow_up_questions": explanation.get("questions", []),
+                    "self_care": get_self_care(normalized_symptoms),
 
                     "disclaimer": (
                         "These are preliminary AI-generated predictions, "

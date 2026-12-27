@@ -62,6 +62,7 @@ const App = () => {
 
   const [ollamaResult, setOllamaResult] = useState(null)
   const [clarifyingQuestions, setClarifyingQuestions] = useState([])
+  const [selfCare, setSelfCare] = useState(null)
   const isQuestionMode = mode === 'question'
   const isOllamaMode = mode === 'ollama';
   const clearResults = () => {
@@ -69,6 +70,7 @@ const App = () => {
     setExtractedSymptoms([])
     setOllamaResult(null);
     setClarifyingQuestions([])
+    setSelfCare(null)
     setMedicalExplanation('')
     setExplanationStatus('')
 
@@ -250,6 +252,7 @@ const App = () => {
 
       setPredictions(predictionResults)
       setClarifyingQuestions(toList(data.follow_up_questions))
+      setSelfCare(data.self_care || null)
       setMedicalExplanation(data.medical_explanation || '')
       setExplanationStatus(data.explanation_status || '')
       setDisclaimer(data.disclaimer || '')
@@ -820,6 +823,31 @@ const App = () => {
                       <p className="results-intro">
                         Add your answers to the description above as full
                         sentences, then click Analyze Symptoms again.
+                      </p>
+                    </div>
+                  )}
+
+                  {selfCare && (
+                    <div className="medical-explanation-section">
+                      <h3>Self-care and prevention</h3>
+
+                      <ul style={{ paddingLeft: '20px', lineHeight: 1.9 }}>
+                        {toList(selfCare.care).map((tip) => (
+                          <li key={tip}>{tip}</li>
+                        ))}
+                      </ul>
+
+                      <strong>See a doctor if:</strong>
+
+                      <ul style={{ paddingLeft: '20px', lineHeight: 1.9 }}>
+                        {toList(selfCare.see_doctor).map((reason) => (
+                          <li key={reason}>{reason}</li>
+                        ))}
+                      </ul>
+
+                      <p className="results-intro">
+                        General information adapted from NHS, HSE and nidirect
+                        public advice. It has not been reviewed by a clinician.
                       </p>
                     </div>
                   )}
