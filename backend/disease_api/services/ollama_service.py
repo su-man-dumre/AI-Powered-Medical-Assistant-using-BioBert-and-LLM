@@ -48,27 +48,52 @@ def remove_unsafe_sentences(text, conditions=()):
     """
 
     names = "|".join(re.escape(name) for name in conditions)
-    kept = []
+    kept_lines = []
 
-    for sentence in re.split(r"(?<=[.!?])\s+|\n+", text.strip()):
-        checked = sentence
+    # Work line by line so that lists stay readable.
+    for line in text.strip().split("\n"):
+        line = re.sub(r"^\s*[*-]\s+", "\u2022 ", line.strip())
+        kept = []
 
-        if names:
-            claim = (
-                r"\byou (?:(?:likely|probably|definitely|clearly) )?"
-                r"(?:have|are suffering from) (?:a |an )?(?:" + names + r")"
-            )
+        for sentence in re.split(r"(?<=[.!?])\s+", line):
+            checked = sentence
 
-            if re.search(claim, sentence, re.IGNORECASE):
-                continue
+            if names:
+                claim = (
+                    r"\byou (?:(?:likely|probably|definitely|clearly) )?"
+                    r"(?:have|are suffering from) (?:a |an )?(?:"
+                    + names + r")"
+                )
 
-            # A condition name such as "Drug Reaction" is not advice.
-            checked = re.sub(names, "", sentence, flags=re.IGNORECASE)
+                if re.search(claim, sentence, re.IGNORECASE):
+                    continue
 
-        if sentence and not UNSAFE_PATTERN.search(checked):
-            kept.append(sentence)
+                # A condition name such as "Drug Reaction" is not advice.
+                checked = re.sub(names, "", sentence, flags=re.IGNORECASE)
 
-    return " ".join(kept).strip() or NO_SAFE_TEXT
+            if sentence and not UNSAFE_PATTERN.search(checked):
+                kept.append(sentence)
+
+        if kept:
+            kept_lines.append(" ".join(kept))
+
+    return "\n".join(kept_lines).strip() or NO_SAFE_TEXT
+
+
+def clean_questions(questions):
+    """Keep up to three safe questions. They are optional."""
+
+    if not isinstance(questions, list):
+        return []
+
+    return [
+        question.strip()
+        for question in questions
+        if isinstance(question, str)
+        and question.strip().endswith("?")
+        and len(question.strip()) <= 200
+        and not UNSAFE_PATTERN.search(question)
+    ][:3]
 
 
 class OllamaService:
@@ -162,12 +187,13 @@ RESPONSE FORMAT:
 
 Return valid JSON only.
 
-Return exactly these three string fields:
+Return exactly these four fields:
 
 {
     "summary": "A short explanation of the reported symptoms.",
     "general_information": "Possible general causes and relevant educational information, including safety guidance when appropriate.",
-    "limitations": "A clear statement that this is not a diagnosis and that professional medical evaluation may be necessary."
+    "limitations": "A clear statement that this is not a diagnosis and that professional medical evaluation may be necessary.",
+    "questions": ["Three short questions that ask the user for missing details, such as how long, how severe, or what other symptoms they have."]
 }
 
 Do not include Markdown formatting or text outside the JSON.
@@ -211,7 +237,7 @@ that the user has any of them, and do not say which is most likely.
             "options": {
                 "temperature": 0.1,
                 # Extra room when conditions have to be described too.
-                "num_predict": 600 if conditions else 300,
+                "num_predict": 700 if conditions else 400,
             },
         }
 
@@ -261,6 +287,7 @@ that the user has any of them, and do not say which is most likely.
                     parsed["general_information"], conditions
                 ),
                 "limitations": parsed["limitations"].strip(),
+                "questions": clean_questions(parsed.get("questions")),
             }
 
         except HTTPError as error:
@@ -298,8 +325,15 @@ that the user has any of them, and do not say which is most likely.
                 "error": "An unexpected error occurred.",
             }
 
-    def answer_question(self, question):
-        """Answer a health question without reference documents."""
+    def answer_question(
+        self, question, symptoms="", conditions=(), history=()
+    ):
+        """
+        Answer a health question without reference documents.
+
+        For a follow-up question, "symptoms", "conditions" and "history"
+        give the model what was said earlier.
+        """
 
         if MEDICINE_QUESTION_PATTERN.search(question):
             return {"success": True, "answer": MEDICINE_REFUSAL}
@@ -313,13 +347,31 @@ that the user has any of them, and do not say which is most likely.
             "that you only answer health questions."
         )
 
+        if symptoms:
+            system_prompt += (
+                f' The user earlier described: "{symptoms}". Use this only '
+                "to understand what the new question refers to."
+            )
+
+        if conditions:
+            system_prompt += (
+                " A computer model listed these possible matches, which may "
+                f"be wrong: {'; '.join(conditions)}. Never say or suggest "
+                "that the user has any of them."
+            )
+
+        messages = [{"role": "system", "content": system_prompt}]
+
+        for turn in history:
+            messages.append({"role": "user", "content": turn["question"]})
+            messages.append({"role": "assistant", "content": turn["answer"]})
+
+        messages.append({"role": "user", "content": question})
+
         payload = {
             "model": self.model,
             "stream": False,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": question},
-            ],
+            "messages": messages,
             "options": {"temperature": 0.1, "num_predict": 300},
         }
 
@@ -341,7 +393,7 @@ that the user has any of them, and do not say which is most likely.
 
             return {
                 "success": True,
-                "answer": remove_unsafe_sentences(content),
+                "answer": remove_unsafe_sentences(content, conditions),
             }
 
         except Exception:

@@ -5,6 +5,7 @@ from django.test import SimpleTestCase
 from rest_framework.test import APIClient
 
 from .services.ollama_service import OllamaService
+from .views import conditions_to_explain
 
 URLOPEN = "disease_api.services.ollama_service.urlopen"
 
@@ -103,3 +104,74 @@ class OllamaTests(SimpleTestCase):
             result["general_information"],
             "Drug Reaction can cause a rash. You may need tests.",
         )
+
+    def test_follow_up_sends_earlier_context(self):
+        reply = fake_reply("It is a kidney infection.")
+        with patch(URLOPEN, return_value=reply) as urlopen:
+            APIClient().post(
+                "/api/predict/",
+                {
+                    "mode": "question",
+                    "question": "What is pyelonephritis?",
+                    "context_symptoms": "I have burning when I pee",
+                    "context_conditions": ["Pyelonephritis"],
+                    "history": [
+                        {"question": "Is it common?", "answer": "Yes."},
+                        "not a turn",
+                    ],
+                },
+                format="json",
+            )
+        messages = json.loads(urlopen.call_args[0][0].data)["messages"]
+        self.assertIn("burning when I pee", messages[0]["content"])
+        self.assertEqual(
+            [m["content"] for m in messages[1:]],
+            ["Is it common?", "Yes.", "What is pyelonephritis?"],
+        )
+
+    def test_follow_up_with_warning_sign_skips_ollama(self):
+        with patch(URLOPEN) as urlopen:
+            data = APIClient().post(
+                "/api/predict/",
+                {
+                    "mode": "question",
+                    "question": "Now I cannot breathe",
+                    "context_symptoms": "I have a cough",
+                },
+                format="json",
+            ).json()
+        self.assertTrue(data["emergency_detected"])
+        urlopen.assert_not_called()
+
+    def test_lists_keep_their_lines(self):
+        reply = fake_reply("Symptoms include:\n* Fever\n* Chills")
+        with patch(URLOPEN, return_value=reply):
+            result = OllamaService().answer_question("What is flu?")
+        self.assertEqual(
+            result["answer"], "Symptoms include:\n\u2022 Fever\n\u2022 Chills"
+        )
+
+    def test_only_safe_questions_are_returned(self):
+        reply = fake_reply(json.dumps({
+            "summary": "You report a cough.",
+            "general_information": "A cough has many causes.",
+            "limitations": "This is not a diagnosis.",
+            "questions": [
+                "How long have you had the cough?",
+                "Which medicine did you take?",
+                "Not a question",
+            ],
+        }))
+        with patch(URLOPEN, return_value=reply):
+            result = OllamaService().explain_symptoms("I have a cough")
+        self.assertEqual(
+            result["questions"], ["How long have you had the cough?"]
+        )
+
+    def test_low_ranked_conditions_are_not_explained(self):
+        predictions = [
+            {"disease": "A", "score": 0.47},
+            {"disease": "B", "score": 0.41},
+            {"disease": "C", "score": 0.013},
+        ]
+        self.assertEqual(conditions_to_explain(predictions), ["A", "B"])

@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './App.css'
+import FollowUpChat from './FollowUpChat'
 
 const API_URL = 'http://127.0.0.1:8000/api/predict/'
 const OLLAMA_API_URL = 'http://127.0.0.1:8000/api/ollama-test/'
@@ -60,12 +61,14 @@ const App = () => {
   const [error, setError] = useState('')
 
   const [ollamaResult, setOllamaResult] = useState(null)
+  const [clarifyingQuestions, setClarifyingQuestions] = useState([])
   const isQuestionMode = mode === 'question'
   const isOllamaMode = mode === 'ollama';
   const clearResults = () => {
     setPredictions([])
     setExtractedSymptoms([])
     setOllamaResult(null);
+    setClarifyingQuestions([])
     setMedicalExplanation('')
     setExplanationStatus('')
 
@@ -246,6 +249,7 @@ const App = () => {
       const predictionResults = toList(data.predictions)
 
       setPredictions(predictionResults)
+      setClarifyingQuestions(toList(data.follow_up_questions))
       setMedicalExplanation(data.medical_explanation || '')
       setExplanationStatus(data.explanation_status || '')
       setDisclaimer(data.disclaimer || '')
@@ -803,6 +807,23 @@ const App = () => {
                     </div>
                   )}
 
+                  {clarifyingQuestions.length > 0 && (
+                    <div className="medical-explanation-section">
+                      <h3>Tell us more</h3>
+
+                      <ul style={{ paddingLeft: '20px', lineHeight: 1.9 }}>
+                        {clarifyingQuestions.map((question) => (
+                          <li key={question}>{question}</li>
+                        ))}
+                      </ul>
+
+                      <p className="results-intro">
+                        Add your answers to the description above as full
+                        sentences, then click Analyze Symptoms again.
+                      </p>
+                    </div>
+                  )}
+
                   {renderExplanationStatus()}
 
                   {disclaimer && (
@@ -814,6 +835,18 @@ const App = () => {
               )}
 
           </form>
+
+          {/* Outside the form, so Enter does not analyze again. */}
+          {mode === 'symptom' &&
+            !emergencyDetected &&
+            !safetyReviewRequired &&
+            predictions.length > 0 && (
+              <FollowUpChat
+                apiUrl={API_URL}
+                symptoms={symptoms.trim()}
+                conditions={predictions.slice(0, 3).map((item) => item.disease)}
+              />
+            )}
         </section>
 
         {/* MEDICAL DISCLAIMER */}

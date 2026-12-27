@@ -110,6 +110,56 @@ def prepare_model_input(text):
     return " ".join(kept).strip(" ,;") or text
 
 
+def read_follow_up_context(data):
+    """
+    Read what was said earlier, sent by the browser with a follow-up
+    question. It is not trusted, so its size and shape are limited.
+    """
+
+    symptoms = data.get("context_symptoms")
+    symptoms = symptoms.strip()[:1000] if isinstance(symptoms, str) else ""
+
+    conditions = data.get("context_conditions")
+    conditions = [
+        name.strip()[:100]
+        for name in (conditions if isinstance(conditions, list) else [])
+        if isinstance(name, str) and name.strip()
+    ][:3]
+
+    history = data.get("history")
+    history = [
+        {
+            "question": turn["question"][:500],
+            "answer": turn["answer"][:1500],
+        }
+        for turn in (history if isinstance(history, list) else [])
+        if isinstance(turn, dict)
+        and isinstance(turn.get("question"), str)
+        and isinstance(turn.get("answer"), str)
+    ][-3:]
+
+    return {
+        "symptoms": symptoms,
+        "conditions": conditions,
+        "history": history,
+    }
+
+
+# Low-ranked matches are often unrelated, and asking the language
+# model to describe them invites it to invent a connection.
+MIN_EXPLAINED_SCORE = 0.05
+
+
+def conditions_to_explain(predictions):
+    """The top match, plus up to two more with a meaningful score."""
+
+    return [
+        item["disease"]
+        for index, item in enumerate(predictions[:3])
+        if index == 0 or item["score"] >= MIN_EXPLAINED_SCORE
+    ]
+
+
 # --------------------------------------------------
 # SERVICE INSTANCES
 # --------------------------------------------------
@@ -301,7 +351,10 @@ class DiseasePredictionView(APIView):
                 # STEP 3: ANSWER WITH THE LOCAL MODEL
                 # ----------------------------------------------
 
-                result = OllamaService().answer_question(symptoms)
+                result = OllamaService().answer_question(
+                    symptoms,
+                    **read_follow_up_context(request.data)
+                )
                 answer = result.get("answer")
 
                 return Response(
@@ -570,7 +623,7 @@ class DiseasePredictionView(APIView):
             # Predictions are still returned if Ollama is unavailable.
             explanation = OllamaService().explain_symptoms(
                 symptoms,
-                conditions=[item["disease"] for item in predictions[:3]]
+                conditions=conditions_to_explain(predictions)
             )
 
             medical_explanation = None
@@ -603,6 +656,7 @@ class DiseasePredictionView(APIView):
                     "explanation_status": (
                         "success" if medical_explanation else "unavailable"
                     ),
+                    "follow_up_questions": explanation.get("questions", []),
 
                     "disclaimer": (
                         "These are preliminary AI-generated predictions, "
