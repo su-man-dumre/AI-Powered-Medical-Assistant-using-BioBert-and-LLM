@@ -32,7 +32,7 @@ saved_models/
 *.pt
 *.h5
 *.ckpt
-
+.env
 # Generated embeddings
 embeddings/*.npy
 
