@@ -2,10 +2,10 @@ import json
 from unittest.mock import MagicMock, patch
 
 from django.test import SimpleTestCase
-from rest_framework.test import APIClient
 
 from .services.ollama_service import OllamaService
 from .views import conditions_to_explain
+from .test_helpers import logged_in_client
 
 URLOPEN = "disease_api.services.ollama_service.urlopen"
 
@@ -38,7 +38,7 @@ class OllamaTests(SimpleTestCase):
     def test_question_mode_uses_ollama(self):
         reply = fake_reply("Fever is a raised body temperature.")
         with patch(URLOPEN, return_value=reply):
-            data = APIClient().post(
+            data = logged_in_client().post(
                 "/api/predict/",
                 {"mode": "question", "question": "What is fever?"},
                 format="json",
@@ -57,7 +57,7 @@ class OllamaTests(SimpleTestCase):
                 patch("disease_api.views.get_biobert_service",
                       return_value=biobert), \
                 patch(URLOPEN, side_effect=TimeoutError):
-            data = APIClient().post(
+            data = logged_in_client().post(
                 "/api/predict/",
                 {"mode": "symptom", "symptoms": "I have a mild cough"},
                 format="json",
@@ -78,7 +78,7 @@ class OllamaTests(SimpleTestCase):
                 patch("disease_api.views.get_biobert_service",
                       return_value=biobert), \
                 patch(URLOPEN, side_effect=TimeoutError):
-            APIClient().post(
+            logged_in_client().post(
                 "/api/predict/",
                 {"mode": "symptom", "symptoms": text},
                 format="json",
@@ -108,7 +108,7 @@ class OllamaTests(SimpleTestCase):
     def test_follow_up_sends_earlier_context(self):
         reply = fake_reply("It is a kidney infection.")
         with patch(URLOPEN, return_value=reply) as urlopen:
-            APIClient().post(
+            logged_in_client().post(
                 "/api/predict/",
                 {
                     "mode": "question",
@@ -131,7 +131,7 @@ class OllamaTests(SimpleTestCase):
 
     def test_follow_up_with_warning_sign_skips_ollama(self):
         with patch(URLOPEN) as urlopen:
-            data = APIClient().post(
+            data = logged_in_client().post(
                 "/api/predict/",
                 {
                     "mode": "question",

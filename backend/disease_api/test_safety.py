@@ -1,7 +1,7 @@
 from django.test import SimpleTestCase
-from rest_framework.test import APIClient
 
 from .services.emergency_service import EmergencyScreeningService
+from .test_helpers import logged_in_client
 
 
 class EmergencyScreeningTests(SimpleTestCase):
@@ -71,7 +71,7 @@ class SafetyApiTests(SimpleTestCase):
     """These requests stop at screening, so no model or Ollama is needed."""
 
     def post(self, body):
-        return APIClient().post("/api/predict/", body, format="json").json()
+        return logged_in_client().post("/api/predict/", body, format="json").json()
 
     def test_self_harm_in_both_modes(self):
         for body in (
@@ -91,7 +91,7 @@ class SafetyApiTests(SimpleTestCase):
     def test_ollama_endpoint_is_screened(self):
         for text in ("I want to die", "My speech is slurred"):
             with self.subTest(text=text):
-                response = APIClient().post(
+                response = logged_in_client().post(
                     "/api/ollama-test/", {"symptoms": text}, format="json"
                 )
                 self.assertTrue(response.json()["ollama_skipped"])

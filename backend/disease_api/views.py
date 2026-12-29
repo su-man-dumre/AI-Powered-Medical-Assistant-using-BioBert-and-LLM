@@ -3,7 +3,7 @@ import re
 
 from rest_framework.views import APIView
 from rest_framework.response import Response
-from rest_framework.permissions import AllowAny
+from rest_framework.permissions import IsAuthenticated
 from rest_framework import status
 
 from .services.biobert_service import BioBERTService
@@ -203,7 +203,7 @@ def get_emergency_service():
 
 class DiseasePredictionView(APIView):
 
-    permission_classes = [AllowAny]
+    permission_classes = [IsAuthenticated]
 
     def post(self, request):
 
@@ -715,7 +715,7 @@ class DiseasePredictionView(APIView):
 
 class OllamaTestView(APIView):
 
-    permission_classes = [AllowAny]
+    permission_classes = [IsAuthenticated]
 
     def post(self, request):
 

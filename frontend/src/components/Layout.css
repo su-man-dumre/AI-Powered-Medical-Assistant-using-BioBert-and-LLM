@@ -1,0 +1,54 @@
+.app-loading {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* Account buttons in the navbar */
+.navbar-account {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar-user {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  color: #24453e;
+}
+
+.navbar-button {
+  padding: 9px 16px;
+  border: 1px solid #16866c;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #16866c;
+  font: inherit;
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.navbar-button.solid {
+  background: #16866c;
+  color: #ffffff;
+}
+
+.result-list {
+  padding-left: 20px;
+  line-height: 1.9;
+}
+
+@media (max-width: 480px) {
+  .navbar-button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .navbar-user {
+    max-width: 90px;
+  }
+}

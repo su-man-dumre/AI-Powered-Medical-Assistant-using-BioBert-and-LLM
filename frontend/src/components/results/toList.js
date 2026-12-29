@@ -1,0 +1,1 @@
+export const toList = (value) => (Array.isArray(value) ? value : [])
